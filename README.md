@@ -84,8 +84,7 @@ Aggregates categorical variables (soil types, habitat types) into meaningful gro
 
 ### **Step 4: Principal Component Analysis** ([📄 Docs](docs/4_pca.md))
 
-PCA was used only in A Approach predictive analysis not included in this repository. It is not necessary to perform this step.
-Exploratory dimensionality reduction applied to continuous and categorical variables. Produces 5 principal components for initial pattern recognition.
+Exploratory dimensionality reduction applied to selected continuous variables. Produces 5 principal components for initial pattern recognition and exploratory interpretation.
 
 ### **Step 5: Latent Class Analysis** ([📄 Docs](docs/5_lca.md))
 
@@ -104,9 +103,9 @@ Implements machine learning models to predict changes in coniferous species shar
 
 ## Key Technologies & Libraries
 
-- **Python:** Jupyter notebook, libraries for analysis and working with data
-- **R:** Latent Class Analysis, statistical modeling
-- **Geospatial:** ArcGIS Pro (spatial operations), Shapefile handling
+- **Python:** Jupyter Notebook and data analysis libraries
+- **R:** Latent Class Analysis and statistical modeling
+- **Geospatial:** ArcGIS Pro for spatial matching and Shapefile handling
 - **Machine Learning:** Random Forest
 
 ## How to Use This Repository

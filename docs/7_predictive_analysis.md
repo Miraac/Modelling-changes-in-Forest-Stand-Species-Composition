@@ -23,10 +23,10 @@ Both models were created independently of each other, so their indications do no
 
 ### 2. Predictor Variables (Features)
 
-A set of 15 features describing the forest state and crown/geometry structure (including LiDAR/remote sensing data LCs and LCg) was selected for training both models:
+A set of 15 features describing the forest state and stand structure was selected for training both models. This includes inventory-derived variables and LCA-derived latent class indicators (`LCs` and `LCg`).
 
 - **Forest Inventory Features:** `wiek_d`, `usz_d`, `zadrzew_d`, `zadrzew_p`, `za_zw`, `zwarcie_d`, `bonitacja`
-- **Spectral/Structural Features:** `LCs1`, `LCs2`, `LCs3`, `LCs4`, `LCg1`, `LCg2`, `LCg3`, `LCg4`
+- **LCA-derived class indicators:** `LCs1`, `LCs2`, `LCs3`, `LCs4`, `LCg1`, `LCg2`, `LCg3`, `LCg4`
 
 ## Methodology and Models
 
