@@ -1,0 +1,7 @@
+RDSF Code: 02
+RDSF Name: Katowice                      
+Forest District Code:  21
+Forest District Name:  Olesno                        
+Year: 2025
+Source of data: Forest Data Bank
+Preparation date: 2025-05-27

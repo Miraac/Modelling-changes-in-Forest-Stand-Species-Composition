@@ -2,12 +2,12 @@
 
 ## Description
 
-Ten etap polega na zaimportowaniu danych z poltalu BDL.
-Do pobrania danych należy się posłużyć formularzem ze strony BDL:
+This stage consists of importing data from the BDL portal.
+To download the data, use the request form available on the BDL website:  
 [bdl form](https://www.bdl.lasy.gov.pl/portal/wniosek?v=4)
 
-Do analiz wykorzystano dane ze wszystkich nadleśnictw w obrębie RDLP Katowice dla lat 2015, 2017, 2019, 2021, 2023 i 2025
-Otrzymane dane są pod postacią plików txt oraz wartstwy przestrzennej shp.
+The analyses were based on data from all forest districts (nadleśnictwa) within the RDLP Katowice for the years 2015, 2017, 2019, 2021, 2023, and 2025.
+The downloaded dataset is provided as TXT files and a spatial SHP layer.
 
 ## Input data
 

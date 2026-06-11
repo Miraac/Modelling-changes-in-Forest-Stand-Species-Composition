@@ -9,7 +9,7 @@
 
 This repository contains a comprehensive analysis of changes in forest stand species composition across the Katowice Regional Directorate of State Forests (RDLP Katowice) between 2015 and 2025. The project integrates spatial forest inventory data, geospatial analysis, and machine learning techniques to model and predict shifts in coniferous and deciduous tree species distribution.
 
-**Key Focus:** Understanding and predicting changes in the share of coniferous species (`udz_ig_d`) in forest stands using multi-temporal forest inventory data.
+**Key Focus:** Understanding and predicting changes in the share of coniferous species (`udz_ig_d`) in forest stands using forest inventory data.
 
 ## Project Background
 
@@ -23,7 +23,7 @@ This is a postgraduate research project that demonstrates:
 
 ## Data Sources
 
-Due to the volume of data, only data from Kluczbork forest dictrict were added to the repository allowing for testing the operation of the scripts.
+Due to the volume of data, only data from Kluczbork and Olesno forest dictrict were added to the repository allowing for testing the operation of the scripts.
 The geodatabase contains the results from stages 2 and 6 required for the next steps.
 
 **Primary Data:** Forest Management Portal (BDL - Baza Danych Leśnych)
@@ -42,7 +42,7 @@ The geodatabase contains the results from stages 2 and 6 required for the next s
 
 ```text
 ├── data/
-│   ├── bdl_data/              # Data from BDL (test data from Kluczbork forest dictrict)
+│   ├── bdl_data/              # Data from BDL (test data from Kluczbork and Olesno forest dictrict)
 │   └── data.gdb/              # Geodatabase with processing data (test data kato_2 and kato_6)
 │  
 ├── docs/                       # Technical documentation for each pipeline step
@@ -51,7 +51,7 @@ The geodatabase contains the results from stages 2 and 6 required for the next s
 │   ├── 3_feature_engineering.md
 │   ├── 4_pca.md
 │   ├── 5_lca.md
-│   ├── 6_clear_unstable_subareas.md
+│   ├── 6_clear_unstable_subdivisions.md
 │   └── 7_predictive_analysis.md
 │
 ├── scripts/                    # Analysis scripts (Python notebooks & R scripts)
@@ -60,7 +60,7 @@ The geodatabase contains the results from stages 2 and 6 required for the next s
 │   ├── 4_pca.ipynb
 │   ├── 5.1_lca_struct.R
 │   ├── 5.2_lca_site.R
-│   ├── 6_filter_unstable_divisions.ipynb
+│   ├── 6_filter_unstable_subdivisions.ipynb
 │   └── 7_predictive_analysis_B.ipynb
 │
 └── README.md                   # This file
@@ -84,14 +84,14 @@ Aggregates categorical variables (soil types, habitat types) into meaningful gro
 
 ### **Step 4: Principal Component Analysis** ([📄 Docs](docs/4_pca.md))
 
-PCA was used only in A Approach not included in this repository. It is not necessary to perform this step.
+PCA was used only in A Approach predictive analysis not included in this repository. It is not necessary to perform this step.
 Exploratory dimensionality reduction applied to continuous and categorical variables. Produces 5 principal components for initial pattern recognition.
 
 ### **Step 5: Latent Class Analysis** ([📄 Docs](docs/5_lca.md))
 
 Identifies forest stand typologies based on structural and site characteristics. Conducts separate LCA analyses for stand structure and site-based classification.
 
-### **Step 6: Unstable Subarea Filtering** ([📄 Docs](docs/6_clear_unstable_subareas.md))
+### **Step 6: Unstable Subarea Filtering** ([📄 Docs](docs/6_clear_unstable_subdivisions.md))
 
 Removes forest stands with inconsistent or unreliable classifications across time periods to ensure analysis of comparable units.
 

@@ -1,0 +1,231 @@
+date_from	date_to	plant_comm_cd	plant_comm_name	plant_comm_nr
+01-01-2012	30-12-2014	Fr-Ul.ch    	Ficario-Ulmetum chrysosplenietosum                                    	27
+01-01-2012	30-12-2014	Fr-Ul.tp    	Ficario-Ulmetum typicum                                               	28
+01-01-2012	30-12-2014	Ga-Cp.c.Po.l	Galio-Carpinetum calamagr. Polytrichetosum, lathyretosum, luzuletosum 	30
+01-01-2012	30-12-2014	Ga-Cp.cd    	Galio-Carpinetum corydaletosum                                        	31
+01-01-2012	30-12-2014	Ga-Cp.s.u.St	Galio-Carpinetum ser. uboga typicum var. Stachys                      	32
+01-01-2012	30-12-2014	Ga-Cp.tp    	Galio-Carpinetum typicum                                              	33
+01-01-2012	30-12-2014	Ga-Cp.tp.w.?	Galio-Carpinetum  typicum forma wy?ynna, seria ?yzna                  	29
+01-01-2012	30-12-2014	Ga-Pc.cp    	Galio-Piceetum carpaticum                                             	34
+01-01-2012	30-12-2014	Ld-Sp       	Ledo-Sphagnetum                                                       	36
+01-01-2012	30-12-2014	Ab-Pc.mt    	Abieti-Piceetum montanum                                              	3
+01-01-2012	30-12-2014	Ab.pl.cr    	Abietetum polonicum circeaetosum                                      	1
+01-01-2012	30-12-2014	Ab.pl.tp    	Abietetum polonicum typicum                                           	2
+01-01-2012	30-12-2014	Ac-Tl       	Aceri-Tilietum                                                        	4
+01-01-2012	30-12-2014	Al.in       	Alnetum incanae                                                       	5
+01-01-2012	30-12-2014	As-Fr       	Astrantio-Fraxinetum                                                  	6
+01-01-2012	30-12-2014	Bt-Qc.ms    	Betulo-Quercetum molinietosum                                         	8
+01-01-2012	30-12-2014	Bt.pb       	Betuletum pubescentis                                                 	7
+01-01-2012	30-12-2014	Cc-Al       	Circaeo-Alnetum                                                       	17
+01-01-2012	30-12-2014	Cd-Pi       	Cladonio-Pinetum                                                      	18
+01-01-2012	30-12-2014	Cg.ar-Qc    	Calamagrostio arundinacae-Quercetum                                   	9
+01-01-2012	30-12-2014	Cg.vi-Pi    	Calamagrostio villosae-Pinetum                                        	11
+01-01-2012	30-12-2014	Cr-Fg. Tx-Fg	Carici-Fagetum, Taxo-Fagetum                                          	15
+01-01-2012	30-12-2014	Cr.rt-Fr    	Carici remotae-Fraxinetum                                             	13
+01-01-2012	30-12-2014	Cr.rt-Fr.ch 	Carici remotae-Fraxinetum chrysosplenietosum                          	16
+01-01-2012	30-12-2014	Cr.rt-Fr.e.m	Carici remotae-Fraxinetum equisetosum maximii                         	14
+01-01-2012	30-12-2014	Ct-Al       	Caltho-Alnetum                                                        	12
+01-01-2012	30-12-2014	Dt.ep-Fg.a  	Dentario ennephyllidis-Fagetum allietosum                             	20
+01-01-2012	30-12-2014	Dt.ep. gl-Fg	Dentario enneaphyllidis i glandulosae -Fagetum                        	19
+01-01-2012	30-12-2014	Dt.gl-Fg.l.a	Dentario glandulosae-Fagetum lunarietosum, allietosum                 	21
+01-01-2012	30-12-2014	Ep-Pi.er.te 	Empetro-Pinetum ericetosum tetralicis                                 	24
+01-01-2012	30-12-2014	Ln-At       	Lunario Aceretum                                                      	38
+01-01-2012	30-12-2014	Lz-nm-Fg.tp 	Luzulo-nemorosae-Fagetum typicum                                      	43
+01-01-2012	30-12-2014	Lz.nm-Fg.dt 	Luzulo nemorosae-Fagetum dryopteridetosum                             	39
+01-01-2012	30-12-2014	Lz.nm-Qc    	Luzulo nemorosae-Quercetum                                            	40
+01-01-2012	30-12-2014	Lz.ps-Fg.dt 	Luzulo pilosae-Fagetum dryopteridetosum                               	41
+01-01-2012	30-12-2014	Lz.ps-Fg.tp 	Luzulo pilosae-Fagetum typicum                                        	42
+01-01-2012	30-12-2014	Mc-Fg.cr    	Melico-Fagetum corydaletosum                                          	44
+01-01-2012	30-12-2014	Mc-Fg.dp    	Melico-Fagetum deschampsietosum                                       	45
+01-01-2012	30-12-2014	Mc-Fg.tp    	Melico-Fagetum typicum                                                	46
+01-01-2012	30-12-2014	Mn-Pi       	Molinio-Pinetum                                                       	47
+01-01-2012	30-12-2014	Pc-Pi.pt    	Peucedano-Pinetum pulsatilletosum                                     	48
+01-01-2012	30-12-2014	Pc-Pi.tp    	Peucedano-Pinetum typicum                                             	49
+01-01-2012	30-12-2014	Pg-Pc.f.hc  	Plagithecio-Piceetum filicetosum hercynicum i tatricum                	53
+01-01-2012	30-12-2014	Pg-Pc.hc    	Plagiothecio-Piceetum hercynicum i tatricum typicum                   	51
+01-01-2012	30-12-2014	Pg-Pc.hc.sh 	Plagiothecio-Piceetum hercynicum sphagnetosum                         	52
+01-01-2012	30-12-2014	Ph-At       	Phillitido-Aceretum                                                   	50
+01-01-2012	30-12-2014	Pl.al-Qu    	Potentillo albae-Quercetum                                            	55
+01-01-2012	30-12-2014	Ps-Pc       	Polysticho-Piceetum                                                   	54
+01-01-2012	30-12-2014	Qu-Pc.dt    	Querco-Piceetum dryopteridetosum                                      	60
+01-01-2012	30-12-2014	Qu-Pc.tp    	Querco-Piceetum typicum                                               	61
+01-01-2012	30-12-2014	Qu-Pi.ms    	Querco-Pinetum molinietosum                                           	62
+01-01-2012	30-12-2014	Qu.rb-Pi.tp 	Querco roboris-Pinetum typicum                                        	59
+01-01-2012	30-12-2014	Qu.rb-Pt.ms 	Querco roboris-Pineetum molinietosum                                  	56
+01-01-2012	30-12-2014	Qu.rb-Pi    	Querco roboris-Pinetum                                                	57
+01-01-2012	30-12-2014	Qu.rb-Pi.cr 	Querco roboris-Pinetum coryletosum                                    	58
+01-01-2012	30-12-2014	Rb.ng-Al    	Ribo nigri-Alnetum                                                    	63
+01-01-2012	30-12-2014	Rb.ng-Al.ch.	Ribo nigri-Alnetum chrysosplenietosum i symphytetosum                 	64
+01-01-2012	30-12-2014	Rb.ng-Al.tp 	Ribo nigri-Alnetum typicum i camaretosum                              	65
+01-01-2012	30-12-2014	Sc-Pp       	Salici-Populetum                                                      	66
+01-01-2012	30-12-2014	Sh.gn-Pc    	Sphagno girgensohnii-Piceetum                                         	70
+01-01-2012	30-12-2014	Sh.sr-Al    	Sphagno squarrosi-Alnetum                                             	71
+01-01-2012	30-12-2014	Sr-At.cp    	Sorbo-Aceretum carpaticum                                             	69
+01-01-2012	30-12-2014	St-Cp.dp    	Stellario-Carpinetum deschampsietosum                                 	72
+01-01-2012	30-12-2014	St-Cp.fr.st 	Stellario-Carpinetum ficarietosum i stachyetosum                      	73
+01-01-2012	30-12-2014	St-Cp.s.u.tp	Stellario-Carpinetum ser. uboga typicum var. Stachys                  	74
+01-01-2012	30-12-2014	St-Cp.tp    	Stellario-Carpinetum typicum                                          	75
+01-01-2012	30-12-2014	Su-Pi.pm    	Serratulo-Pinetum pulmonarietosum                                     	67
+01-01-2012	30-12-2014	Su-Pi.tp    	Serratulo-Pinetum typicum                                             	68
+01-01-2012	30-12-2014	Tl-Cp.as.st.	Tilio-Carpinetum astrantietosum, stachyetosum, corydaletosum          	77
+01-01-2012	30-12-2014	Tl-Cp.cd    	Tilio-Carpinetum corydaletosum Galio-Carpinetum corydaletosum         	79
+01-01-2012	30-12-2014	Tl-Cp.cg    	Tilio-Carpinetum calamagrostietosum                                   	78
+01-01-2012	30-12-2014	Tl-Cp.lz    	Tilio-Carpinetum luzuletosum, Galio-Carpinetum luzuletosum            	80
+01-01-2012	30-12-2014	Tl-Cp.tp    	Tilio-Carpinetum typicum                                              	82
+01-01-2012	30-12-2014	Tl-Cp.tp.u  	Tilio-Carpinetum typicum ser. uboga                                   	84
+01-01-2012	30-12-2014	Tl-Cp.tp.w.u	Tilio-Carpineetum typicum forma wy?ynna, seria uboga                  	76
+01-01-2012	30-12-2014	Tl-Cp.tp.w.?	Tilio-Carpinetum typicum forma wy?ynna, seria ?yzna                   	83
+01-01-2012	30-12-2014	Tl-Cp.u.st  	Tilio-Carpinetum ser. uboga stachyetosum                              	81
+01-01-2012	30-12-2014	Vc.ug-Pi    	Vaccinio uliginosi-Pinetum                                            	85
+01-01-2012	30-12-2014	Vc.ug-Pi.ms 	Vaccinio uliginosi-Pinetum molinietosum                               	86
+01-01-2012	30-12-2014	Vc.ug-Pi.tp 	Vaccinio uliginosi-Pinetum typicum i ericetosum tetralicis            	87
+01-01-2012	30-12-2014	Zar.kos.    	Zaro?la kosówki-Pinus mughi carpaticum i sudeticum                    	88
+01-01-2015		C-P         	Cladonio-Pinetum                                                      	1
+01-01-2015		E-P         	Empetro nigri-Pinetum                                                 	2
+01-01-2015		L-P         	Leucobryo-Pinetum                                                     	3
+01-01-2015		P-P         	Peucedano-Pinetum                                                     	4
+01-01-2015		M-P         	Molinio caeruleae-Pinetum                                             	5
+01-01-2015		Cv-P        	Calamagrostio villosae-Pinetum                                        	6
+01-01-2015		Vu-P        	Vaccinio uliginosi-Pinetum                                            	7
+01-01-2015		Vu-B        	Vaccinio-uliginosi-Betuletum pubescentis                              	8
+01-01-2015		Q-P         	Querco roboris-Pinetum                                                	9
+01-01-2015		S-P         	Serratulo-Pinetum                                                     	10
+01-01-2015		Q-Pic       	Querco-Piceetum                                                       	11
+01-01-2015		Cv-Pic      	Calamagrostio villosae-Piceetum                                       	12
+01-01-2015		Pg-Pic      	Plagiothecio-Piceetum                                                 	13
+01-01-2015		B-Pic       	Bazzanio-Piceetum                                                     	14
+01-01-2015		Sg-P        	Sphagno girgensohnii-Piceetum                                         	15
+01-01-2015		A-Pic       	Abieti-Piceetum                                                       	16
+01-01-2015		G-Pic       	Galio-Piceetum                                                        	17
+01-01-2015		Pl-Pic      	Polysticho-Piceetum                                                   	18
+01-01-2015		A-P         	Abietetum polonicum                                                   	19
+01-01-2015		Er-P        	Erico-Pinion                                                          	20
+01-01-2015		B-Q         	Betulo-Quercetum roboris                                              	21
+01-01-2015		F-Qp        	Fago-Quercetum petraeae                                               	22
+01-01-2015		Qp-p        	Quercetum pubescenti-petraeae                                         	50
+01-01-2015		T-C         	Tilio-Carpinetum                                                      	51
+01-01-2015		A-Tc        	Acer platanoides-Tilia cordata                                        	52
+01-01-2015		G-C         	Galio sylvatici-Carpinetum                                            	53
+01-01-2015		S-C         	Stellario holosteae-Carpinetum                                        	54
+01-01-2015		P-al.       	Populetum albae                                                       	55
+01-01-2015		Rn-A        	Ribeso nigri-Alnetum                                                  	56
+01-01-2015		Ss-A        	Sphagno squarrosi-Alnetum                                             	57
+01-01-2015		Qr-Ce       	Quercus robur-Carex elongata                                          	58
+01-01-2015		Bp-T        	Betulo pubescens-Thelypteris palustris                                	59
+01-01-2015		N           	niel?ne                                                               	60
+01-01-2015		G-F         	Galio odorati-Fagetum                                                 	23
+01-01-2015		Dg-F        	Dentario glandulosae-Fagetum                                          	24
+01-01-2015		De-F        	Dentario enneaphyllidis-Fagetum                                       	25
+01-01-2015		Ll-F        	Luzulo luzuloidis-Fagetum                                             	26
+01-01-2015		Lp-F        	Luzulo pilosae-Fagetum                                                	27
+01-01-2015		G-A         	Galio-Abietetum                                                       	28
+01-01-2015		Cr-F        	Cephalanthero-Fagenion                                                	29
+01-01-2015		P-A         	Phyllitido-Aceretum pseudoplatani                                     	30
+01-01-2015		L-A         	Lunario-Aceretum pseudoplatani                                        	31
+01-01-2015		S-A         	Sorbo aucupariae-Aceretum pseudoplatani                               	32
+01-01-2015		A-F         	Aceri-Fagetum                                                         	33
+01-01-2015		A-A         	Acer pseudoplatanus-Aruncus sylvestris                                	34
+01-01-2015		A-T         	Acer platanoidis-Tilietum platyphylli                                 	35
+01-01-2015		F-U         	Ficario-Ulmetum minoris                                               	36
+01-01-2015		V-U         	Violo odoratae-Ulmetum minoris                                        	37
+01-01-2015		F-A         	Fraxino-Alnetum                                                       	38
+01-01-2015		Sn-A        	Stellario nemorum-Alnetum glutinosae                                  	39
+01-01-2015		Cr-Fx       	Carici remotae-Fraxinetum                                             	40
+01-01-2015		A-in        	Alnetum incanae                                                       	41
+01-01-2015		Ca-A        	Caltho-Alnetum                                                        	42
+01-01-1970	31-12-2013	A.-T.       	Ciep?olubna ??ka pieni?ska (Anthylli-Trifolietum montani)             	89
+01-01-1970	31-12-2013	Ar.m.       	??ka rajgrasowa (Arrhenatheretum medioeuropaeum)                      	90
+01-01-1970	31-12-2013	fr.G.-A.    	?aka mietlicowa (fragm. Gladiolo-Agrostietum)                         	91
+01-01-1970	31-12-2013	Ar.?r.b.    	grupa ??k umiarkowanie bujnych (ze zwi?zku Arrhenatherion)            	92
+01-01-1970	31-12-2013	Ar.b.b.     	grupa ??k bardzo bujnych (ze zwi?zku Arrhenatherion)                  	93
+01-01-1970	31-12-2013	Nard.       	Ubogie ??ki  (rz?d Nardetalia)                                        	94
+01-01-1970	31-12-2013	L.-C.       	Pastwisko (Lolio-Cynosuretum)                                         	95
+01-01-1970	31-12-2013	Ve.-L.      	Pieni?. ??ka zio?or. (zb. Veratrum lobel. - Laserpitium latifolium)   	96
+01-01-1970	31-12-2013	Astr.       	Grupa ??k zio?oro?lowych (z Astrantia major i inne)                   	97
+01-01-1970	31-12-2013	C.r.        	Wilgotna ??ka z ostro?eniem ??kowym (Cirsietum rivularis)             	98
+01-01-1970	31-12-2013	F.-G.       	??ka zio?oro?lowa z wi?zówk? b?otn? (Filipendulo-Geranietum)          	99
+01-01-1970	31-12-2013	C.-Ch.      	Zio?or. Knieci i ?wierz. Orz?s. (zb. Caltha laeta - Chaerophyllum h.) 	100
+01-01-1970	31-12-2013	Ae.-P.      	Zio?or. Podagr. I lepi??nika ró?. (Aegopodio - Petasitetum hybridi)   	101
+01-01-1970	31-12-2013	D.-S.       	Naskalna murawa górska (Dendranthemo-Seslerietum)                     	102
+01-01-1970	31-12-2013	F.p.        	Ciep?olubna murawa naskalna (Festucetum pallentis)                    	103
+01-01-1970	31-12-2013	C.v.        	Murawa z trzcinnikiem pstrym (zb. Calamagrostis varia)                	104
+01-01-1970	31-12-2013	G.r.        	Zespó? zachy?ki Roberta (Gymnocarpietum robertiani)                   	105
+01-01-1970	31-12-2013	O.-B.       	Murawa kseroter. z lebiodk? posp, i k?osownic? pierzast? (Origano-Br.)	106
+01-01-1970	31-12-2013	O.-B.n.     	naturalne                                                             	107
+01-01-1970	31-12-2013	O.-B.w.     	wtórne                                                                	108
+01-01-1970	31-12-2013	B.e.        	Murawa kserotermiczna z stok?os? prost? (zb. Bromus erectus)          	109
+01-01-1970	31-12-2013	Berb.       	Ciep?olubne zaro?la z berberysem zwyczajnym ( zw. Berberidion)        	110
+01-01-1970	31-12-2013	Pr.sp.      	Zaro?la z dominacj? tarniny (zb. Prunus spinosa)                      	111
+01-01-1970	31-12-2013	V.-C.       	Eutroficzna m?aka górska (Valeriano-Caricetum flavae)                 	112
+01-01-1970	31-12-2013	G.-S.       	Pole orne (Geranio-Silenetum gallicae)                                	113
+01-01-1970	31-12-2013	od?óg       	Od?óg                                                                 	114
+01-01-2017		Au-Q        	Aulacomnio androgynii-Quercetum                                       	61
+01-01-1970	31-12-2013	Ph.a.       	zespó? mozgi trzcinowatej (Phalaridetum arundinaceae)                 	116
+01-01-1970	31-12-2013	Sp.-G.      	zespó? szuwaru (Sparganio-Glycerietum fluitantis fragmenty)           	117
+01-01-1970	31-12-2013	skarpa      	Skarpy przydro?ne pozbawione ro?linno?ci                              	118
+01-01-1970	31-12-2013	zabud.;sad  	Zabudowania i powierzchnie mech. Zniszczone; sady                     	119
+01-01-1970	31-12-2013	C.a.-O.a.   	Corylus avellana-Oxalis acetosella                                    	120
+01-01-1970	31-12-2013	Dac.g-P.t.  	Dactylis glomerata - Poa trivialis com.                               	121
+01-01-1970	31-12-2013	C.p.-T.f.   	kompleks ??k (Campanula patula - Trisetum flavescens com.)            	122
+01-01-1970	31-12-2013	Vac.-Pic.   	Vaccinio-Piceetalia (fragm.)                                          	123
+01-01-1970	31-12-2013	P.s.-C.a.   	Pinus sylvestris-Carex alba (reliktowe laski sosnowe) Erico-Pinion    	124
+01-01-1970	31-12-2013	D.d.-Ab.    	Dryopterido dilatatae-Abietetum                                       	125
+01-01-1970	31-12-2013	A.p.-R.l.   	Acer pseudoplatanus - Ranunculus lanuginosus com.                     	126
+01-01-1970	31-12-2013	?.zio?or.   	??ka zio?oro?lowa ni?szych po?o?e? górskich                           	127
+01-01-1970	31-12-2013	Dt.gl-Fg.ab.	Dentario glandulosae-Fagetum abietosum                                	128
+01-01-1970	31-12-2013	Cr-Fg.ab.   	Carici-Fagetum abietosum                                              	129
+01-01-1970	31-12-2013	Gl.ab.      	Uboga jedlina (Galioabietetum)                                        	130
+01-01-1970		Ab-Pc.ms    	                                                                      	131
+01-01-1970		Ab-Pc.sh    	                                                                      	132
+01-01-1970		Ab-Pc.tp    	                                                                      	133
+01-01-1970		Ac.pl-Tl.pl 	                                                                      	134
+01-01-1970		Bz-Pc       	                                                                      	135
+01-01-1970		Cr.rt-Fr.fe 	                                                                      	136
+01-01-1970		Dt.ep.-Fg.as	                                                                      	137
+01-01-1970		Dt.ep.-Fg.tp	                                                                      	138
+01-01-1970		Lb-Pi.BP.PP 	                                                                      	139
+01-01-1970		Ln-At.psl   	                                                                      	140
+01-01-1970		Lz.lz-Fg.cl 	                                                                      	141
+01-01-1970		Lz.lz-Fg.dt 	                                                                      	142
+01-01-1970		Lz.lz-Fg.tp 	                                                                      	143
+01-01-1970		Pi-Ml       	                                                                      	144
+01-01-1970		Pi.m-sh     	                                                                      	145
+01-01-1970		Ab.pl.      	Abietetum polonicum                                                   	146
+01-01-1970		Ab.pl. v D.d	Abietetum polonicum v z D. dilatata                                   	147
+01-01-1970		Ab.pl. zub. 	Abietetum polonicum p. zubo?ona                                       	148
+01-01-1970		Ab-Pic-Sph  	zb. Abies alba-Picea abies-Sphagnum girgensohnii                      	149
+01-01-1970		Al.         	zb. Alnus glutinosa na siedlisku boru jod?owo-?w                      	150
+01-01-1970		Dt.gl-Fg.   	Dentario glandulosae-Fagetum                                          	151
+01-01-1970		Dt.gl-Fg.d  	Dentario glandulosae-Fagetum posta? degeneracyjna                     	152
+01-01-1970		Dt.gl-Fg.r  	Dentario glandulosae-Fagetum posta? w fazie regeneracyjnej            	153
+01-01-1970		Fr.-Aln.    	Fraxino (Circaeo) - Alnetum                                           	154
+01-01-1970		Fr.-Aln.j   	Fraxino-Alnetym posta? juvenilna                                      	155
+01-01-1970		Fr.-Aln.v.A 	Fraxino-Alnetum v. z Abies alba                                       	156
+01-01-1970		Lz.ps-Fg.   	Luzulo pilosae-Fagetum                                                	157
+01-01-1970		Mag.        	zb. ze zwi?zku Magnocaricion                                          	158
+01-01-1970		Qu.rb-Pi A  	Querco roboris-Pinetum var. z Abies                                   	159
+01-01-1970		Sc-Pc       	Salicietum pentandro-cinereae                                         	160
+01-01-1970		Tl-Cp.      	Tilio-Carpinetum                                                      	161
+01-01-1970		Tl-Cp.d     	Tilio-Carpinetum posta? degeneracyjna z Pinus sylvestris              	162
+01-01-1970		Tl-Cp.v.Ab. 	Tilio-Carpinetum v. z Abies alba                                      	163
+01-01-1970		Tl-Cp.v.Fag 	Tilio-Carpinetum v. z Fagus sylvatica                                 	164
+01-01-1970		Tl-Cp.v.Lar.	Tilio-Carpinetum v. z Larix                                           	165
+01-01-1970		zad. por.   	zadrzewienie na gruntach rolnych                                      	166
+01-01-1970		zad.leg     	zadrzewienie ??gowe                                                   	167
+01-01-1970		zad.Md      	zadrzewienie modrzewiowe                                              	168
+01-01-1970		zad.park.   	zadrzewienie parkowe                                                  	169
+01-01-1970		zb. zast.   	zbiorowiska zast?pcze                                                 	170
+01-01-2012	30-12-2014	Ep.ng-Pi.c.p	Empetro nigri-Pinetum cladonietosum i pyroletosum                     	22
+01-01-2012	30-12-2014	Ep.ng-Pi.tp 	Empetro nigri-Pinetum typicum                                         	23
+01-01-2012	30-12-2014	Fa-Qc.ms    	Fago-Quercetum molinietosum                                           	25
+01-01-2012	30-12-2014	Fa-Qc.tp    	Fago-Quercetum typicum                                                	26
+01-01-2015		As-F        	Astrantio-Fraxinetum                                                  	43
+01-01-2015		S-a-f       	Salicetum albo-fragilis                                               	44
+01-01-2012	30-12-2014	Kser.le?-zr?	Kserotermiczne zbiorowiska le?no-zaro?lowe                            	35
+01-01-2012	30-12-2014	Lb-Pi       	Leucobryo-Pinetum                                                     	37
+01-01-1970	31-12-2013	Ep.f.;M.-S. 	zbior. ?wirow. (ze zw. Epilobion fleischeri,  zb. Myricaria germanica)	115
+01-01-2015		Ca-Q        	Calamagrostio arundinaceae-Quercetum                                  	45
+01-01-2015		Mc-Q        	Molinio caeruleae-Quercetum                                           	46
+01-01-2015		Ll-Q        	Luzulo luzuloidis-Quercetum                                           	47
+01-01-2015		Ma-Q        	Molinio arundinaceae-Quercetum                                        	48
+01-01-2015		Pa-Q        	Potentillo albae-Quercetum petraeae                                   	49

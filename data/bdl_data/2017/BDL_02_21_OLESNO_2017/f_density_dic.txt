@@ -1,0 +1,23 @@
+date_from	date_to	density_cd	density_name	density_nr
+01-01-1970		LUŹ 	luźne                                             	4
+01-01-1970		PEŁ 	pełne                                             	1
+01-01-1970		PRZ 	przerywane                                        	3
+01-01-1970		UM  	umiarkowane                                       	2
+01-01-1970	01-01-2014	BK  	                                                  	7
+01-01-1970	01-01-2014	NKP 	                                                  	6
+01-01-1970	01-01-2014	NKUM	                                                  	5
+01-01-1970	01-01-2014	PG  	                                                  	7
+01-01-1970		ST  	-                                                 	6
+		B EX	bardzo ekspansywny                                	34
+		BD Ż	bardzo dobra żywotność                            	21
+		BEZ 	bez kontaktu                                      	9
+		DR Ż	dobra żywotność                                   	22
+		DS.Ż	dostateczna żywotność                             	23
+		EX  	ekspansywny                                       	33
+		M EX	mało ekspansywny                                  	31
+		NR P	nierównomiernr pełne                              	10
+		NRUM	nierównomierne umiarkowane                        	11
+		PRZG	przegęszczone                                     	12
+		SŁ Ż	słaba żywotność                                   	24
+		STOP	stopniowe                                         	13
+		Ś EX	średnio ekspansywny                               	32

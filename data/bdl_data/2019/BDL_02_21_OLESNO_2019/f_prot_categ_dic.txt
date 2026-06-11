@@ -1,0 +1,25 @@
+date_from	date_to	prot_category_cd	prot_grp_cd	prot_category_name	prot_category_nr
+01-01-1970		OCH BADAW	BADAW    	stałe pow. badaw. i dośw.     	5
+01-01-1970		OCH CENNE	PRZYR    	cenne fragm. rodz. Przyrody   	4
+01-01-1970		OCH GLEB 	GLEB     	glebochronne                  	1
+01-01-1970		OCH MIAST	WOD      	w miastach i wokół miast      	8
+01-01-1970		OCH NAS  	NAS      	nasienne                      	6
+01-01-1970		OCH OBR  	OBRON    	obronne                       	10
+01-01-1970		OCH OSTOJ	ŚRODOW   	ostoje zwierząt               	7
+01-01-1970		OCH USZK 	USZK     	trw. uszk.na sk. dział. przem.	3
+01-01-1970		OCH UZDR 	ŚRODOW   	uzdrowiskowe                  	9
+01-01-1970		OCH WOD  	WOD      	wodochronne                   	2
+01-01-1970		O CZ REKO	CZ REKONS	ochrona czynna rekonstrukcyjna	11
+01-01-1970		O CZ KULT	CZ KULT  	ochrona czynna wal.kultur.    	12
+01-01-1970		O KRAJ   	KRAJOBRAZ	ochrona krajobrazowa          	13
+01-01-1970		O CZ REN 	CZ RENAT 	ochrona czynna renaturalizując	14
+01-01-1970		O CZ STAB	CZ STABIL	ochrona czynna stabilizująca  	15
+01-01-1970		O ŚCISŁA 	ŚCISŁA   	obszar ochrony ścisłej        	16
+01-01-1970		O CZ ZERO	CZ ZEROWA	ochrona czynna zerowa         	17
+01-01-1970		9110     	9110     	Kwaśne buczyny                	18
+01-01-1970		9130     	9130     	Żyzne buczyny                 	19
+01-01-1970		9170     	9170     	Grąd środkowoeuropejski       	20
+01-01-1970		9190     	9190     	Kwaśne buczyny                	21
+01-01-1970		91D0     	91D0     	Bory i lasy bagienne          	22
+01-01-1970		91E0     	91E0     	Łęgi olszowe, jesionowe       	23
+01-01-1970		91P0     	91P0     	Wyżynny jodłowy bór mieszany  	24

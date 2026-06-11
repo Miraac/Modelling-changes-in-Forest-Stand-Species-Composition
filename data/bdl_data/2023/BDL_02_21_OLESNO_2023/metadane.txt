@@ -1,0 +1,7 @@
+Kod rdlp: 02
+Nazwa rdlp: KATOWICE                      
+Kod nadleśnictwa:  21
+Nazwa nadleśnictwa:  Olesno                        
+Rok stanu danych: 2023
+Pochodzenie danych: BDL
+Data wytworzenia danych: 2023-06-12

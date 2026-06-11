@@ -1,0 +1,103 @@
+﻿Kod rdlp: 02
+Nazwa rdlp: KATOWICE                      
+Kod nadleśnictwa:  21
+Nazwa nadleśnictwa:  OLESNO                        
+Rok stanu danych: 2015
+Pochodzenie danych: BDL
+Data wytworzenia danych: 2016-07-08
+
+Opis poszczególnych pól z udostępnianych plików (separatorem w plikach tekstowych jest znak tabulacji):
+
+F_ARODES
+NAZWA POLA		OPIS
+adress_forest		adres leśny
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+
+F_AROD_STOREY
+NAZWA POLA		OPIS 
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+density_cd		zwarcie
+mixture_cd		zmieszanie
+standdensity_index	zadrzewienie
+tree_stock_cd		zagęszczenie
+st_rank_order_act	ranga warstwy
+storey_cd  		kod warstwy
+
+F_SUBAREA
+NAZWA POLA		OPIS
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+area_type_cd		rodzaj powierzchni
+site_type_cd		typ siedliskowy lasu
+moisture_cd		wariant uwilgotnienia gleby
+degradation_cd		stopień degradacji siedliska
+soil_subptype_cd	typ + podtyp gleby
+plant_comm_cd		zespół roślinny
+stand_struct_cd		budowa pionowa drzewostanu
+forest_func_cd		funkcja lasu
+silviculture_cd		gospodarstwo
+rotation_age		wiek rębności
+sub_area		powierzchnia
+veg_cover_cd		rodzaj pokrywy
+damage_degree		procent uszkodzenia
+cause_cd		przyczyna uszkodzenia
+
+F_AROD_CUE
+NAZWA POLA		OPIS
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+site_nr			numer działki
+measure_cd		kod grupy czynności
+urgency			pilność danej czynności
+cutting_nr		liczba nawrotów
+cutting_area		powierzchnia manipulacyjna
+large_timber_perc	procent grubizny
+cue_rank_order	numer kolejny wskazówki
+
+F_STOREY_SPECIES
+NAZWA POLA		OPIS
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+storey_cd		nazwa warstwy
+sp_rank_order_act	ranga gatunku w warstwie
+species_cd		kod gatunku
+species_age		wiek
+part_cd_act		udział
+height			wysokość
+bhd			pierśnica
+volume			miąższość
+
+F_INSPECTORATE
+NAZWA POLA		OPIS
+arodes_int_num		numer powierzchni
+a_year			rok stanu danych
+inspectorate_name	nazwa nadleśnictwa
+
+F_AROD_CATEGORY
+NAZWA POLA		OPIS
+arodes_int_num		numer powierzchni
+prot_category_cd		kod kategorii ochronności
+prot_rank_order		ranga ochronności
+a_year			rok stanu danych
+
+G_SUBAREA & G_COMPARTMENT
+NAZWA POLA		OPIS
+a_i_num         numer powierzchni - pełna anzwa pola to arodes_int_num
+a_year			rok stanu danych
+
+TABELE SŁOWNIKOWE:
+f_forest_func_dic - słownik funkcji lasu (gospodarcze, ochronne, rezerwaty itp.)
+f_prot_categ_dic - słownik kategorii ochronności (glebochronne, wodochronne itp.)
+f_area_type_dic - słownik rodzajów powierzchni w wydzieleniu
+f_density_dic - słownik rodzajów zwarcia
+f_mixture_dic - słownik rodzajów zmieszania
+f_part_dic - słownik udziałów gatunków
+f_plant_dic - słownik zawiera informacje o roślinach takie jak nazwa i stopień zagrożenia
+f_site_type_dic - słownik zawiera dane o typach siedliskowych lasu
+f_storey_dic - słownik warstw drzewostanu
+f_tree_species_dic - słownik gatunków drzew
+
+POŁĄCZENIE TABEL:
+Rekordy w poszczególnych tabelach oraz w warstwie G_SUBAREA należy ze sobą połączyć używając numeru wewnętrznego powierzchni (arodes_int_num) i roku stanu danych (a_year). Dodatkowo, rekordy z tabel F_AROD_STOREY i F_STOREY_SPECIES są ze sobą łączone po kodzie warstwy (storey_cd).

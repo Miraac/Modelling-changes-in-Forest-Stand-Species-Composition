@@ -84,4 +84,6 @@ Keep Best Match
 Standardize Geometry
    ↓
 Matched Dataset
+   ↓
+Merge into one layer
 ```

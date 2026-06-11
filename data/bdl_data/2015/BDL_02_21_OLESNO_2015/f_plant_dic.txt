@@ -1,0 +1,1221 @@
+date_from	date_to	plant_cd	plant_name	plant_nr	red_book_cd	status_cd	natura_fl	strefa_fl	prior_fl
+01-01-1970		SYS.ŁUS	szyszkowiec łuskowaty         	829			N		
+01-01-1970		WCH.GAJ	wiechlina gajowa              	963			N		
+01-01-1970		ALD.PĘC	aldrowanda pęcherzykowata     	1	CR  	sbco	T	T	
+01-01-1970		AMY.LAP	amylek lapoński               	1120		s   	N		
+01-01-1970		ARC.LIT	dzięgiel (arcydzięgiel )litwor	116		s   	N		
+01-01-1970		ARN.GÓR	arnika górska                 	2		sc  	N		
+01-01-1970		AST.GAW	aster gawędka                 	3		s   	N		
+01-01-1970		AST.SOL	aster solny                   	4		sc  	N		
+01-01-1970		BAB.GÓR	babka górska                  	5	VU  		N		
+01-01-1970		BAB.NAD	babka nadmorska               	6	VU  	sc  	N		
+01-01-1970		BAB.PIE	babka pierzasta               	7	CR  	sc  	N		
+01-01-1970		BAG.DRB	bagniczka drobna              	11		s   	N		
+01-01-1970		BAG.PŁW	bagniczka pływająca           	12		s   	N		
+01-01-1970		BAG.SPP	bagnik - rodzaj               	13		s   	N		
+01-01-1970		BAG.TOR	bagnica torfowa               	10		s   	N		
+01-01-1970		BAG.ZDR	bagnik zdrojowy               	14			N		
+01-01-1970		BAR.POS	barwinek pospolity            	18		c   	N		
+01-01-1970		BAR.SPE	barwinek - rodzaj             	17		c   	N		
+01-01-1970		BAR.ZWY	barszcz zwyczajny             	16			N		
+01-01-1970		BAŻ.CZR	bażyna czarna                 	19			N		
+01-01-1970		BDR.SP 	biedronecznik - wszystkie gatu	1164		s   	N		
+01-01-1970		BDZ.CCH	bodziszek cuchnący            	33			N		
+01-01-1970		BDZ.LEŚ	bodziszek leśny               	34			N		
+01-01-1970		BDZ.SPE	bodziszek - rodzaj            	32			N		
+01-01-1970		BDZ.ŻŁB	bodziszek żałobny             	35			N		
+01-01-1970		BEZ.HEB	bez hebd                      	20			N		
+01-01-1970		BEZ.OKR	bezlist okrywowy              	21		s   	T		
+01-01-1970		BGN.POS	bagno zwyczajne               	15		s   	N		
+01-01-1970		BGN.WID	bagiennik widłakowaty         	8		s   	N		
+01-01-1970		BGN.ŻMI	bagiennik żmijowaty           	9		s   	N		
+01-01-1970		BIC.TRJ	biczyca trójwrębna            	23		c   	N		
+01-01-1970		BIE.JAŁ	bielistka jałowcowata         	24		c   	N		
+01-01-1970		BIE.SIW	bielistka siwa                	25		c   	N		
+01-01-1970		BKW.ZWY	bukwica zwyczajna             	48			N		
+01-01-1970		BLK.KUR	bluszczyk kurdybanek          	28			N		
+01-01-1970		BLU.POS	bluszcz pospolity             	27		c   	N		
+01-01-1970		BLŹ.PST	bliźniaczka psia trawka       	26			N		
+01-01-1970		BŁT.WEŁ	błotniszek wełnisty           	55		s   	N		
+01-01-1970		BŁW.CZR	buławnik czerwony             	50	EN  	s   	N		
+01-01-1970		BŁW.MIE	buławnik mieczolistny         	51		s   	N		
+01-01-1970		BŁW.SPP	buławnik - rodzaj             	49		s   	N		
+01-01-1970		BŁW.WLK	buławnik wielkokwiatowy       	52		s   	N		
+01-01-1970		BŁY.SP 	błyskotka - wszystkie gatunki 	1200		s   	N		
+01-01-1970		BŁY.SPE	błyskotka - rodzaj            	56			N		
+01-01-1970		WYC.ŁĄK							
+01-01-1970		BŁY.WŁS	błyszcze włoskowate           	57		s   	N		
+01-01-1970		BNC.CZW	bniec czerwony                	29			N		
+01-01-1970		BOB.TRJ	bobrek trójlistkowy           	30		cp  	N		
+01-01-1970		BOC.NAS	boczeń nastroszony            	31		s   	N		
+01-01-1970		BOR.BAG	borówka bagienna              	36			N		
+01-01-1970		BOR.BRU	borówka brusznica             	37			N		
+01-01-1970		BOR.CZR	borówka czarna                	38			N		
+01-01-1970		BOR.KOR	borowik korzeniasty           	1092		s   	N		
+01-01-1970		BOR.KRL	borowik królewski             	1093		s   	N		
+01-01-1970		BRD.KĘD	brodaczka kędzierzawa         	1212		so  	N	T	
+01-01-1970		BRD.KĘP	brodaczka kępkowa             	1213		so  	N	T	
+01-01-1970		BRD.SP 	brodaczka - wszystkie gatunki 	1193		s   	N		
+01-01-1970		BRD.SPE	brodaczkowate -rodzaj         	39			N		
+01-01-1970		BRD.ZWY	brodaczka zwyczajna           	1214		so  	N	T	
+01-01-1970		BRN.DEL	brunka Delisa                 	1165		s   	N		
+01-01-1970		BRO.CZY	brodawkowiec czysty           	40		cp  	N		
+01-01-1970		BRO.RAN	brodek Randa                  	41		s   	N		
+01-01-1970		BRO.ZWI	brodek zwisły                 	42		s   	N		
+01-01-1970		BRZ.JED	brzeżyca jednokwiatowa        	43	EN  	s   	N		
+01-01-1970		BRZ.KA 	brzoza karłowata              	45	EN  	s   	N		
+01-01-1970		BRZ.N  	brzoza niska                  	46	EN  	sc  	N		
+01-01-1970		BRZ.OJC	brzoza ojcowska               	47	VU  	sc  	N		
+01-01-1970		BRZ.SZF	brzoza Szafera                	44	VU  		N		
+01-01-1970		BUL.SPŁ	buławka spłaszczona           	1127		s   	N		
+01-01-1970		BUŁ.OBC	buławka obcięta               	1125		s   	N		
+01-01-1970		BUŁ.PAŁ	buławka pałeczkowata          	1126		s   	N		
+01-01-1970		BYL.PON	bylica pontyjska              	53	CR  		N		
+01-01-1970		BYL.SKA	bylica skalna                 	54	LR  		N		
+01-01-1970		BZR.CZT	bezrąbek czterokanciasty      	22		s   	N		
+01-01-1970		CEB.DWU	cebulica dwulistna            	58		s   	N		
+01-01-1970		CEN.NAD	centuria nadbrzeżna           	60	VU  	s   	N		
+01-01-1970		CEN.POS	centuria pospolita            	61		s   	N		
+01-01-1970		CEN.SPP	centuria - rodzaj             	59		s   	N		
+01-01-1970		CHA.PÓŁ	chamadafne północna           	63	EN  	s   	N		
+01-01-1970		CHB.KOT	chaber Kotschyego             	62	LR  		N		
+01-01-1970		CHK.SPE	chruścik - rodzaj             	66			N		
+01-01-1970		CHM.ZWY	chmiel zwyczajny              	64			N		
+01-01-1970		CHR.ALP	chrobotek alpejski            	1145		s   	N		
+01-01-1970		CHR.CZA	chrobotek czarniawy           	1146		s   	N		
+01-01-1970		CHR.LEŚ	chrobotek leśny               	1202		c   	N		
+01-01-1970		CHR.NAJ	chrobotek najeżony            	1203		c   	N		
+01-01-1970		CHR.REN	chrobotek reniferowy          	1204		c   	N		
+01-01-1970		CHR.SMK	chrobotek smukły              	1205		c   	N		
+01-01-1970		CHR.SP 	chróścik - wszystkie gatunki  	1148		s   	N		
+01-01-1970		CHR.SPE	chrobotki - rodzaj            	65			N		
+01-01-1970		CIB.ŻÓŁ	cibora żółta                  	68	VU  		N		
+01-01-1970		CIE.CZR	ciemiernik czerwonawy         	69	LR  	s   	N		
+01-01-1970		CIE.SP 	cienik - wszystkie gatunki    	1167		s   	N		
+01-01-1970		CIE.WIO	cieszynianka wiosenna         	74		s   	N		
+01-01-1970		CIS.POS	cis pospolity                 	75	VU  	s   	N		
+01-01-1970		CMŻ.BIA	ciemiężyca biała              	71		sc  	N		
+01-01-1970		CMŻ.CZR	ciemiężyca czarna             	72	CR  	sbo 	N	T	
+01-01-1970		CMŻ.SPE	ciemiężyca - rodzaj           	70			N		
+01-01-1970		CMŻ.ZLN	ciemiężyca zielona            	73		s   	N		
+01-01-1970		CYK.PUR	cyklamen purpurowy            	76	CR  	sb  	N		
+01-01-1970		CZA.MZI	czasznik modrozielony         	1149		s   	N		
+01-01-1970		CZB.DEL	czubek delikatny              	94		s   	N		
+01-01-1970		CZB.GŁÓ	czubek główkowaty             	95		s   	N		
+01-01-1970		CZB.RUT	czubek Ruthego                	93		s   	N		
+01-01-1970		CZE.ALP	czerniaczek alpejski          	1166		s   	N		
+01-01-1970		CZE.GRZ	czechrzyca grzebieniowata     	84	CR  		N		
+01-01-1970		CZK.POS	czosnaczek pospolity          	88			N		
+01-01-1970		CZM.BŁO	czermień błotna               	86			N		
+01-01-1970		CZM.SKL	czeremcha skalna              	85	LR  		N		
+01-01-1970		CZR.DTR	czareczka długotrzonkowa      	1097		s   	N		
+01-01-1970		CZR.GRN	czerniec gronkowy             	87			N		
+01-01-1970		CZR.KLU	czarcikęsik Kluka             	77	VU  	sc  	N		
+01-01-1970		CZR.SP 	czarka - wszystkie gatunki    	1098		s   	N		
+01-01-1970		CZS.KUL	czosnek kulisty               	89	CR  		N		
+01-01-1970		CZS.MOD	czasznik modrozielony         	83			N		
+01-01-1970		CZS.NIE	czosnek niedźwiedzi           	90		c   	N		
+01-01-1970		CZS.SYB	czosnek syberyjski            	91	VU  	s   	N		
+01-01-1970		CZS.SZT	czosnek sztywny               	92	EX  		N		
+01-01-1970		CZŚ.LEŚ	czyściec leśny                	97			N		
+01-01-1970		CZT.BŁT	czartawa błotna               	79			N		
+01-01-1970		CZT.DRB	czartawa drobna               	80			N		
+01-01-1970		CZT.POS	czartawa pospolita            	81			N		
+01-01-1970		CZT.PŚR	czartawa pośrednia            	82			N		
+01-01-1970		CZT.SPE	czartawa - rodzaj             	78			N		
+01-01-1970		CZW.POS	czworolist pospolity          	96			N		
+01-01-1970		DĄB.ROZ	dąbrówka rozłogowa            	132			N		
+01-01-1970		DB.OMS 	dąb omszony                   	131	EN  		N		
+01-01-1970		DBK.DRZ	drabik drzewkowaty            	101		c   	N		
+01-01-1970		DBK.SPE	drabik - rodzaj               	100			N		
+01-01-1970		DER.SZW	dereń szwedzki                	98	EX  		N		
+01-01-1970		DIS.MIC	dichostylis Micheala          	99	EX  		N		
+01-01-1970		DŁG.KRÓ	długosz królewski             	134		s   	N		
+01-01-1970		DŁG.PIŁ	długoszyj piłkowany           	135		s   	N		
+01-01-1970		DŁG.SPE	długosz - rodzaj              	133			N		
+01-01-1970		DOŁ.SP 	dołczanka - wszystkie gatunki 	1160		s   	N		
+01-01-1970		DPŚ.CES	dwupierścieniak cesarski      	1102		s   	N		
+01-01-1970		DRA.MRO	drabinkowiec mroczny          	102		s   	N		
+01-01-1970		DRO.ŁUK	drobniaczek łukowaty          	105		s   	N		
+01-01-1970		DRO.ROZ	drobniaczek rozłożysty        	103		s   	N		
+01-01-1970		DRO.WAP	drobniaczek wapienny          	104		s   	N		
+01-01-1970		DSŁ.BEZ	dziewięćsił bezłodygowy       	109		s   	N		
+01-01-1970		DSŁ.POP	dziewięćsił popłocholistny    	110	VU  	sc  	T		
+01-01-1970		DWN.WON	dzwonecznik wonny             	121		sbc 	T		
+01-01-1970		DWU.MSZ	dwulistnik muszy              	106	VU  	sc  	N		
+01-01-1970		DYP.JSL	dyptam jesionolistny          	107	CR  	sb  	N		
+01-01-1970		DZB.BRU	dzióbkowiec bruzdowany        	120		c   	N		
+01-01-1970		DZB.ZET	dzióbkowiec Zetterstedta      	119		c   	N		
+01-01-1970		DZI.CZT	dziurawiec czteroboczny       	112			N		
+01-01-1970		DZI.NAD	dziurawiec nadobny            	113		s   	N		
+01-01-1970		DZI.SPE	dziurawiec - rodzaj           	111			N		
+01-01-1970		DZI.WYT	dziurawiec wytworny           	114	EN  	sbc 	N		
+01-01-1970		DZI.ZWY	dziurawiec zwyczajny          	115			N		
+01-01-1970		DZL.LEŚ	dzięgiel leśny                	118			N		
+01-01-1970		DZL.SPE	dzięgiel - rodzaj             	117			N		
+01-01-1970		DZN.AUS	dziewanna austriacka          	108	VU  		N		
+01-01-1970		DZW.BOL	dzwonek boloński              	123		sc  	N		
+01-01-1970		DZW.BRO	dzwonek brodaty               	124	EN  	s   	N		
+01-01-1970		DZW.BRZ	dzwonek brzoskwiniolistny     	125			N		
+01-01-1970		DZW.KAR	dzwonek karkonoski            	1091			T		T
+01-01-1970		DZW.KRK	dzwonek karkonowski           	126	EN  	sb  	N		
+01-01-1970		DZW.PIŁ	dzwonek piłkowany             	127	VU  	sb  	T		T
+01-01-1970		DZW.POK	dzwonek pokrzywolistny        	128			N		
+01-01-1970		DZW.SPE	dzwonek - rodzaj              	122			N		
+01-01-1970		DZW.SYB	dzwonek syberyjski            	129		sc  	N		
+01-01-1970		DZW.SZR	dzwonek szerokolistny         	130		s   	N		
+01-01-1970		DZW.WON	dzwonecznik wonny             	1087			T		
+01-01-1970		ELI.WOD	elisma wodna                  	136	EN  	sbo 	T	T	
+01-01-1970		FAŁ.SZE	fałdownik szeleszczący        	139		c   	N		
+01-01-1970		FLG.OLB	flagowiec olbrzymi            	1099		s   	N		
+01-01-1970		FŁD.NAS	fałdownik nastroszony         	137		cp  	N		
+01-01-1970		FŁD.ODG	fałdownik odgięty             	138			N		
+01-01-1970		FŁK.BAG	fiołek bagienny               	142	CR  	s   	N		
+01-01-1970		FŁK.BŁO	fiołek błotny                 	143			N		
+01-01-1970		FŁK.LEŚ	fiołek leśny                  	144			N		
+01-01-1970		FŁK.MOK	fiołek modkradłowy            	145		sc  	N		
+01-01-1970		FŁK.PRZ	fiołek przedziwny             	146			N		
+01-01-1970		FŁK.PSI	fiołek psi                    	147			N		
+01-01-1970		FŁK.RIV	fiołek Rivina                 	141			N		
+01-01-1970		FŁK.SPE	fiołek - rodzaj               	140			N		
+01-01-1970		FŁK.TOR	fiołek torfowy                	148	CR  	s   	N		
+01-01-1970		GAJ.KRD	gajniczek krótkodzióbkowy     	150		s   	N		
+01-01-1970		GAJ.ZÓŁ	gajowiec żółty                	152			N		
+01-01-1970		GAŁ.KUL	gałuszka kulecznica           	153	CR  	sbc 	N		
+01-01-1970		GĄS.OLB	gąska olbrzymia               	1103		s   	N		
+01-01-1970		GĘS.USZ	gęsiówka uszkowata            	221	CR  		N		
+01-01-1970		GJN.LŚN	gajnik lśniący                	151		c   	N		
+01-01-1970		GLS.JAS	glistnik jaskółcze ziele      	154			N		
+01-01-1970		GŁA.PAP	gładysz paprociowaty          	216		s   	N		
+01-01-1970		GŁO.KUT	głodek kutnerowaty            	217	VU  		N		
+01-01-1970		GŁO.MRO	głodek mroźny                 	218	EN  		N		
+01-01-1970		GŁW.ŁAŃ	głowiak łańcuszkowaty         	219		s   	N		
+01-01-1970		GŁW.POS	głowienka pospolita           	220			N		
+01-01-1970		GNI.HAC	gnidosz Hacqueta              	156	VU  	s   	N		
+01-01-1970		GNI.KRL	gnidosz królewski             	157		s   	N		
+01-01-1970		GNI.ROZ	gnidosz rozesłany             	158		s   	N		
+01-01-1970		GNI.SPP	gnidosz - rodzaj              	155		s   	N		
+01-01-1970		GNI.SUD	gnidosz sudecki               	159	EN  	s   	T		
+01-01-1970		GNŹ.LEŚ	gnieźnik leśny                	160		s   	N		
+01-01-1970		GOŁ.BIA	gołek białawy                 	175		s   	N		
+01-01-1970		GOR.BAŁ	goryczuszka (goryczka) bałtyc.	167		sc  	T		
+01-01-1970		GOR.BŁT	goryczuszka (goryczka) błotna 	168		sc  	N		
+01-01-1970		GOR.CZS	goryczuszka (goryczka) czeska 	165		sbc 	N		T
+01-01-1970		GOR.KRZ	goryczka krzyżowa             	162		sc  	N		
+01-01-1970		GOR.POL	goryczuszka (goryczka) polna  	169		sc  	N		
+01-01-1970		GOR.SPE	goryczka - rodzaj             	161		s   	N		
+01-01-1970		GOR.SPP	goryczuszka - rodzaj          	170		s   	N		
+01-01-1970		GOR.TRO	goryczka trojeściowa          	163		s   	N		
+01-01-1970		GOR.WET	goryczuszka (goryczka) Wettst.	166		sc  	N		
+01-01-1970		GOR.WSL	goryczka wąskolistna          	164		sc  	N		
+01-01-1970		GÓŁ.DŁU	gółka długoostrogowa          	222		sc  	N		
+01-01-1970		GÓŁ.WON	gółka wonna                   	223		s   	N		
+01-01-1970		GRA.PŁC	granicznik płucnik            	1211		so  	N	T	
+01-01-1970		GRA.SP 	granicznik - wszystkie gatunki	1150		sbo 	N		
+01-01-1970		GRA.SPE	granicznikowate - rodzaj      	189			N		
+01-01-1970		GRĄ.DRO	grążel drobny                 	208	VU  	s   	N		
+01-01-1970		GRĄ.ŻÓŁ	grążel żółty                  	209		c   	N		
+01-01-1970		GRB.WOD	grzybieńczyk wodny            	207	VU  	s   	N		
+01-01-1970		GRO.CZN	groszek czerniejacy           	191			N		
+01-01-1970		GRO.LEŚ	groszek leśny                 	192			N		
+01-01-1970		GRO.PAN	groszek pannoński             	193	VU  		N		
+01-01-1970		GRO.PRZ	groszek wielkoprzylistkowy    	197	VU  	sc  	N		
+01-01-1970		GRO.SKD	groszek skrzydlasty           	194			N		
+01-01-1970		GRO.SPE	groszek - rodzaj              	190			N		
+01-01-1970		GRO.SZE	groszek szerokokwiatowy       	195			N		
+01-01-1970		GRO.SZL	groszek szerokolistny         	196	EN  	sc  	N		
+01-01-1970		GRO.WSK	groszek wschodniokarpacki     	199		s   	N		
+01-01-1970		GRO.WSN	groszek wiosenny              	198			N		
+01-01-1970		GRU.JDK	gruszyczka jednokwiatowa      	201			N		
+01-01-1970		GRU.JDN	gruszyczka jednostronna       	202			N		
+01-01-1970		GRU.MNI	gruszyczka mniejsza           	203			N		
+01-01-1970		GRU.SPE	gruszyczka - rodzaj           	200			N		
+01-01-1970		GRU.ZIE	gruszyczka zielonawa          	204			N		
+01-01-1970		GRZ.BIA	grzybienie białe              	205		c   	N		
+01-01-1970		GRZ.PÓŁ	grzybienie północne           	206	VU  	s   	N		
+01-01-1970		GSZ.BŁT	gorysz błotny                 	172			N		
+01-01-1970		GSZ.PAG	gorysz pagórkowy              	173			N		
+01-01-1970		GSZ.SIN	gorysz siny                   	174			N		
+01-01-1970		GSZ.SPE	gorysz - rodzaj               	171			N		
+01-01-1970		GWI.WOR	gwiaździanka workowata        	215		sc  	N		
+01-01-1970		GWZ.BŁT	gwiazdnica błotna             	211			N		
+01-01-1970		GWZ.DŁG	gwiazdnica długolistna        	212			N		
+01-01-1970		GWZ.GAJ	gwiazdnica gajowa             	213			N		
+01-01-1970		GWZ.SP 	gwiazdosz - wszystkie gatunki 	1105		s   	N		
+01-01-1970		GWZ.SPE	gwiazdnica - rodzaj           	210			N		
+01-01-1970		GWZ.WLK	gwiazdnica wielkokwiatowa     	214			N		
+01-01-1970		GŹK.KAR	goździk kartuzek              	177			N		
+01-01-1970		GŹK.KOS	goździk kosmaty               	178		sc  	N		
+01-01-1970		GŹK.KRP	goździk kropkowany            	179			N		
+01-01-1970		GŹK.LOD	goździk lodowcowy             	180		s   	N		
+01-01-1970		GŹK.LŚN	goździk lśniący               	181	EX  	s   	T		T
+01-01-1970		GŹK.ŁYS	goździk łysy                  	188	EX  		N		
+01-01-1970		GŹK.OKZ	goździk okazały               	182		s   	N		
+01-01-1970		GŹK.PIA	goździk piaskowy              	183		s   	N		
+01-01-1970		GŹK.POS	goździk postrzępiony          	184		s   	N		
+01-01-1970		GŹK.PYS	goździk pyszny                	185		sc  	N		
+01-01-1970		GŹK.SIN	goździk siny                  	186	VU  	sc  	N		
+01-01-1970		GŹK.SKU	goździk skupiony              	187		s   	N		
+01-01-1970		GŹK.SPE	goździk - rodzaj              	176			N		
+01-01-1970		HAC.BŁY	haczykowiec błyszczący        	224		s   	N		
+01-01-1970		IRG.KUT	irga kutnerowata              	225	CR  		N		
+01-01-1970		IZG.PRZ	izgrzyca przyziemna           	226			N		
+01-01-1970		JAŁ.SAW	jałowiec sawina               	250	VU  		N		
+01-01-1970		JAM.BBR	jamczatka białobrunatna       	1100		s   	N		
+01-01-1970		JAN.SPE	janowiec - rodzaj             	227			N		
+01-01-1970		JAS.MOR	jaskrawiec morski             	1201		s   	N		
+01-01-1970		JED.HOO	jednoczepek Hookera           	251		s   	N		
+01-01-1970		JEZ.GIĘ	jezierza giętka (najcieńsza)  	252	EX  	sbc 	T		
+01-01-1970		JEZ.MNJ	jezierza mniejsza             	253		s   	N		
+01-01-1970		JEŻ.FŁD	jeżyna fałdowana              	257			N		
+01-01-1970		JEŻ.NUT	jeżyna nutkajska              	258			N		
+01-01-1970		JEŻ.PCH	jeżyna pachnąca               	259			N		
+01-01-1970		JEŻ.RDZ	jeżyna rdzawa                 	260			N		
+01-01-1970		JEŻ.SPE	jeżyna - rodzaj               	256			N		
+01-01-1970		JEŻ.STP	jeżyna strzepolistna          	261			N		
+01-01-1970		JEŻ.ZWY	jeżolist zwyczajny            	255		s   	N		
+01-01-1970		JĘZ.SPE	języcznik - rodzaj            	264			N		
+01-01-1970		JĘZ.SYB	języczka syberyjska           	263	CR  	sbc 	T		
+01-01-1970		JĘZ.ZWY	języcznik zwyczajny           	265		s   	N		
+01-01-1970		JOD.GÓR	jodłownica górska             	1107		s   	N		
+01-01-1970		JOD.POS	jodłówka pospolita            	262		c   	N		
+01-01-1970		JRZ.B  	jarząb brekina                	229		s   	N		
+01-01-1970		JRZ.NSP	jarząb nieszypułkowy          	230	VU  		N		
+01-01-1970		JRZ.S  	jarząb szwedzki               	231	EN  	s   	N		
+01-01-1970		JRZ.WIĘ	jarzmianka większa            	228			N		
+01-01-1970		JSK.ILI	jaskier illiryjski            	234	CR  	sbc 	N		
+01-01-1970		JSK.KOS	jaskier kosmaty               	236			N		
+01-01-1970		JSK.KSZ	jaskier kaszubski             	235			N		
+01-01-1970		JSK.PĘD	włosienicznik (jaskier) pędzel	1002	VU  		N		
+01-01-1970		JSK.PSK	jasieniec piaskowy            	232			N		
+01-01-1970		JSK.ROZ	jaskier rozesłany             	237			N		
+01-01-1970		JSK.SPE	jaskier - rodzaj              	233			N		
+01-01-1970		JSK.WLK	jaskier wielokwiatowy         	238			N		
+01-01-1970		JSK.ZWI	jaskier zwisły                	239			N		
+01-01-1970		JSN.BIA	jasnota biała                 	241			N		
+01-01-1970		JSN.PLA	jasnota plamista              	242			N		
+01-01-1970		JSN.PUR	jasnota purpurowa             	243			N		
+01-01-1970		JSN.SPE	jasnota - rodzaj              	240			N		
+01-01-1970		JST.BLD	jastrzębiec baldaszkowy       	246			N		
+01-01-1970		JST.KOS	jastrzębiec kosmaczek         	247			N		
+01-01-1970		JST.LCH	jastrzębiec Lachenala         	245			N		
+01-01-1970		JST.LEŚ	jastrzębiec leśny             	248			N		
+01-01-1970		JST.SPE	jastrzębiec - rodzaj          	244			N		
+01-01-1970		JST.WŁO	jastrzębiec włosisty          	249	VU  		N		
+01-01-1970		JŻG.POK	jeżogłówka pokrewna           	254	EN  		N		
+01-01-1970		KAL.DSK	kaldezja dziewięciornikowata  	266	CR  	sbc 	T		
+01-01-1970		KAL.K  	kalina koralowa               	267		c   	N		
+01-01-1970		KAR.BEZ	karmnik bezpłatkowy           	269	VU  		N		
+01-01-1970		KAR.BRD	karlinka brodawkowata         	1147		s   	N		
+01-01-1970		KAR.NAD	karmnik nadmorski             	270	EX  		N		
+01-01-1970		KAR.OŚC	karmnik ościsty               	271	CR  		N		
+01-01-1970		KAR.POS	karbieniec pospolity          	268			N		
+01-01-1970		KCK.KAP	kukuczka kapturkowata         	343	EN  	so  	N	T	
+01-01-1970		KĘD.KRU	kędzierzawka krucha           	357		s   	N		
+01-01-1970		KĘD.ŻÓŁ	kędzierzawka żółtozielona     	358		s   	N		
+01-01-1970		KIE.ZAR	kielisznik zaroślowy          	272			N		
+01-01-1970		KIK.ZOS	kiksja zgiętoostrogowa        	273	CR  		N		
+01-01-1970		KKR.DRO	kokorycz drobna               	277	VU  	s   	N		
+01-01-1970		KKR.PEŁ	kokorycz pełna                	278			N		
+01-01-1970		KKR.PUS	kokorycz pusta                	279			N		
+01-01-1970		KKR.SPE	kokorycz - rodzaj             	276			N		
+01-01-1970		KKR.WĄT	kokorycz wątła                	280			N		
+01-01-1970		KŁO.MKK	kłosówka miękka               	355			N		
+01-01-1970		KŁO.P  	kłokołoczka południowa        	351		s   	N		
+01-01-1970		KŁO.WIE	kłoć wiechowata               	356		s   	N		
+01-01-1970		KŁS.LEŚ	kłosownica leśna              	353			N		
+01-01-1970		KŁS.PIE	kłosownica pierzasta          	354			N		
+01-01-1970		KŁS.SPE	kłosownica - rodzaj           	352			N		
+01-01-1970		KNĆ.BŁT	knieć błotna                  	274			N		
+01-01-1970		KNI.DŁG	koniczyna długokłosowa        	288			N		
+01-01-1970		KNI.DWU	koniczyna dwukłosowa          	287			N		
+01-01-1970		KNI.SPE	koniczyna - rodzaj            	286			N		
+01-01-1970		KNW.DWL	konwalijka dwulistna          	292			N		
+01-01-1970		KOB.SP 	kobiernik - wszystkie gatunki 	1168		sbo 	N		
+01-01-1970		KOC.PIA	kocanki piaskowe              	275		cp  	N		
+01-01-1970		KOK.OKŁ	kokoryczka okółkowa           	282			N		
+01-01-1970		KOK.SPE	kokoryczka - rodzaj           	281			N		
+01-01-1970		KOK.WLK	kokoryczka wielokwiatowa      	283			N		
+01-01-1970		KOK.WON	kokoryczka wonna              	284			N		
+01-01-1970		KOL.DEL	koleantus delikatny           	285		s   	N		
+01-01-1970		KOL.SP 	kolczakówka - wszystkie gatunk	1109		s   	N		
+01-01-1970		KON.BŁT	konitrut błotny               	290		sc  	N		
+01-01-1970		KON.MAJ	konwalia majowa               	291		cp  	N		
+01-01-1970		KON.SYB	konietlica syberyjska         	289	LR  		N		
+01-01-1970		KOP.POS	kopytnik pospolity            	293		cp  	N		
+01-01-1970		KOR.OZD	koronica ozdobna              	1112		s   	N		
+01-01-1970		KOR.RZG	koralinka rozgałęziona        	1169		s   	N		
+01-01-1970		KOS.BEZ	kosaciec bezlistny            	294	VU  	sc  	N		
+01-01-1970		KOS.SPE	kosaćce - rodzaj              	299			N		
+01-01-1970		KOS.SYB	kosaciec syberyjski           	295		sc  	N		
+01-01-1970		KOS.TRW	kosaciec trawolistny          	296	EW  		N		
+01-01-1970		KOS.ŻÓŁ	kosaciec żółty                	297			N		
+01-01-1970		KOŚ.STO	koślaczek stożkowaty          	321	EX  		N		
+01-01-1970		KOT.ORZ	kotewka orzech wodny          	316	CR  	sbc 	N		
+01-01-1970		KOZ.BZO	kozłek bzowy                  	318			N		
+01-01-1970		KOZ.LEK	kozłek lekarski               	319			N		
+01-01-1970		KOZ.SPE	kozłek - rodzaj               	317			N		
+01-01-1970		KOZ.TRJ	kozłek trojlistkowy           	320			N		
+01-01-1970		KRĄ.ŻYŁ	krążkówka żyłkowana           	1129		s   	N		
+01-01-1970		KRC.JSN	kręczynka jesienna            	337	CR  	sbc 	N		
+01-01-1970		KRO.LAH	kropidło Lachenala            	322	CR  		N		
+01-01-1970		KRT.NAM	krótkosz namurnikowy          	338		s   	N		
+01-01-1970		KRU    	kruszyna pospolita            	327		cp  	N		
+01-01-1970		KRU.DRB	kruszczyk drobnolistny        	324	EN  	s   	N		
+01-01-1970		KRU.PŁB	kruszczyk połabski            	325	VU  	s   	N		
+01-01-1970		KRU.SP 	kruszownica - wszystkie gatunk	1153		s   	N		
+01-01-1970		KRU.SPP	kruszczyk - rodzaj            	323		s   	N		
+01-01-1970		KRU.SZR	kruszczyk szerokolistny       	326		s   	N		
+01-01-1970		KRW.WYP	krwawnik wyprostowany         	330	DD  		N		
+01-01-1970		KRZ.KOR	krzywoszyj korzeniowy         	335		s   	N		
+01-01-1970		KRZ.POD	krzywoząb podsadnikowy        	336		s   	N		
+01-01-1970		KRZ.POG	krzywoszczeć pogięta          	333		s   	N		
+01-01-1970		KRZ.SCH	krzywoszczeć Schimpera        	332		s   	N		
+01-01-1970		KRZ.TOR	krzywoszczeć torfowa          	334		s   	N		
+01-01-1970		KRZ.ŹRÓ	krzewik źródliskowy           	331		s   	N		
+01-01-1970		KSM.GAJ	kosmatka gajowa               	301			N		
+01-01-1970		KSM.OLB	kosmatka olbrzymia            	302			N		
+01-01-1970		KSM.OWŁ	kosmatka owłosiona            	303			N		
+01-01-1970		KSM.SPE	kosmatka - rodzaj             	300			N		
+01-01-1970		KSM.ŻÓŁ	kosmatka żółtawa              	304			N		
+01-01-1970		KST.AME	kostrzewa ametystowa          	306	VU  	s   	N		
+01-01-1970		KST.CZW	kostrzewa czerwona            	307			N		
+01-01-1970		KST.GÓR	kostrzewa górska              	308			N		
+01-01-1970		KST.KIE	kosatka kielichowa            	298		sc  	N		
+01-01-1970		KST.LEŚ	kostrzewa leśna               	309			N		
+01-01-1970		KST.MTR	kostrzewa makutrzańska        	310	VU  		N		
+01-01-1970		KST.NDA	kostrzewa nibydalmacka        	311			N		
+01-01-1970		KST.NOW	kostrzewa nibyowcza           	312	VU  		N		
+01-01-1970		KST.OLB	kostrzewa olbrzymia           	313			N		
+01-01-1970		KST.OWC	kostrzewa owcza               	314			N		
+01-01-1970		KST.RÓŻ	kostrzewa różnolistna         	315			N		
+01-01-1970		KST.SPE	kostrzewa - rodzaj            	305			N		
+01-01-1970		KUK.POS	kuklik pospolity              	341			N		
+01-01-1970		KUK.SPE	kuklik - rodzaj               	340			N		
+01-01-1970		KUK.SPP	kukułka - rodzaj              	347		sc  	N		
+01-01-1970		KUK.ZWI	kuklik zwisły                 	342			N		
+01-01-1970		KUP.ASC	kupkówka Aschersona           	349			N		
+01-01-1970		KUP.POS	kupkówka pospolita            	350			N		
+01-01-1970		KUP.SPE	kupkówka - rodzaj             	348			N		
+01-01-1970		KUR.BAG	kurzawka bagienna             	1123		s   	N		
+01-01-1970		KWC.POS	krwawnica pospolita           	328			N		
+01-01-1970		KWC.WLS	krwawnica wąskolistna         	329	LR  		N		
+01-01-1970		KZB.SKA	krótkoząb skalny              	339		s   	N		
+01-01-1970		LAK.LŚN	lakownica lśniąca             	1113		s   	N		
+01-01-1970		LCA.DKW	lepnica drobnokwiatowa        	367	VU  		N		
+01-01-1970		LCA.LIT	lepnica litewska              	368		s   	N		
+01-01-1970		LCZ.GÓR	liczydło górskie              	369		s   	N		
+01-01-1970		LEN.AUS	len austriacki                	359	VU  	s   	N		
+01-01-1970		LEN.BEZ	leniec bezpodkwiatkowy        	362		sc  	T		
+01-01-1970		LEN.WŁO	len włochaty                  	360	VU  	sc  	N		
+01-01-1970		LEN.ZŁO	len złocisty                  	361		sc  	N		
+01-01-1970		LEP.BIA	lepiężnik biały               	364			N		
+01-01-1970		LEP.RÓŻ	lepiężnik różowy              	365			N		
+01-01-1970		LEP.SPE	lepiężnik - rodzaj            	363			N		
+01-01-1970		LEP.WYŁ	lepiężnik wyłysiały           	366			N		
+01-01-1970		LIL.BUL	lilia bulwkowata              	370		sc  	N		
+01-01-1970		LIL.ZŁT	lilia złotogłów               	371		s   	N		
+01-01-1970		LIM.DŁU	limprichtia długokończysta    	372		c   	N		
+01-01-1970		LIM.POŚ	limprichtia pośrednia         	373		c   	N		
+01-01-1970		LIN.MUŁ	lindernia mułowa              	374	CR  	sb  	N		
+01-01-1970		LIP.LOE	lipiennik Loesela             	375	VU  		T		
+01-01-1970		LIS.JAJ	listera jajowata              	377		s   	N		
+01-01-1970		LIS.SER	listera sercowata             	378		s   	N		
+01-01-1970		LIS.SPE	listera - rodzaj              	376			N		
+01-01-1970		LNC.WŁA	lnicznik właściwy             	380	EX  		N		
+01-01-1970		LNI.WON	lnica wonna                   	379	VU  	sb  	T		
+01-01-1970		LOB.JEŹ	lobelia jeziorna              	381	EN  	s   	N		
+01-01-1970		LŚN.ZAK	lśniątka zakrzywiona          	384		s   	N		
+01-01-1970		LŚN.ZAT	lśniątka zatokowa             	385		s   	N		
+01-01-1970		LUD.BŁO	ludwigia błotna               	382	EX  		N		
+01-01-1970		LUL.KRA	lulecznica kraińska           	383		s   	N		
+01-01-1970		ŁCZ.POS	łoczyga pospolita             	1044			N		
+01-01-1970		ŁOB.NAD	łoboda nadbrzeżna             	1042	EN  		N		
+01-01-1970		ŁOB.ZDO	łoboda zdobna                 	1043	CR  		N		
+01-01-1970		ŁUS.RÓŻ	łuskiewnik różowy             	1045			N		
+01-01-1970		ŁYS.WIE	łyszczec wiechowaty           	1046		s   	N		
+01-01-1970		MAC.PSK	macierzanka piaskowa          	386			N		
+01-01-1970		MAC.WCZ	macierzanka wczesna           	387	CR  		N		
+01-01-1970		MAL.KAM	malina kamionka               	388			N		
+01-01-1970		MAL.MOR	malina moroszka               	389	EN  	s   	N		
+01-01-1970		MAL.WŁŚ	malina właściwa               	390			N		
+01-01-1970		MAN.NAD	mannica nadmorska             	392	CR  		N		
+01-01-1970		MAN.PCH	mannia pachnąca               	391		sc  	N		
+01-01-1970		MAR.CZA	marzyca czarniawa             	395	VU  	s   	N		
+01-01-1970		MAR.RDA	marzyca ruda                  	396		s   	N		
+01-01-1970		MAS.DĘT	maślak (borowiec) dęty        	1114		s   	N		
+01-01-1970		MAS.TRD	maślak trydencki              	1115		s   	N		
+01-01-1970		MAS.ŻÓŁ	maślak żółtawy                	1116		s   	N		
+01-01-1970		MĄD.PSI	mądziak psi                   	1137		s   	N		
+01-01-1970		MĄK.ODM	mąkla odmienna                	1194		s   	N		
+01-01-1970		MĄK.OTR	mąklik otrębiasty             	1170		s   	N		
+01-01-1970		MĄK.ROZ	mąkla rozłożysta              	1195		sbo 	N		
+01-01-1970		MĄK.TAR	mąkla tarniowa                	1206		c   	N		
+01-01-1970		MCH.TRW	muchotrzew trwały             	435	EX  		N		
+01-01-1970		MCZ.LEK	mącznica lekarska             	437		s   	N		
+01-01-1970		MDK.GÓR	modrzyk górski                	427			N		
+01-01-1970		MDK.KRZ	miodokwiat krzyżowy           	411	CR  	sbo 	N	T	
+01-01-1970		MDL.LEK	mydlnica lekarska             	436			N		
+01-01-1970		MDW.LEK	modrzewnik lekarski           	426			N		
+01-01-1970		MDW.MEL	miodownik melisowaty          	412		s   	N		
+01-01-1970		MEK.DZI	merzyk dzióbkowany            	399			N		
+01-01-1970		MEK.FAŁ	merzyk fałdowany              	400			N		
+01-01-1970		MEK.GRO	merzyk groblowy               	401			N		
+01-01-1970		MEK.KRP	merzyk kropkowany             	402			N		
+01-01-1970		MEK.POK	merzyk pokrewny               	403			N		
+01-01-1970		MEK.SPE	merzyk - rodzaj               	398			N		
+01-01-1970		MER.IRL	merkia irlandzka              	397		s   	N		
+01-01-1970		MIE.BŁO	mieczyk błotny                	405	CR  	sbc 	T		
+01-01-1970		MIE.DCH	mieczyk dachówkowaty          	406		sc  	N		
+01-01-1970		MIE.DRO	mieczyk drobnokwiatowy        	407			N		
+01-01-1970		MIE.SPP	miechera - rodzaj             	404		s   	N		
+01-01-1970		MIĘ.SZA	miękusz szafranowy            	1117		s   	N		
+01-01-1970		MIK.NMR	mikołajek nadmorski           	410		s   	N		
+01-01-1970		MIL.GÓR	miłosna górska                	418			N		
+01-01-1970		MIŁ.SZK	miłek szkarłatny              	416	CR  		N		
+01-01-1970		MIŁ.WIO	miłek wiosenny                	417		sc  	N		
+01-01-1970		MIO.ĆMA	miodunka ćma                  	415			N		
+01-01-1970		MIO.PLA	miodunka plamista             	414			N		
+01-01-1970		MIO.SPE	miodunka - rodzaj             	413			N		
+01-01-1970		MKA.WON	przytulia (marzanka) wonna    	606		cp  	N		
+01-01-1970		MLE.NMR	mlecznik nadmorski            	419		sc  	N		
+01-01-1970		MNI.PIE	mniszek pieniński             	420	CR  		N		
+01-01-1970		MOC.SIE	moczara sierpowata            	422		s   	N		
+01-01-1970		MOC.WŁO	moczara włoskowata            	423		s   	N		
+01-01-1970		MOD.SIN	modrzaczek siny               	424			N		
+01-01-1970		MOK.RIC	mokradłosz Richardsona        	428		s   	N		
+01-01-1970		MOK.SZC	mokrzyca szczeciolistna       	431	CR  		N		
+01-01-1970		MOK.WIE	mokradłosz wielkolistny       	429		s   	N		
+01-01-1970		MOK.ZAS	mokradłoszka zaostrzona       	430		c   	N		
+01-01-1970		MON.BAG	mochwian bagienny             	421			N		
+01-01-1970		MOZ.TRZ	mozga trzcinowata             	432			N		
+01-01-1970		MOŻ.TRN	możylinek trójnerwowy         	433			N		
+01-01-1970		MRS.CZT	marsylia czterolistna         	393	EW  	sbc 	T		
+01-01-1970		MRZ.WON	marzanna wonna                	394			N		
+01-01-1970		MRZ.ZWY	modrzewnica zwyczajna         	425			N		
+01-01-1970		MSC.TRW	miesiącznica trwała           	408			N		
+01-01-1970		MSZ.KRO	mszar krokiewkowany           	434		s   	N		
+01-01-1970		MTL.POS	mietlica pospolita            	409			N		
+01-01-1970		NAB.NAD	nabrzeżyca nadrzeczna         	438	CR  	sc  	N		
+01-01-1970		NAD.NPL	nadwodnik naprzeciwlistny     	440	VU  	s   	N		
+01-01-1970		NAD.OKŁ	nadwodnik okółkowy            	441	VU  	s   	N		
+01-01-1970		NAD.SPP	nadwodnik - rodzaj            	439		s   	N		
+01-01-1970		NAD.SZE	nadwodnik sześciopręcikowy    	442	VU  	s   	N		
+01-01-1970		NAD.TRP	nadwodnik trójpręcikowy       	443	VU  	s   	N		
+01-01-1970		NAL.SPP	należlina - rodzaj            	444		s   	N		
+01-01-1970		NAP.CZE	naparstniczka czeska          	1130		s   	N		
+01-01-1970		NAP.PUR	naparstnica purpurowa         	445			N		
+01-01-1970		NAP.STŻ	naparstniczka stożkowata      	1131		s   	N		
+01-01-1970		NAP.ZWY	naparstnica zwyczajna         	446		s   	N		
+01-01-1970		NAR.BŁT	nerecznica błotna             	459			N		
+01-01-1970		NAR.GÓR	nerecznica górska             	461			N		
+01-01-1970		NAR.GRZ	nerecznica grzebieniasta      	460			N		
+01-01-1970		NAR.KRT	nerecznica krótkoostna        	462			N		
+01-01-1970		NAR.SAM	nerecznica samcza             	463			N		
+01-01-1970		NAR.SPE	nerecznica - rodzaj           	457			N		
+01-01-1970		NAR.SZR	nerecznica szerokolistna      	464			N		
+01-01-1970		NAR.VII	nerecznica Villara            	458	EW  		N		
+01-01-1970		NAS.POS	nasiężał pospolity            	448		sb  	N		
+01-01-1970		NAS.SPP	nastroszek - rodzaj           	449		s   	N		
+01-01-1970		NAS.WIE	nasięźrzał wielolistny        	447	EX  		N		
+01-01-1970		NAT.NAG	natrofek nagi                 	450		s   	N		
+01-01-1970		NAT.TRF	natrofek torfowcowy           	451		s   	N		
+01-01-1970		NAW.CZR	nawrot czerwonobłękitny       	452	VU  		N		
+01-01-1970		NAW.CZW	nawrot czerwonobłękitny       	453	VU  		N		
+01-01-1970		NBL.TRW	niebielistka trwała           	466		sc  	N		
+01-01-1970		NCP.DRB	niecierpek drobnokwiatowy     	468			N		
+01-01-1970		NCP.POS	niecierpek pospolity          	469			N		
+01-01-1970		NCP.SPE	niecierpek - rodzaj           	467			N		
+01-01-1970		NIB.TRF	nibyprątek torfowy            	465		s   	N		
+01-01-1970		NOW.KRZ	nowellia krzywolistna         	475		s   	N		
+01-01-1970		NPŁ.SP 	nibypłucnik - wszystkie gatunk	1171		s   	N		
+01-01-1970		NUP.CZR	nurzypląs czarniawy           	477		s   	N		
+01-01-1970		NUP.LAN	nurzypląs lancetowaty         	478		s   	N		
+01-01-1970		NUR.CZR	nurzypląs czarniawy           	476		s   	N		
+01-01-1970		NUR.LAN	nurzypląs lancetowaty         	479		s   	N		
+01-01-1970		NWŁ.POS	nawłoć pospolita              	455			N		
+01-01-1970		NWŁ.PÓŹ	nawłoć późna                  	456			N		
+01-01-1970		NWŁ.SPE	nawłoć - rodzaj               	454			N		
+01-01-1970		NZP.BŁT	niezapominajka błotna         	471			N		
+01-01-1970		NZP.LEŚ	niezapominajka leśna          	472			N		
+01-01-1970		NZP.SMU	niezapominajka smukła         	473	EX  		N		
+01-01-1970		NZP.SPE	niezapominajka - rodzaj       	470			N		
+01-01-1970		NZP.WCZ	niezapominajka wczesna        	474	VU  		N		
+01-01-1970		OBR.ALP	obrazki alpejskie             	481		s   	N		
+01-01-1970		OBR.PLM	obrazki plamiaste             	482	VU  	s   	N		
+01-01-1970		OBR.SP 	obrostnica - wszystkie gatunki	1155		s   	N		
+01-01-1970		OBR.SPE	obrostnica - rodzaj           	483			N		
+01-01-1970		OBW.POS	obuwik pospolity              	484	VU  	sbc 	T		
+01-01-1970		OCZ.AME	oczeret amerykański           	485	EX  		N		
+01-01-1970		OCZ.SZT	oczeret sztyletowaty          	486	VU  		N		
+01-01-1970		ODN.RYN	odnożyca rynienkowata         	1157		sbo 	N		
+01-01-1970		ODN.SP 	odnożyca - pozostałe gatunki  	1159		s   	N		
+01-01-1970		ODN.WŁS	odnożyca włosowata            	1158		sbo 	N		
+01-01-1970		OKN.SZR	okrzyn szerokolistny          	487			N		
+01-01-1970		OKR.JEL	okrzyń jeleni                 	488	CR  		N		
+01-01-1970		OMG.GÓR	omieg górski                  	490		s   	N		
+01-01-1970		ONE.SZY	obione szypułkowa             	480	EX  		N		
+01-01-1970		ONM.NIE	oman niemiecki                	489	CR  		N		
+01-01-1970		ORK.POS	orlik pospolity               	492		s   	N		
+01-01-1970		ORL.POS	orlica pospolita              	491			N		
+01-01-1970		ORŻ.BLA	oranżowiec bladożółty         	1142		s   	N		
+01-01-1970		OSA.GOŁ	osadniczek goły               	493		s   	N		
+01-01-1970		OSK.RYN	oskrzelka rynienkowata        	1172		s   	N		
+01-01-1970		OSŁ.HAL	ostrołódka Hallera            	500	VU  		N		
+01-01-1970		OSŁ.KOS	ostrołódka kosmata            	501		sc  	N		
+01-01-1970		OSŁ.POL	ostrołódka polna              	502	EN  		N		
+01-01-1970		OSN.JAN	ostnica Jana                  	496	VU  	sc  	N		
+01-01-1970		OSN.PIA	ostnica piaskowa              	497	CR  	sc  	N		
+01-01-1970		OSN.POW	ostnica powabna               	498	VU  		N		
+01-01-1970		OSN.SPE	ostnica - rodzaj              	495		sc  	N		
+01-01-1970		OST.KLA	oset klapowany                	494	VU  		N		
+01-01-1970		OST.ŁUS	ostroczepek łuskowany         	499		sc  	N		
+01-01-1970		OSW.RUD	ostrzew rudy                  	506	EN  		N		
+01-01-1970		OSŻ.PAN	ostrożeń pannoński            	503		sc  	N		
+01-01-1970		OSŻ.SIE	ostrożeń siedmiogrodzki       	504	LR  		N		
+01-01-1970		OSŻ.WAR	ostrożeń warzywny             	505			N		
+01-01-1970		OWS.SPŁ	owsica spłaszczona            	507	VU  		N		
+01-01-1970		OZO.ZIE	ozorka zielona                	508		sc  	N		
+01-01-1970		OZR.DĘB	ozorek dębowy                 	1118		s   	N		
+01-01-1970		OŻO.ZWY	ożota zwyczajna               	509		sc  	N		
+01-01-1970		PAJ.LIL	pajęcznica liliowata          	510	VU  	sc  	N		
+01-01-1970		PAL.LYE	pallawicinia Lyella           	511		s   	N		
+01-01-1970		PAŁ.SP 	pałeczka - wszystkie gatunki  	1119		s   	N		
+01-01-1970		PAP.KRU	paprotnica krucha             	513			N		
+01-01-1970		PAR.DŁU	parzęchlin długoszczecinowy   	1079			T		
+01-01-1970		PAR.SPP	parzęchlin - rodzaj           	517		s   	N		
+01-01-1970		PAW.DRO	pawężnica drobna              	519			N		
+01-01-1970		PAW.LAU	pawężnik Laurera              	1173		sbo 	N		
+01-01-1970		PAW.RUD	pawężnica ruda                	520			N		
+01-01-1970		PAW.SP 	pawężnica - wszystkie gatunki 	1161		s   	N		
+01-01-1970		PAW.SPE	pawężnica - rodzaj            	518			N		
+01-01-1970		PCH.ZĄB	puchlinka ząbkowata           	1163		s   	N		
+01-01-1970		PCR.BIA	pięciornik biały              	539			N		
+01-01-1970		PCR.DKW	pięciornik drobnokwiatowy     	540	VU  		N		
+01-01-1970		PCR.KRZ	pięciornik kurze ziele        	541			N		
+01-01-1970		PCR.PŁO	pięciornik płonny             	542	EX  		N		
+01-01-1970		PCR.SPE	pięciornik - rodzaj           	538			N		
+01-01-1970		PCR.ŚLS	pięciornik śląski             	543	VU  	sbc 	N		
+01-01-1970		PCZ.DEL	płucniczka Delisa             	1178		s   	N		
+01-01-1970		PDG.POS	podagrycznik pospolity        	548			N		
+01-01-1970		PDK.BIA	podkolan biały                	556		s   	N		
+01-01-1970		PDK.ZIE	podkolan zielonawy            	557		s   	N		
+01-01-1970		PDŁ.LEŚ	parzydło leśne                	516		s   	N		
+01-01-1970		PDN.ŻEB	podrzeń żebrowiec             	558		s   	N		
+01-01-1970		PEŁ.EUR	pełnik europejski             	529		sc  	N		
+01-01-1970		PEŁ.SPP	pełnik - rodzaj               	528		sc  	N		
+01-01-1970		PĘC.BŁO	selery (pęczyna) błotne       	722	EN  	sbc 	N		
+01-01-1970		PĘC.NAD	pęcherzyca nadobna            	1154		s   	N		
+01-01-1970		PĘC.WOD	selery (pęczyna) wodne        	723	EX  		N		
+01-01-1970		PĘD.BRO	pędzliczek brodawkowaty       	653		s   	N		
+01-01-1970		PĘD.CHI	pędzliczek chiński            	654		s   	N		
+01-01-1970		PĘD.GŁA	pędzliczek gładkowłoskowy     	655		s   	N		
+01-01-1970		PĘD.SZE	pędzliczek szerokolistny      	656		s   	N		
+01-01-1970		PĘD.ZIE	pędzliczek zielonawy          	657		s   	N		
+01-01-1970		PĘP.BŁT	pępawa błotna                 	658			N		
+01-01-1970		PGB.PAS	borowik (podgrzybek) pasożytni	1094		s   	N		
+01-01-1970		PGŁ.BRU	przygiełka brunatna           	599	EN  	s   	N		
+01-01-1970		PGR.PAS	podgrzybek pasożytniczy       	555			N		
+01-01-1970		PGR.SP 	podgranicznik - wszystkie gatu	1151		sbo 	N		
+01-01-1970		PIA.TRA	piaskowiec trawiasty          	530	VU  		N		
+01-01-1970		PIÓ.KUT	piórkowiec kutnerowaty        	544		c   	N		
+01-01-1970		PIÓ.PIE	piórosz pierzasty             	546		c   	N		
+01-01-1970		PIÓ.STR	pióropusznik strusi           	545		s   	N		
+01-01-1970		PIŻ.WSN	piżmaczek wiosenny            	537			N		
+01-01-1970		PJŹ.LAN	podejźrzon lancetowaty        	551	EX  	sb  	N		
+01-01-1970		PJŹ.MAR	podejźrzon marunowy           	552	CR  	sb  	N		
+01-01-1970		PJŹ.POJ	podejźrzon pojedyńczy         	553	CR  	sb  	T		
+01-01-1970		PJŹ.SPE	podejźrzon - rodzaj           	550		sb  	N		
+01-01-1970		PJŹ.WIR	podejźrzon wirginijski        	554	CR  	sb  	N		
+01-01-1970		PKR.WJA	pokrzyk wilcza jagoda         	561		s   	N		
+01-01-1970		PLA.DRU	Plagiomnium drummondii        	1090			T		
+01-01-1970		PLK.LEŚ	przylaszczka pospolita        	602		s   	N		
+01-01-1970		PLK.POS	przylaszczka pospolita        	601		s   	N		
+01-01-1970		PLK.SPE	przylaszczka - rodzaj         	600		s   	N		
+01-01-1970		PLU.EUR	pluskwica europejska          	547		s   	N		
+01-01-1970		PŁA.LŚN	płaskolist lśniący            	640		s   	N		
+01-01-1970		PŁA.MAR	płaszczeniec marszczony       	642		c   	N		
+01-01-1970		PŁA.ORZ	płaskomerzyk orzęsiony        	641		s   	N		
+01-01-1970		PŁC.DAR	płucnica darenkowa            	1207		c   	N		
+01-01-1970		PŁC.ISL	płucnica islandzka            	1208		c   	N		
+01-01-1970		PŁC.KĘD	płucnica kędzierzawa          	1209		c   	N		
+01-01-1970		PŁC.KOL	płucnica kolczasta            	1210		c   	N		
+01-01-1970		PŁN.CIE	płonnik cienki                	644		c   	N		
+01-01-1970		PŁN.JAŁ	płonnik jałowcowaty           	645			N		
+01-01-1970		PŁN.POS	płonnik pospolity             	646		c   	N		
+01-01-1970		PŁN.SPE	płonnik - rodzaj              	643			N		
+01-01-1970		PŁN.STJ	płonnik strojny               	647			N		
+01-01-1970		PŁN.SZT	płonnik sztywny               	648			N		
+01-01-1970		PŁN.ZWY	płonnik zwyczajny             	649			N		
+01-01-1970		PŁO.GAL	płomykówka galaretowata       	1108		s   	N		
+01-01-1970		PŁO.WON	płożyk wonny                  	650		s   	N		
+01-01-1970		PŁS.REG	płaskotka reglowa             	1174		s   	N		
+01-01-1970		PŁS.ROZ	płaskotka rozlana             	1175		s   	N		
+01-01-1970		PŁU.ISL	płucnica islandzka            	651			N		
+01-01-1970		PŁU.MOD	płucnik modry                 	1179		s   	N		
+01-01-1970		PŁU.PŁT	płucnica płotowa              	1176		s   	N		
+01-01-1970		PŁU.ZIE	płucnica zielonawa            	1177		s   	N		
+01-01-1970		PŁW.SPP	pływacz - rodzaj              	652		s   	N		
+01-01-1970		PMT.ALP	przymiotno alpejskie          	603	CR  		N		
+01-01-1970		PMT.JED	przymiotno jednokoszyczkowe   	604	LR  		N		
+01-01-1970		PMT.WĘG	przymiotno węgierskie         	605	LR  		N		
+01-01-1970		PNI.LEK	pniarek (modrzewnik) lekarski 	1121		sbo 	N		
+01-01-1970		PNI.RÓŻ	pniarek różowy                	1122		s   	N		
+01-01-1970		PNT.PUR	przenęt purpurowy             	589			N		
+01-01-1970		POD.ALP	podbiałek alpejski            	549			N		
+01-01-1970		POD.KUL	podsadnik kulisty             	559		s   	N		
+01-01-1970		POD.PĘC	podsadnik pęcherzykowaty      	560		s   	N		
+01-01-1970		POD.POJ	podejźrzon pojedynczy         	1080			T		
+01-01-1970		POI.KRA	ponikło kraińskie             	1082			T		
+01-01-1970		POK.ZWY	pokrzywa zwyczajna            	562			N		
+01-01-1970		POM.BAL	pomocnik baldaszkowy          	563		s   	N		
+01-01-1970		PON.KRA	ponikło kraińskie             	564		s   	T		
+01-01-1970		PON.MAL	ponikło maleńkie              	565	CR  		N		
+01-01-1970		PON.WIE	ponikło wielołodygowe         	566	EN  	s   	N		
+01-01-1970		POP.PYL	popielak pylasty              	1180		s   	N		
+01-01-1970		POR.ISL	porost islandzki              	567			N		
+01-01-1970		POS.SKL	posłonek skalny               	571	VU  		N		
+01-01-1970		POT.ALP	potrostek alpejski            	572	EN  	s   	N		
+01-01-1970		POW.ALP	powojnik alpejski             	575			N		
+01-01-1970		POW.GÓR	powojnik górski               	576			N		
+01-01-1970		POW.JAC	powojnik Jackmana             	574			N		
+01-01-1970		POW.PNĄ	powojnik pnący                	577			N		
+01-01-1970		POW.PRO	powojnik prosty               	578		s   	N		
+01-01-1970		POW.SPE	powojnik - rodzaj             	573			N		
+01-01-1970		POW.TAN	powojnik tangucki             	579			N		
+01-01-1970		POW.WŁO	powojnik włoski               	580			N		
+01-01-1970		POZ.MKW	poziewnik miękkowłosy         	582			N		
+01-01-1970		POZ.PST	poziewnik pstry               	583			N		
+01-01-1970		POZ.SPE	poziewnik - rodzaj            	581			N		
+01-01-1970		POZ.SZR	poziewnik szorstki            	584			N		
+01-01-1970		PPR.KOL	paprotnik kolczasty           	515		s   	N		
+01-01-1970		PPR.SPP	paprotnik - rodzaj            	514		s   	N		
+01-01-1970		PPR.ZWY	paprotka zwyczajna            	512		s   	N		
+01-01-1970		PRĄ.BRA	prątnik brandenburski         	620		s   	N		
+01-01-1970		PRĄ.JAJ	prątnik jajowaty              	621		s   	N		
+01-01-1970		PRĄ.MAK	prątnik meklemburski          	622		s   	N		
+01-01-1970		PRĄ.NAD	prątnik nadobny               	623		s   	N		
+01-01-1970		PRĄ.OKR	prątnik okrągłolistny         	624		s   	N		
+01-01-1970		PRĄ.SOL	prątnik solniskowy            	625		s   	N		
+01-01-1970		PRĄ.ZBI	prątnik zbiegający            	626		s   	N		
+01-01-1970		PRB.JEŹ	poryblin jeziorny             	568	VU  	s   	N		
+01-01-1970		PRB.KOL	poryblin kolczasty            	569	CR  	sbo 	N	T	
+01-01-1970		PRB.ŻÓŁ	poroblaszek żółtoczerwony     	1095		s   	N		
+01-01-1970		PRŁ.JDN	perłówka jednokwiatowa        	524			N		
+01-01-1970		PRŁ.ORZ	perłówka orzęsiona            	525	CR  		N		
+01-01-1970		PRŁ.SDG	perłówka siedmiogrodzka       	526		s   	N		
+01-01-1970		PRŁ.SPE	perłówka - rodzaj             	523			N		
+01-01-1970		PRŁ.ZWS	perłówka zwisła               	527			N		
+01-01-1970		PRO.WIL	promieniak wilgociomierz      	1140		s   	N		
+01-01-1970		PRÓ.BŁT	próchniczek błotny            	627		c   	N		
+01-01-1970		PRS.ROZ	prosownica rozpierzchła       	588			N		
+01-01-1970		PRW.BEZ	pierwiosnek bezłodygowy       	533	EW  	s   	N		
+01-01-1970		PRW.DŁU	pierwiosnek Hallera (długokw.)	532	EX  	s   	N		
+01-01-1970		PRW.LEK	pierwiosnek lekarski          	534		c   	N		
+01-01-1970		PRW.OMĄ	pierwiosnek omączony          	535	CR  	s   	N		
+01-01-1970		PRW.SPE	pierwiosnek - rodzaj          	531		s   	N		
+01-01-1970		PRW.WYN	pierwiosnek wyniosły          	536		c   	N		
+01-01-1970		PRZ.C  	porzeczka czarna              	570		cp  	N		
+01-01-1970		PRZ.CIE	przewiercień cienki           	598	CR  		N		
+01-01-1970		PRZ.GÓR	przetacznik górski            	592			N		
+01-01-1970		PRZ.KRA	przytulia krakowska           	1084			T		
+01-01-1970		PRZ.LEK	przetacznik lekarski          	593			N		
+01-01-1970		PRZ.OKŁ	przesiąkra okółkowa           	590	EN  		N		
+01-01-1970		PRZ.OŻN	przetacznik ożankowy          	594			N		
+01-01-1970		PRZ.PSI	perz psi                      	521			N		
+01-01-1970		PRZ.SIT	perz sitowy                   	522	CR  		N		
+01-01-1970		PRZ.SP 	przylepka - wszystkie gatunki 	1181		s   	N		
+01-01-1970		PRZ.SPE	przetacznik - rodzaj          	591			N		
+01-01-1970		PRZ.STO	przetacznik stokrotkowy       	595	EX  		N		
+01-01-1970		PRZ.SUD	przytulia sudecka             	1086			T		T
+01-01-1970		PRZ.WCZ	przetacznik wczesny           	596	CR  		N		
+01-01-1970		PRZ.ZWO	przetacznik zwodny            	597	EN  		N		
+01-01-1970		PSI.SŁD	psianka słodkogórz            	628			N		
+01-01-1970		PST.PUS	przystrumyczek pustułkowy     	1182		s   	N		
+01-01-1970		PSZ.BIA	pszeniec biały                	631	LR  		N		
+01-01-1970		PSZ.GAJ	pszeniec gajowy               	632			N		
+01-01-1970		PSZ.GRZ	pszeniec grzebieniasty        	633			N		
+01-01-1970		PSZ.LEŚ	pszeniec leśny                	634			N		
+01-01-1970		PSZ.PIE	pszonak pieniński             	637	VU  	sc  	T		T
+01-01-1970		PSZ.SPE	pszeniec - rodzaj             	630			N		
+01-01-1970		PSZ.WĄS	pszczelnik wąskokwiatowy      	629		s   	N		
+01-01-1970		PSZ.WCH	pszonacznik wschodni          	636	EN  		N		
+01-01-1970		PSZ.ZWY	pszeniec zwyczajny            	635			N		
+01-01-1970		PTU.BŁT	przytulia błotna              	609			N		
+01-01-1970		PTU.CZE	przytulia czepna              	610			N		
+01-01-1970		PTU.MAŁ	przytulia krakowska           	611	VU  	sbc 	T		
+01-01-1970		PTU.NIE	przytulia nierównolistna      	612			N		
+01-01-1970		PTU.OKR	przytulia okrągłolistna       	613			N		
+01-01-1970		PTU.PLN	przytulia północna            	614			N		
+01-01-1970		PTU.SCH	przytulia Schultesa           	608			N		
+01-01-1970		PTU.SPE	przytulia - rodzaj            	607			N		
+01-01-1970		PTU.STP	przytulia stepowa             	615	EN  	sc  	N		
+01-01-1970		PTU.SUD	przytulia sudecka             	616	CR  	s   	T		T
+01-01-1970		PTU.SZO	przytulia szorstkoowockowa    	617	LR  		N		
+01-01-1970		PTU.TRJ	przytulia trójdzielna         	618	VU  		N		
+01-01-1970		PTU.WSN	przytulia wiosenna            	619			N		
+01-01-1970		PUR.OLB	purchawica olbrzymia          	1124		s   	N		
+01-01-1970		PUS.PCH	pustułka pęcherzykowata       	639			N		
+01-01-1970		PUS.SP 	pustułka - wszystkie gatunki  	1183		s   	N		
+01-01-1970		PWŻ.SP 	pawężniczka - wszystkie gatunk	1162		s   	N		
+01-01-1970		PZM.POS	poziomka pospolita            	586			N		
+01-01-1970		PZM.SPE	poziomka - rodzaj             	585			N		
+01-01-1970		PZM.TWR	poziomka twardawa             	587			N		
+01-01-1970		RDS.AUB	rdest Auberta                 	660			N		
+01-01-1970		RDS.BŁY	rdestnica błyszcząca          	662	CR  		N		
+01-01-1970		RDS.GĘS	rdestniczka (rdestnica) gęsta 	666	CR  	sbc 	N		
+01-01-1970		RDS.NIT	rdestnica nitkowata           	663	CR  		N		
+01-01-1970		RDS.PDŁ	rdestnica podługowata         	664	CR  		N		
+01-01-1970		RDS.SPE	rdest - rodzaj                	659			N		
+01-01-1970		RDS.ZAB	rdestnica zabarwiona          	665	EX  		N		
+01-01-1970		RDS.ZAR	rdest zaroślowy               	661			N		
+01-01-1970		REZ.MAŁ	rezeda mała                   	667	VU  		N		
+01-01-1970		RKT.CYP	rokiet cyprysowy              	676			N		
+01-01-1970		RKT.ŁĄK	rokiet łąkowy                 	679		s   	N		
+01-01-1970		RKT.PIE	rokiet pierzasty              	677			N		
+01-01-1970		RKT.POS	rokiet pospolity              	678			N		
+01-01-1970		RKT.SAU	rokiet Sautera                	675		s   	N		
+01-01-1970		RKT.SPE	rokiet - rodzaj               	674			N		
+01-01-1970		ROG.ALP	rogownica alpejska            	668	CR  		N		
+01-01-1970		ROG.LEŚ	rogownica leśna               	669			N		
+01-01-1970		ROJ.GÓR	rojnik górski                 	671		s   	N		
+01-01-1970		ROJ.POS	rojownik (rojnik) pospolity   	672		s   	N		
+01-01-1970		ROJ.SPE	rojnik - rodzaj               	670			N		
+01-01-1970		ROJ.WŁT	rojownik (rojnik) włochaty    	673		s   	N		
+01-01-1970		ROK    	rokitnik zwyczajny            	681		s   	N		
+01-01-1970		ROK.POS	rokietnik pospolity           	680		cp  	N		
+01-01-1970		ROS.OKR	rosiczka okrągłolistna        	682		s   	N		
+01-01-1970		ROS.SPE	rosiczki rodzaj               	683		s   	N		
+01-01-1970		ROZ.ALP	rozrzutka alpejska            	685	CR  		N		
+01-01-1970		ROZ.BRU	rozrzutka brunatna            	686	CR  	sc  	N		
+01-01-1970		ROZ.OWŁ	rozchodnik owłosiony          	684	CR  		N		
+01-01-1970		ROŻ.POS	rożynka posępna               	1196		s   	N		
+01-01-1970		RÓŻ.FRN	róża francuska                	706	VU  	sc  	N		
+01-01-1970		RUK.DRL	rukiew drobnolistna           	692	VU  	s   	N		
+01-01-1970		RUK.SPP	rukiew - rodzaj               	691		s   	N		
+01-01-1970		RUP.MOR	rupia morska                  	693	VU  		N		
+01-01-1970		RUT.JSK	rutewnik jaskrowaty           	695	LR  		N		
+01-01-1970		RUT.ORL	rutewka orlikolistna          	694			N		
+01-01-1970		RZE.SZC	rzepik szczeciniasty          	696		s   	T		
+01-01-1970		RZĘ.POS	rzęsiak pospolity             	705		c   	N		
+01-01-1970		RZŁ.BRU	rozłupek brunatny             	687		s   	N		
+01-01-1970		RZŁ.CZR	rozłupek czarniawy            	688		s   	N		
+01-01-1970		RZŁ.WIO	rozłupek wiotki               	689		s   	N		
+01-01-1970		RZŁ.WŁO	rozłupek włoskoząb            	690		s   	N		
+01-01-1970		RZU.ALP	rzutka alpejska               	703			N		
+01-01-1970		RZU.BRU	rzutka brunatna               	704			N		
+01-01-1970		RZŻ.GOR	rzeżucha gorzka               	698			N		
+01-01-1970		RZŻ.LEŚ	rzeżucha leśna                	699			N		
+01-01-1970		RZŻ.NCP	rzeżucha niecierpkowa         	700			N		
+01-01-1970		RZŻ.REZ	rzeżucha rezedolistna         	701	CR  		N		
+01-01-1970		RZŻ.SPE	rzeżucha - rodzaj             	697			N		
+01-01-1970		RZŻ.TRJ	rzeżucha trójlistkowa         	702			N		
+01-01-1970		RŻB.DEL	różnoząb delikatny            	708		s   	N		
+01-01-1970		RŻB.SMU	różnoząb smukły               	709		s   	N		
+01-01-1970		RŻB.ZWO	różnoząb zwodniczy            	710		s   	N		
+01-01-1970		RŻN.ŻÓŁ	różanecznik żółty             	707	CR  	sc  	T		
+01-01-1970		SAL.PŁW	salwinia pływająca            	711		s   	N		
+01-01-1970		SAŁ.LEŚ	sałatnik leśny                	721			N		
+01-01-1970		SAR.SP 	sarniak - wszystkie gatunki   	1110		s   	N		
+01-01-1970		SAS.ALP	sasanka alpejska              	713		s   	N		
+01-01-1970		SAS.ŁĄK	sasanka łąkowa                	718		sc  	N		
+01-01-1970		SAS.OTW	sasanka otwarta               	714	LR  	sc  	T		
+01-01-1970		SAS.SŁO	sasanka słowacka              	715	VU  	sbc 	T		T
+01-01-1970		SAS.SPE	sasanka - rodzaj              	712			N		
+01-01-1970		SAS.WIO	sasanka wiosenna              	716	VU  	sc  	N		
+01-01-1970		SAS.ZWY	sasanka zwyczajna             	717	EW  	sbc 	N		
+01-01-1970		SAU.WIE	saussurea wielkogłowa         	719	CR  		N		
+01-01-1970		SDM.LEŚ	siódmaczek leśny              	742			N		
+01-01-1970		SDP.BŁT	siedmiopalecznik błotny       	727			N		
+01-01-1970		SEL.BŁO	selery błotne                 	1085			T		
+01-01-1970		SEL.WĘZ	selery węzłobaldachowe        	724	CR  	sb  	N		
+01-01-1970		SES.BIE	sesleria Bielza               	725	VU  		N		
+01-01-1970		SIA.DAR	siatkoząb darniowy            	726		s   	N		
+01-01-1970		SIA.MCZ	siatkolist maczugowaty        	1128		s   	N		
+01-01-1970		SIE.BŁY	sierpowiec błyszczący         	731		s   	T		
+01-01-1970		SIE.BRU	sierpowiec brudny             	730		s   	N		
+01-01-1970		SIE.JEZ	sierpowiec jeziorny           	732		s   	N		
+01-01-1970		SIE.MOC	sierpowiec moczarowy          	733		s   	N		
+01-01-1970		SIE.WŁO	sierpowiec włosolistny        	734		s   	N		
+01-01-1970		SIT.ROZ	sit rozpierzchły              	736			N		
+01-01-1970		SIT.SKP	sit skupiony                  	737			N		
+01-01-1970		SIT.SPE	sit - rodzaj                  	735			N		
+01-01-1970		SIT.SZT	sit sztywny                   	738			N		
+01-01-1970		SIT.TRF	sit torfowy                   	739	EX  		N		
+01-01-1970		SIT.TRŁ	sit trójłuskowy               	740	EN  		N		
+01-01-1970		SKA.BAZ	skalnica darniowa bazaltowa   	743	VU  		N		
+01-01-1970		SKA.BŁT	skapanka błotna               	749		s   	N		
+01-01-1970		SKA.GRO	skalnica gronkowata           	744		s   	N		
+01-01-1970		SKA.ŚNŻ	skalnica śnieżna              	748	CR  		N		
+01-01-1970		SKA.TOR	skalnica torfowiskowa         	1088			T		
+01-01-1970		SKA.TRF	skalnica torfowiskowa         	745	EN  	sb  	T		
+01-01-1970		SKA.ZWI	skalnica zwisła               	746	VU  		N		
+01-01-1970		SKA.ZWO	skalnica zwodnicza            	747	EN  		N		
+01-01-1970		SKO.BRU	skorpionowiec brunatny        	750		s   	N		
+01-01-1970		SKO.ZAN	skosatka zanokcicowata        	751		c   	N		
+01-01-1970		SKP.BAG	skrzyp bagienny               	757			N		
+01-01-1970		SKP.LEŚ	skrzyp leśny                  	758			N		
+01-01-1970		SKP.ŁĄK	skrzyp łąkowy                 	761			N		
+01-01-1970		SKP.OLB	skrzyp olbrzymi               	759		s   	N		
+01-01-1970		SKP.PST	skrzyp pstry                  	760		s   	N		
+01-01-1970		SKP.SPE	skrzyp - rodzaj               	756			N		
+01-01-1970		SKR.RZŁ	skrobak rozłupany             	752		s   	N		
+01-01-1970		SLG.POC	szczwoligorz tatarski (pochw.)	814	LR  		N		
+01-01-1970		SŁT.LEŚ	sałatnica leśna               	720			N		
+01-01-1970		SMA.JAD	smardz jadalny                	1132		s   	N		
+01-01-1970		SMA.PWO	smardz półwolny               	1133		s   	N		
+01-01-1970		SMA.SPE	smardz - rodzaj               	762			N		
+01-01-1970		SMA.STŻ	smardz stożkowaty             	1134		s   	N		
+01-01-1970		SMA.WYN	smardz wyniosły               	1135		s   	N		
+01-01-1970		SO.BL  	sosna błotna                  	766		s   	N		
+01-01-1970		SO.DRZ 	sosna drzewokosa              	767	VU  		N		
+01-01-1970		SO.K   	sosna kosodrzewina            	768		s   	N		
+01-01-1970		SO.L   	sosna limba                   	769		s   	N		
+01-01-1970		SOD.NAD	sodówka nadmorska             	763	EX  		N		
+01-01-1970		SOL.ZIE	soliród zielny                	764		sc  	N		
+01-01-1970		SOP.SP 	soplówka - wszystkie gatunki  	1136		s   	N		
+01-01-1970		SOP.SPE	soplówka - rodzaj             	765			N		
+01-01-1970		SPA.GÓR	sparceta górska               	770	VU  		N		
+01-01-1970		SRM.FIO	sromotnik fiołkowy            	1138		s   	N		
+01-01-1970		SRO.SPE	sromotnik - rodzaj            	771			N		
+01-01-1970		SRP.BAL	sierpik balwierski            	728			N		
+01-01-1970		SRP.RÓŻ	sierpik różnolistny           	729	CR  	sc  	T		T
+01-01-1970		SRZ.DŁG	skrzydlik długoszowaty        	753		s   	N		
+01-01-1970		SRZ.STU	skrzydlik studziennik         	754		s   	N		
+01-01-1970		SRZ.TĘG	skrzydlik tęgoszczecinowy     	755		s   	N		
+01-01-1970		STA.CIE	starzec cienisty              	775	EW  		N		
+01-01-1970		STA.FCH	starzec Fuchsa                	774			N		
+01-01-1970		STA.LEŚ	starzec leśny                 	776			N		
+01-01-1970		STA.ŁĄK	starodub łąkowy               	1081			T		
+01-01-1970		STA.SPE	starzec - rodzaj              	773			N		
+01-01-1970		STA.WKW	starzec wielkokwiatowy        	777	VU  		N		
+01-01-1970		STB.ŁĄK	starodub łąkowy               	772	EN  	sc  	T		
+01-01-1970		STC.KUL	storczyca kulista             	779		sc  	N		
+01-01-1970		STE.BRU	strzechewka bruzdowana        	789		s   	N		
+01-01-1970		STE.DAR	strzechewka darniowa          	790		s   	N		
+01-01-1970		STN.DRO	sitniczka drobna              	741	EX  		N		
+01-01-1970		STO.BEN	stokłosa Benekena             	778			N		
+01-01-1970		STO.BLS	storzan bezlistny             	788	CR  	s   	N		
+01-01-1970		STP.SIN	strzęplica sina               	795			N		
+01-01-1970		STP.SIW	strzęplica siwa               	796			N		
+01-01-1970		STR.BLA	storczyk blady                	781	VU  	sc  	N		
+01-01-1970		STR.BŁT	storczyk błotny               	782	CR  	sc  	N		
+01-01-1970		STR.BZO	kukułka (storczyk) bzowa      	345	VU  	sc  	N		
+01-01-1970		STR.CHN	storczyk cuchnący             	783	EX  	sc  	N		
+01-01-1970		STR.DKW	storczyk drobnokwiatowy       	784	EN  	sc  	N		
+01-01-1970		STR.KŻŁ	kukułka (storczyk) krwista    	346	EN  	sc  	N		
+01-01-1970		STR.OKR	strzechowiec okrągły          	791		s   	N		
+01-01-1970		STR.PUR	storczyk purpurowy            	785	VU  	sc  	N		
+01-01-1970		STR.RUT	kukułka (storczyk) Ruthego    	344	EN  	sc  	N		
+01-01-1970		STR.SAM	storczyk samczy (samiczy)     	786	EN  	sc  	N		
+01-01-1970		STR.SPE	storczyk - rodzaj             	780		sc  	N		
+01-01-1970		STR.TÓJ	storczyk trójzębny            	787	EX  	sc  	N		
+01-01-1970		STR.ZWO	strzechowiec zwodniczy        	792		s   	N		
+01-01-1970		STU.MTŁ	stulisz miotłowy              	797	EN  		N		
+01-01-1970		STW.BEZ	strzechwa bezząb              	793		s   	N		
+01-01-1970		STW.WŁO	strzechwa włosista            	794		s   	N		
+01-01-1970		SYB.ROZ	sybaldia rozesłana            	798	VU  		N		
+01-01-1970		SZA.KOS	szachownica kostkowata        	799	CR  	sbc 	N		
+01-01-1970		SZA.ŁUS	szaraczek łuseczkowaty        	1111		s   	N		
+01-01-1970		SZC.SIW	szczotlicha siwa              	813			N		
+01-01-1970		SZC.ZAJ	szczawik zajęczy              	810			N		
+01-01-1970		SZD.SPE	szczodrzeniec - rodzaj        	811			N		
+01-01-1970		SZD.ZMN	szczodrzeniec zmienny         	812	EN  	sbc 	N		
+01-01-1970		SZF.DRO	szafirek drobnokwiatowy       	800			N		
+01-01-1970		SZF.MIĘ	szafirek miękkolistny         	801	CR  	sc  	N		
+01-01-1970		SZK.ALP	szarotka alpejska             	803		s   	N		
+01-01-1970		SZŁ.LEP	szałwia lepka                 	804			N		
+01-01-1970		SZM.SP 	szmaciak - wszystkie gatunki  	1139		s   	N		
+01-01-1970		SZM.SPE	szmaciak - rodzaj             	816			N		
+01-01-1970		SZN.FAL	sznurnik falistolistny        	817		s   	N		
+01-01-1970		SZN.SPI	szafran spiski                	802		sc  	N		
+01-01-1970		SZR.SP 	szarzynka - wszystkie gatunki 	1184		s   	N		
+01-01-1970		SZR.TRW	szczyr trwały                 	815			N		
+01-01-1970		SZU.BZZ	szurpek bezzębny              	819		s   	N		
+01-01-1970		SZU.DEL	szurpek delikatny             	820		s   	N		
+01-01-1970		SZU.DRO	szurpek drobny                	821		s   	N		
+01-01-1970		SZU.POR	szurpek porosły               	822		s   	N		
+01-01-1970		SZU.ROG	szurpek Rogera                	818		s   	T		
+01-01-1970		SZU.SKA	szurpek skalny                	823		s   	N		
+01-01-1970		SZU.SŁO	szurpek słoikowaty            	825		s   	N		
+01-01-1970		SZU.SZW	szurpek szwedzki              	824		s   	N		
+01-01-1970		SZW.GAJ	szczaw gajowy                 	806			N		
+01-01-1970		SZW.LAN	szczaw lancetowaty            	807			N		
+01-01-1970		SZW.POL	szczaw polny                  	808			N		
+01-01-1970		SZW.SPE	szczaw - rodzaj               	805			N		
+01-01-1970		SZW.TĘP	szczaw tępolistny             	809			N		
+01-01-1970		SZY.CIE	szydłosz cienki               	826		s   	N		
+01-01-1970		SZY.JED	szyplin jedwabisty            	827	EN  		N		
+01-01-1970		SZY.ŁUS	szyszkowiec łuskowaty         	1096		s   	N		
+01-01-1970		SZY.ZIE	szyplin zielny                	828	VU  		N		
+01-01-1970		ŚBN.POL	świerzbnica polna             	1057			N		
+01-01-1970		ŚCZ.PRZ	śnieżyczka przebiśnieg        	1056		s   	N		
+01-01-1970		ŚLE.SKR	śledzienica skrętolistna      	1047			N		
+01-01-1970		ŚLI.LES	ślimakobrzeżek lessowy        	1048		s   	N		
+01-01-1970		ŚMŁ.DAR	śmiałek darniowy              	1050			N		
+01-01-1970		ŚMŁ.POG	śmiałek pogięty               	1051			N		
+01-01-1970		ŚMŁ.SPE	śmiałek - rodzaj              	1049			N		
+01-01-1970		ŚMŁ.SZC	śmiałek szczeciniasty         	1052	EX  		N		
+01-01-1970		ŚNI.CIE	śniadek cienkolistny          	1054		sc  	N		
+01-01-1970		ŚNI.SPP	śniadek - rodzaj              	1053		s   	N		
+01-01-1970		ŚNŻ.WSN	śnieżyca wiosenna             	1055		s   	N		
+01-01-1970		ŚWB.GAJ	świerząbek gajowy             	1059			N		
+01-01-1970		ŚWB.KRZ	świerząbek korzenny           	1060			N		
+01-01-1970		ŚWB.ORZ	świerząbek orzęsiony          	1061			N		
+01-01-1970		ŚWB.SPE	świerząbek - rodzaj           	1058			N		
+01-01-1970		TAJ.JED	tajęża jednostronna           	831		s   	N		
+01-01-1970		TAP.SP 	tapetka - wszystkie gatunki   	1185		s   	N		
+01-01-1970		TAR.D  	tarczynka dziurkowana         	1187		s   	N		
+01-01-1970		TAR.PGR	tarczynka przygraniczna       	1152		sbo 	N		
+01-01-1970		TAR.POS	tarczyca pospolita            	834			N		
+01-01-1970		TAR.SP 	tarczownica - wszystkie gatunk	1186		s   	N		
+01-01-1970		TAW.ŚRE	tawuła średnia                	835	VU  	sb  	N		
+01-01-1970		TĘP.BIA	tępoząb białawy               	925		s   	N		
+01-01-1970		TĘP.NIS	tęposz niski                  	924		s   	N		
+01-01-1970		TJŚ.BUK	tojeść bukietowa              	849			N		
+01-01-1970		TJŚ.GAJ	tojeść gajowa                 	850			N		
+01-01-1970		TJŚ.POS	tojeść pospolita              	851			N		
+01-01-1970		TJŚ.ROZ	tojeść rozesłana              	852			N		
+01-01-1970		TJŚ.SPE	tojeść - rodzaj               	848			N		
+01-01-1970		TJŻ.JDN	tajęża jednostronna           	830			N		
+01-01-1970		TŁU.POS	tłustosz pospolity            	923	CR  	s   	N		
+01-01-1970		TŁU.SPP	tłustosz - rodzaj             	922		s   	N		
+01-01-1970		TMK.WON	tomka wonna                   	853			N		
+01-01-1970		TNA.POS	trzcina pospolita             	867			N		
+01-01-1970		TNK.LAN	trzcinnik lancetowaty         	869			N		
+01-01-1970		TNK.LEŚ	trzcinnik leśny               	870			N		
+01-01-1970		TNK.OWŁ	trzcinnik owłosiony           	871			N		
+01-01-1970		TNK.PSK	trzcinnik piaskowy            	872			N		
+01-01-1970		TNK.SPE	trzcinnik - rodzaj            	868			N		
+01-01-1970		TOC.ALP	tocja alpejska                	836		s   	N		
+01-01-1970		TOC.KAR	tocja karpacka                	1089			T		
+01-01-1970		TOJ.KOS	tojad kosmatoowocowy          	838		s   	N		
+01-01-1970		TOJ.LIS	tojad lisi                    	839	VU  	s   	N		
+01-01-1970		TOJ.MAN	tojad maniński                	840	VU  	s   	N		
+01-01-1970		TOJ.MOC	tojad mocny                   	841		s   	N		
+01-01-1970		TOJ.MOR	tojad morawski                	842	VU  	s   	T		
+01-01-1970		TOJ.NIS	tojad niski                   	843	EN  	s   	N		
+01-01-1970		TOJ.SPE	tojad - rodzaj                	837		s   	N		
+01-01-1970		TOJ.SUD	tojad sudecki                 	844	VU  	s   	N		
+01-01-1970		TOJ.TUR	tojad turecki                 	845		s   	N		
+01-01-1970		TOJ.WIE	tojad wiechowaty              	846	VU  	s   	N		
+01-01-1970		TOJ.WSK	tojad wschodniokarpacki       	847	VU  	s   	N		
+01-01-1970		TRAWY  	trawy - rodzina               	865			N		
+01-01-1970		TRB.LŚN	trybula lśniąca               	866			N		
+01-01-1970		TRC.BRU	tarczownica bruzdkowa         	833			N		
+01-01-1970		TRC.SPE	tarczownica - rodzaj          	832			N		
+01-01-1970		TRD.BUL	trędownik bulwiasty           	875			N		
+01-01-1970		TRF.BŁT	torfowiec błotny              	856		s   	N		
+01-01-1970		TRF.GIR	torfowiec Girgensohna         	855		s   	N		
+01-01-1970		TRF.KOŃ	torfowiec kończyst            	857		cp  	N		
+01-01-1970		TRF.NST	torfowiec nastroszony         	858		c   	N		
+01-01-1970		TRF.ODG	torfowiec odgięty             	859		s   	N		
+01-01-1970		TRF.OST	torfowiec ostrolistny         	860		s   	N		
+01-01-1970		TRF.SPE	torfowiec - rodzaj            	854		s   	N		
+01-01-1970		TRG.JAS	traganek jasny                	861	VU  		N		
+01-01-1970		TRG.SZR	traganek szerokolistny        	862			N		
+01-01-1970		TRG.WYT	traganek wytrzymały           	863	EN  		N		
+01-01-1970		TRG.ZWI	traganek zwisłokwiatowy       	864	CR  		N		
+01-01-1970		TRU.WGŁ	trufla wgłębiona              	1141		s   	N		
+01-01-1970		TRZ.BAG	turzyca bagienna              	881	LR  	s   	N		
+01-01-1970		TRZ.BLD	turzyca blada                 	882	LR  		N		
+01-01-1970		TRZ.BŁT	turzyca błotna                	884			N		
+01-01-1970		TRZ.BRZ	turzyca brzegowa              	883			N		
+01-01-1970		TRZ.CIB	turzyca ciborowata            	885			N		
+01-01-1970		TRZ.CRN	turzyca czarna                	886	CR  		N		
+01-01-1970		TRZ.DAC	turzyca dacka                 	887	VU  		N		
+01-01-1970		TRZ.DAV	turzyca Davalla               	879		sc  	N		
+01-01-1970		TRZ.DEL	turzyca delikatna             	888	VU  	s   	N		
+01-01-1970		TRZ.DŁG	turzyca długokłosa            	890			N		
+01-01-1970		TRZ.DRB	turzyca drobnozadziorkowa     	889	EX  		N		
+01-01-1970		TRZ.GWI	turzyca gwiazdkowata          	891			N		
+01-01-1970		TRZ.KUL	turzyca kulista               	892	EN  		N		
+01-01-1970		TRZ.LAC	turzyca Lachenala             	880	VU  		N		
+01-01-1970		TRZ.LEŚ	turzyca leśna                 	893			N		
+01-01-1970		TRZ.LUŹ	turzyca luźnokwiatowa         	894	VU  		N		
+01-01-1970		TRZ.MAK	trzęsiec maklemburski         	873		s   	N		
+01-01-1970		TRZ.ODL	turzyca odległokłosa          	895			N		
+01-01-1970		TRZ.ORZ	turzyca orzęsiona             	896			N		
+01-01-1970		TRZ.OST	turzyca oścista               	897	VU  		N		
+01-01-1970		TRZ.PAL	turzyca palczasta             	898			N		
+01-01-1970		TRZ.PAT	turzyca patagońska            	899	CR  	s   	N		
+01-01-1970		TRZ.PCH	turzyca pchla                 	900	VU  	sc  	N		
+01-01-1970		TRZ.PIA	turzyca piaskowa              	901		c   	N		
+01-01-1970		TRZ.PIG	turzyca pigułkowata           	902			N		
+01-01-1970		TRZ.POS	turzyca pospolita             	903			N		
+01-01-1970		TRZ.POZ	turzyca poznańska             	904	LR  		N		
+01-01-1970		TRZ.ROZ	turzyca rozsunięta            	905		s   	N		
+01-01-1970		TRZ.RÓW	turzyca równowąskolistna      	906			N		
+01-01-1970		TRZ.SIW	turzyca siwa                  	907			N		
+01-01-1970		TRZ.SKL	turzyca skalna                	908	EN  		N		
+01-01-1970		TRZ.SPE	turzyca - rodzaj              	878			N		
+01-01-1970		TRZ.STO	turzyca stopowata             	909	CR  		N		
+01-01-1970		TRZ.STR	turzyca strunowa              	910	VU  	s   	N		
+01-01-1970		TRZ.SZU	turzyca szczupła              	911	VU  		N		
+01-01-1970		TRZ.WRZ	turzyca wrzosowiskowa         	912			N		
+01-01-1970		TRZ.WSL	turzyca wąskolistna           	914	EN  		N		
+01-01-1970		TRZ.WYC	turzyca wyciągnięta           	913	EX  		N		
+01-01-1970		TRZ.ZAJ	turzyca zajęcza               	915			N		
+01-01-1970		TRZ.ZAO	turzyca zaostrzona            	916			N		
+01-01-1970		TRZ.ZGB	turzyca zgrzebłowata          	917	LR  		N		
+01-01-1970		TRZ.ŻYC	turzyca życicowa              	918	VU  	s   	N		
+01-01-1970		TRZ.ŻYT	turzyca żytowata              	919	CR  	sc  	N		
+01-01-1970		TŚL.MDR	trzęślica modra               	874			N		
+01-01-1970		TUJ.MAL	tujnik maleńki                	876		s   	N		
+01-01-1970		TUJ.SPP	tujowiec - rodzaj             	877		c   	N		
+01-01-1970		TUR.LEŚ	turówka leśna                 	920		cp  	N		
+01-01-1970		TUR.OKZ	turzynka okazała              	1156		sbo 	N		
+01-01-1970		TUR.WON	turówka wonna                 	921		c   	N		
+01-01-1970		UWR.WOD	uwroć wodna                   	926	EX  		N		
+01-01-1970		WAB.KIE	wabnica kielichowata          	1188		s   	N		
+01-01-1970		WAR.WŁO	warnstrofia włoskolistna      	927		s   	N		
+01-01-1970		WAW.GŁW	wawrzynek główkowy (główkowaty	931	EN  	sbc 	N		
+01-01-1970		WAW.WIL	wawrzynek wilcze łyko         	932		s   	N		
+01-01-1970		WĄT.BŁO	wątlik błotny                 	1001	EN  	s   	N		
+01-01-1970		WB.BOR 	wierzba borówkolistna         	971	EN  	sc  	N		
+01-01-1970		WB.LAP 	wierzba lapońska              	972	EN  	sbc 	N		
+01-01-1970		WBK.KIP	wierzbówka kiprzyca           	976			N		
+01-01-1970		WBL.JED	wyblin jednolistny            	995	LR  	s   	N		
+01-01-1970		WBN.BŁT	wierzbownica błotna           	974			N		
+01-01-1970		WBN.GÓR	wierzbownica górska           	975			N		
+01-01-1970		WBN.SPE	wierzbownica - rodzaj         	973			N		
+01-01-1970		WCH.FIO	wiechlina fioletowa           	962	EN  		N		
+01-01-1970		WCH.GRN	wiechlina granitowa           	964	LR  	s   	N		
+01-01-1970		WCH.ŁĄK	wiechlina łąkowa              	967			N		
+01-01-1970		WCH.ODL	wiechlina odległokłosa        	965			N		
+01-01-1970		WCH.SPE	wiechlina - rodzaj            	961			N		
+01-01-1970		WCH.SZL	wiechlina szlachetna          	966			N		
+01-01-1970		WCH.TAT	wiechlina tatrzańska          	960	DD  		N		
+01-01-1970		WDZ.BER	widłoząb Bergera              	951		s   	N		
+01-01-1970		WDZ.BŁT	widłoząb błotny               	952		s   	N		
+01-01-1970		WDZ.FAŁ	widłoząb falistolistny        	953			N		
+01-01-1970		WDZ.KĘD	widłoząb kędzierzawy          	954		cp  	N		
+01-01-1970		WDZ.MIE	widłoząb mietlisty            	955			N		
+01-01-1970		WDZ.MIO	widłoząb miotłowy             	956		cp  	N		
+01-01-1970		WDZ.PŁO	widłoząb płowy                	957		s   	N		
+01-01-1970		WDZ.SPE	widłoząb - rodzaj             	950			N		
+01-01-1970		WDZ.SUD	widłoząb sudecki              	958		s   	N		
+01-01-1970		WDZ.ZIE	widłoząb zielony              	959		s   	T		
+01-01-1970		WEŁ.DEL	wełnianka delikatna           	935	CR  	sb  	N		
+01-01-1970		WEŁ.PCH	wełnianka pochwowata          	936			N		
+01-01-1970		WEŁ.WSK	wełnianka wąskolistna         	937			N		
+01-01-1970		WEŻ.STE	wężymord stepowy              	1005		sc  	N		
+01-01-1970		WGŁ.HUB	wgłębka Hubnera               	938		s   	N		
+01-01-1970		WGŁ.RZĘ	wgłębka rzęsista              	939		sc  	N		
+01-01-1970		WGŁ.SZR	wgłębka szara                 	940		s   	N		
+01-01-1970		WIC.POM	wiciokrzew pomorski           	941		s   	N		
+01-01-1970		WID.CYP	widlicz (widłak) cyprysowy    	943	EN  	s   	N		
+01-01-1970		WID.GOŹ	widłak goździsty              	947		s   	N		
+01-01-1970		WID.ISS	widlicz (widłak) Isslera      	942	CR  	s   	N		
+01-01-1970		WID.JAŁ	widłak jałowcowaty            	948		s   	N		
+01-01-1970		WID.SPE	widłakowate - rodzina         	949		s   	N		
+01-01-1970		WID.SPŁ	widlicz (widłak) spłaszczony  	944		s   	N		
+01-01-1970		WID.SPP	widliczka - rodzaj            	945		s   	N		
+01-01-1970		WID.SZW	widliczka szwajcarska         	946	EX  	s   	N		
+01-01-1970		WID.WRO	wroniec widlasty (widłak wron)	990		s   	N		
+01-01-1970		WID.ZIE	widłoząb zielony              	1078			T		
+01-01-1970		WIE.KUN	wieloklap Kunzego             	969		s   	N		
+01-01-1970		WIE.ŚNŻ	wieczornik śnieżny            	968	EN  		N		
+01-01-1970		WIL.CZA	wilgotnica czapeczkowata      	1104		s   	N		
+01-01-1970		WIŚ.K  	wiśnia karłowata              	986	VU  	sc  	N		
+01-01-1970		WLM.MIG	wilczomlecz migdałolistny     	980			N		
+01-01-1970		WLM.PST	wilczomlecz pstry             	981	VU  	sc  	N		
+01-01-1970		WLŻ.CIE	wilżyna ciernista             	983		c   	N		
+01-01-1970		WLŻ.SPP	wilżyna - rodzaj              	982		c   	N		
+01-01-1970		WŁK.ALP	wełnianeczka alpejska         	933	EN  	s   	N		
+01-01-1970		WŁK.DAR	wełnianeczka darniowa         	934	EN  	s   	N		
+01-01-1970		WŁO.CIE	włosocień cienisty            	1004		sbo 	T	T	
+01-01-1970		WŁO.SPP	włostka - wszystkie gatunki   	1197		s   	N		
+01-01-1970		WŁÓ.UKO	włóknouszek ukośny            	1144		c   	N		
+01-01-1970		WOD.RZE	wodnokrzywoszyj rzeczny       	987		s   	N		
+01-01-1970		WOD.ZAN	wodnokrzywoszyj zanurzony     	988		s   	N		
+01-01-1970		WOS.EUR	woskownica europejska         	989		sc  	N		
+01-01-1970		WPR.GWI	wieloporek gwiaździsty        	1106		s   	N		
+01-01-1970		WRT.SPE	wrotycz - rodzaj              	991			N		
+01-01-1970		WRZ.POL	warzucha polska               	929	EW  	sc  	T		T
+01-01-1970		WRZ.POS	wrzos pospolity               	992			N		
+01-01-1970		WRZ.TAT	warzucha tatrzańska           	930	VU  	s   	T		
+01-01-1970		WSC.BAG	wrzosiec bagienny             	993		s   	N		
+01-01-1970		WSC.CZW	wrzosiec czerwony             	994			N		
+01-01-1970		WSŁ.BŁĘ	wielosił błękitny             	970	VU  	sc  	N		
+01-01-1970		WTL.ALP	wietlica alpejska             	978			N		
+01-01-1970		WTL.SAM	wietlica samicza              	979			N		
+01-01-1970		WTL.SPE	wietlica - rodzaj             	977			N		
+01-01-1970		WYD.ZWY	wydmuchrzyca zwyczajna        	996			N		
+01-01-1970		WYK.KSZ	wyka kaszubska                	998			N		
+01-01-1970		WYK.LEŚ	wyka leśna                    	999			N		
+01-01-1970		WYK.SPE	wyka - rodzaj                 	997			N		
+01-01-1970		WYW.SKR	wywłócznik skrętoległy        	1000	EN  		N		
+01-01-1970		WZW.BŁT	wiązówka błotna               	985			N		
+01-01-1970		WZW.BUL	wiązówka bulwkowa             	984			N		
+01-01-1970		ZAK.KLI	zanokcica klinowata           	1010	EN  	sbco	N	T	
+01-01-1970		ZAN.CIE	zanokcica ciemna              	1009	EN  	sbco	N	T	
+01-01-1970		ZAN.SER	zanokcica serpentynowa        	1011	EN  	sbco	T	T	
+01-01-1970		ZAR.GOR	zaraza goryczelowata          	1014	EN  	s   	N		
+01-01-1970		ZAR.OLŚ	zaraza Bartlinga (oleśnikowa) 	1013	VU  	s   	N		
+01-01-1970		ZAR.SPP	zaraza - rodzaj               	1012		s   	N		
+01-01-1970		ZAW.GAJ	zawilec gajowy                	1017			N		
+01-01-1970		ZAW.NAR	zawilec narcyzowy             	1018		s   	N		
+01-01-1970		ZAW.SPE	zawilec - rodzaj              	1016			N		
+01-01-1970		ZAW.WLK	zawilec wielkokwiatowy        	1019		sc  	N		
+01-01-1970		ZAW.ZÓŁ	zawilec zółty                 	1020			N		
+01-01-1970		ZCH.OSZ	zachyłka oszczepowata         	1007			N		
+01-01-1970		ZCH.SPE	zachyłka - rodzaj             	1006			N		
+01-01-1970		ZCH.TRJ	zachyłka trójkatna            	1008			N		
+01-01-1970		ZDK.ŁUS	zdrojek łuseczkowaty          	1023		s   	N		
+01-01-1970		ZDR.ROK	zdrojek rokietowaty           	1021		s   	N		
+01-01-1970		ZDR.RUT	zdrojówka rutewkowata         	1025			N		
+01-01-1970		ZDR.SZW	zdrojek szwedzki              	1022		s   	N		
+01-01-1970		ZDR.ŹRD	zdrojek źródlany              	1024	VU  	s   	N		
+01-01-1970		ZEŻ.SEL	zeżyca seledynowa             	1189		s   	N		
+01-01-1970		ZEŻ.SP 	żełuczka - wszystkie gatunki  	1191		s   	N		
+01-01-1970		ZGI.NAD	zgiętolist nadrzewny          	1028		s   	N		
+01-01-1970		ZIA.WSN	ziarnopłon wiosenny           	1029			N		
+01-01-1970		ZŁĆ.PCH	złoć pochwolistna             	1040			N		
+01-01-1970		ZŁĆ.SPE	złoć - rodzaj                 	1039			N		
+01-01-1970		ZŁĆ.ZÓŁ	złoć zółta                    	1041			N		
+01-01-1970		ZŁO.BAL	złocień baldachogroniasty     	1038			N		
+01-01-1970		ZŁO.JAS	złociszek jaskrawy            	1199		s   	N		
+01-01-1970		ZŁO.ZAW	chryzantema (złocień) Zawadz. 	67		s   	N		
+01-01-1970		ZMŁ.PÓŁ	zimoziół północny             	1031		s   	N		
+01-01-1970		ZMN.GÓR	zmienka górska                	1032	CR  	s   	N		
+01-01-1970		ZMT.JES	zimowit jesienny              	1030		sc  	N		
+01-01-1970		ZOS.MOR	zostera morska                	1033		s   	N		
+01-01-1970		ZÓŁ.CHR	żółtlica chropowata           	1192		s   	N		
+01-01-1970		ZRO.WYS	zrostniczek wysmukły          	1034		s   	N		
+01-01-1970		ZRO.ZIE	zrostniczek zielony           	1035		s   	N		
+01-01-1970		ZRW.KŁO	zerwa kłosowa                 	1027			N		
+01-01-1970		ZRW.KUL	zerwa kulista                 	1026		s   	N		
+01-01-1970		ZRZ.GÓR	zarzyczka górska              	1015	LR  	s   	N		
+01-01-1970		ZWI.SPP	zwiślik - rodzaj              	1037		s   	N		
+01-01-1970		ZWS.SZO	zwiesiniec szorstki           	1036		s   	N		
+01-01-1970		ŻAG.LIS	żagwica listkowata            	1101		s   	N		
+01-01-1970		ŻAG.OKŁ	żagiew okółkowa               	1062			N		
+01-01-1970		ŻAG.OKÓ	żagiew okółkowa               	1143		s   	N		
+01-01-1970		ŻAG.WŁO	żaglik włoskowaty             	1083			T		
+01-01-1970		ŻAR.M  	żarnowiec miotlasty           	1065			N		
+01-01-1970		ŻGW.LIS	żagwica listkowata            	1063			N		
+01-01-1970		ŻŁO.KOR	żłobik koralowy               	1077		s   	N		
+01-01-1970		ŻMI.CZN	żmijowiec czerwony            	1066	CR  	sbc 	T		
+01-01-1970		ŻMI.CZW	żmijowiec czerwony            	1067	CR  	sbc 	T		
+01-01-1970		ŻNK.ZWY	żankiel zwyczajny             	1064			N		
+01-01-1970		ŻRW.FAL	żurawiec falistolistny        	1068			N		
+01-01-1970		ŻUR.BŁO	żurawina błotna               	1069			N		
+01-01-1970		ŻWK.BUL	żywokost bulwiasty            	1075			N		
+01-01-1970		ŻWK.SER	żywokost sercowaty            	1076			N		
+01-01-1970		ŻWK.SPE	żywokost - rodzaj             	1074			N		
+01-01-1970		ŻYŁ.ZWI	żyłecznik zwisający           	1198		s   	N		
+01-01-1970		ŻYW.CEB	żywiec cebulkowy              	1071			N		
+01-01-1970		ŻYW.DZI	żywiec dziewieciolistny       	1072			N		
+01-01-1970		ŻYW.GRU	żywiec gruczołowaty           	1073			N		
+01-01-1970		ŻYW.SPE	żywiec - rodzaj               	1070			N		
+01-01-1970		MRCH.SP							
+01-01-1970		TRB.SPE							
+01-01-1970		TRB.LES							
+01-01-1970		WKR.ZWY							
+01-01-1970		RDE.JAP							
+01-01-1970		OSŻ.ŁĄK							
+01-01-1970		MAL.SPE							
+01-01-1970		WAZ.POL							
+01-01-1970		WDZ.KDZ	Widłoząb nowy                 	1215					
+01-01-1970		SZMAC.G	                              		    	    	 	 	 

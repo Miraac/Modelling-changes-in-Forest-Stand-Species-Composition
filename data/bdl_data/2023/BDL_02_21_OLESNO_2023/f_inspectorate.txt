@@ -1,0 +1,2 @@
+inspectorate_name	arodes_int_num	a_year
+Olesno                        	221	2023

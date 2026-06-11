@@ -1,0 +1,61 @@
+date_from	date_to	plant_comm_cd	plant_comm_name	plant_comm_nr
+01-01-2017		Au-Q        	Aulacomnio androgynii-Quercetum                                       	61
+		A-A         	Acer pseudoplatanus-Aruncus sylvestris                                	34
+		A-F         	Aceri-Fagetum                                                         	33
+		A-in        	Alnetum incanae                                                       	41
+		A-P         	Abietetum polonicum                                                   	19
+		A-Pic       	Abieti-Piceetum                                                       	16
+		As-F        	Astrantio-Fraxinetum                                                  	43
+		A-T         	Acer platanoidis-Tilietum platyphylli                                 	35
+		A-Tc        	Acer platanoides-Tilia cordata                                        	52
+		B-Pic       	Bazzanio-Piceetum                                                     	14
+		Bp-T        	Betulo pubescens-Thelypteris palustris                                	59
+		B-Q         	Betulo-Quercetum roboris                                              	21
+		Ca-A        	Caltho-Alnetum                                                        	42
+		Ca-Q        	Calamagrostio arundinaceae-Quercetum                                  	45
+		C-P         	Cladonio-Pinetum                                                      	1
+		Cr-F        	Cephalanthero-Fagenion                                                	29
+		Cr-Fx       	Carici remotae-Fraxinetum                                             	40
+		Cv-P        	Calamagrostio villosae-Pinetum                                        	6
+		Cv-Pic      	Calamagrostio villosae-Piceetum                                       	12
+		De-F        	Dentario enneaphyllidis-Fagetum                                       	25
+		Dg-F        	Dentario glandulosae-Fagetum                                          	24
+		E-P         	Empetro nigri-Pinetum                                                 	2
+		F-A         	Fraxino-Alnetum                                                       	38
+		F-Qp        	Fago-Quercetum petraeae                                               	22
+		F-U         	Ficario-Ulmetum minoris                                               	36
+		G-A         	Galio-Abietetum                                                       	28
+		G-C         	Galio sylvatici-Carpinetum                                            	53
+		G-F         	Galio odorati-Fagetum                                                 	23
+		G-Pic       	Galio-Piceetum                                                        	17
+		L-A         	Lunario-Aceretum pseudoplatani                                        	31
+		Ll-F        	Luzulo luzuloidis-Fagetum                                             	26
+		Ll-Q        	Luzulo luzuloidis-Quercetum                                           	47
+		L-P         	Leucobryo-Pinetum                                                     	3
+		Lp-F        	Luzulo pilosae-Fagetum                                                	27
+		Ma-Q        	Molinio arundinaceae-Quercetum                                        	48
+		Mc-Q        	Molinio caeruleae-Quercetum                                           	46
+		M-P         	Molinio caeruleae-Pinetum                                             	5
+		N           	nieleśne                                                              	60
+		P-A         	Phyllitido-Aceretum pseudoplatani                                    	30
+		P-al.       	Populetum albae                                                       	55
+		Pa-Q        	Potentillo albae-Quercetum petraeae                                   	49
+		Pg-Pic      	Plagiothecio-Piceetum                                                 	13
+		Pl-Pic      	Polysticho-Piceetum                                                   	18
+		P-P         	Peucedano-Pinetum                                                     	4
+		Q-P         	Querco roboris-Pinetum                                                	9
+		Q-Pic       	Querco-Piceetum                                                       	11
+		Qp-p        	Quercetum pubescenti-petraeae                                         	50
+		Qr-Ce       	Quercus robur-Carex elongata                                          	58
+		Rn-A        	Ribeso nigri-Alnetum                                                  	56
+		S-A         	Sorbo aucupariae-Aceretum pseudoplatani                               	32
+		S-a-f       	Salicetum albo-fragilis                                               	44
+		S-C         	Stellario holosteae-Carpinetum                                        	54
+		Sg-P        	Sphagno girgensohnii-Piceetum                                         	15
+		Sn-A        	Stellario nemorum-Alnetum glutinosae                                  	39
+		S-P         	Serratulo-Pinetum                                                     	10
+		Ss-A        	Sphagno squarrosi-Alnetum                                             	57
+		T-C         	Tilio-Carpinetum                                                      	51
+		V-U         	Violo odoratae-Ulmetum minoris                                        	37
+		Vu-B        	Vaccinio-uliginosi-Betuletum pubescentis                              	8
+		Vu-P        	Vaccinio uliginosi-Pinetum                                            	7

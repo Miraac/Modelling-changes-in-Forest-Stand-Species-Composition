@@ -1,0 +1,7 @@
+TABLE CONNECTION:
+Records in individual tables and geometric layers G_SUBAREA and G_COMPARTMENT should be merged using the inner subarea number (arodes_int_num in tables and a_i_num in geometry layers) and the data state year (a_year). In addition, records from tables F_AROD_STOREY and F_STOREY_SPECIES are linked together by stand layer code (storey_cd).
+
+SELECTING INFORMATION ABOUT THE DOMINANT SPECIES:
+When tables are connected (as described above), select rows from the tables that meet the following conditions:
+F_AROD_STOREY rows where STOREY_CD takes values for DRZEW, IP, IIP and ST_RANK_ORDER_ACT = 1.
+F_STOREY_SPECIES rows where STOREY_CD takes values for DRZEW, IP, IIP and SP_RANK_ORDER_ACT = 1.

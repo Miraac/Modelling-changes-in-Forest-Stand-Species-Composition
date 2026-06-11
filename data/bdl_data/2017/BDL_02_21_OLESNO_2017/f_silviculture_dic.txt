@@ -1,0 +1,54 @@
+silviculture_cd	silviculture_name	silviculture_nr	date_from	date_to
+GP   	przerębowe w lasach gospodarczych                 	5	01-01-1970	
+GPZ  	przerębowo - zrębowe w lasach gospodarczych       	4	01-01-1970	
+GZ   	zrębowe w lasach gospodarczych                    	3	01-01-1970	
+O    	lasów ochronnych                                  	2	01-01-1970	
+R    	przebudowy w lasach ochronnych i gospodarczych    	6	01-01-1970	01-01-2014
+S    	specjalne                                         	1	01-01-1970	
+SC   	ścisła                                            	7	01-01-1970	01-01-2014
+KRAJ 	krajobrazowa                                      	8	01-01-1970	01-01-2014
+PRB  	przebudowy                                        	9	01-01-1970	01-01-2014
+ZACH 	zachowawcza                                       	10	01-01-1970	01-01-2014
+STB  	stabilizująca                                     	11	01-01-1970	01-01-2014
+---  	zmiana - przebudowa lasy gosp                     	6		
+GS   	gospodarstwo specjalne                            	7		
+GGZ  	GGZ                                               	8		
+CzP  	przebudowy                                        	3		
+CzR  	renaturalizacji                                   	1		
+CzZ  	zachowawcza                                       	2		
+K    	krajobrazowa                                      	4		
+KRAJO	ochrony krajobrazowej                             	5		
+PRZEB	ochrony częściowej czynnej przebudowy             	4		
+RENAT	ochrony częściowej czynnej renaturalizacyjnej     	3		
+ŚCISŁ	ochrony ścisłej                                   	1		
+ZACHO	ochrony częściowej zachowawczej                   	2		
+GOP  	przerębowe -lasy ochronne                         	4		
+GOZ  	zrębowe -lasy ochronne                            	2		
+GO   	-                                                 	10		
+GO ŚC	gosp ochrony ścisłej                              	11		
+GO AW	gosp ochrony awifauny                             	12		
+GO NL	gosp ekosystemów nielesnych -LS                   	13		
+GO WO	gosp renaturalizacji stosunków wodnych            	14		
+GO SO	gospodarstwo z preferencją sosny                  	15		
+GO KR	gosp z ochroną krajobrazową                       	16		
+GNZ  	gosp lasów nat zgodnych                           	17		
+GNCZ 	gosp lasów nat cześciowo zgodnych                 	18		
+GNN  	gosp lasów nat niezgodnych                        	19		
+GPNSC	gosp las przekształ zniekszał sztucz cześć zgodn  	20		
+GPZNC	gosp las przekształ zniekszał  nat  cześć zgodn   	21		
+GPZNN	gosp las przekształ zniekształ nat nie zgodn      	22		
+GPZSZ	gosp las przekształ zniekształ sztucz zgodn       	23		
+GPZSC	gosp las przekształ zniekształ sztucz cześć zgodn 	24		
+GPZSN	gops las przekształ zniekształ sztucz nie zgodn   	25		
+GRZNN	gosp porolne zniekształ nat nie zgodn             	26		
+GRZSC	gosp porolne zniekształ sztucz cześć zgodn        	27		
+GRZSN	gosp porolne zniekształ sztucz nie zgodn          	28		
+GRDSC	gosp porolne zdegradowane sztucz cześć zgodn      	29		
+CZ_ZA	czynna zachowawcza                                	9		
+CZ_RE	renaturalizacji                                   	10		
+CZ_WA	czynna walorów kultury                            	11		
+CZ_ST	stabilizacji                                      	13		
+REKON	rekonstrukcji                                     	14		
+PgP  	poza granicami parku                              	4		
+Ś    	ochrona ścisła                                    	1		
+CZ   	ochrona czynna                                    	2		

@@ -1,0 +1,7 @@
+POŁĄCZENIE TABEL:
+Rekordy w poszczególnych tabelach oraz w warstwach geometrycznych G_SUBAREA i G_COMPARTMENT należy ze sobą połączyć używając numeru wewnętrznego powierzchni (arodes_int_num w tabelach i a_i_num w warstwach geometrycznych) oraz roku stanu danych (a_year). Dodatkowo, rekordy z tabel F_AROD_STOREY i F_STOREY_SPECIES są ze sobą łączone po kodzie warstwy (storey_cd).
+
+WYBRANIE INFORMACJI O GATUNKU PANUJACYM:
+Po połaczeniu tabel (jak opisano powyżej) należy wybrać z tabel wiersze spełniające następujace warunki:
+F_AROD_STOREY wiersze gdzie STOREY_CD przyjmuje wartości DRZEW, IP, IIP oraz ST_RANK_ORDER_ACT = 1.
+F_STOREY_SPECIES wiersze gdzie STOREY_CD przyjmuje wartości DRZEW, IP, IIP oraz SP_RANK_ORDER_ACT = 1.

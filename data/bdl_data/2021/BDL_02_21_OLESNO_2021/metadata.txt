@@ -1,0 +1,144 @@
+RDSF Code: 2021
+RDSF Name: KATOWICE                      
+Forest District Code:  OLESNO                        
+Forest District Name:  02
+Year: 0
+Source of data: Forest Data Bank
+Preparation date: 2021-07-29
+
+Field descriptions (separator in text files is a tab character):
+
+F_ARODES		Table containing subareas address
+FIELD NAME		DESCRIPTION
+adress_forest		Forest address
+arodes_int_num		Subarea number
+a_year			Year
+arodes_typ_cd		Object type code
+
+F_AROD_STOREY		 Table containing layers of the stand
+FIELD NAME		DESCRIPTION
+arodes_int_num		Subarea number
+a_year			Year
+density_cd		dencity
+mixture_cd		Species mixture
+standdensity_index	Afforestation
+tree_stock_cd		Closure
+st_rank_order_act	Stand layer rank
+storey_cd		Stand layer code
+
+F_SUBAREA		Table containing subareas description
+FIELD NAME		DESCRIPTION
+arodes_int_num		Subarea number
+a_year			Year
+area_type_cd		Surface type
+site_type_cd		Forest site type
+moisture_cd		Soil moisture variant
+degradation_cd		Site degradation level
+soil_subtype_cd	Soil type and sub-type
+plant_comm_cd		Plant sub-community
+stand_struct_cd		Stand vertical structure
+forest_func_cd		Forest function
+silviculture_cd		Holding
+rotation_age		Felling age
+sub_area		Area
+veg_cover_cd		Cover type
+damage_degree		Damage percentage
+cause_cd		Damage cause
+
+F_AROD_CUE		Tabla containing economic indicators
+FIELD NAME		DESCRIPTION
+arodes_int_num		Subarea number
+a_year			Year
+site_nr			Plot number
+measure_cd		Economic indicator code
+urgency			Urgency
+cutting_nr		Number of cutting plot
+cutting_area		Work site
+large_timber_perc	Percentage of merchantable timber
+cue_rank_order		Indicator rank
+
+F_STOREY_SPECIES	Table describing subarea species
+FIELD NAME		DESCRIPTION
+arodes_int_num		Subarea number
+a_year			Year
+storey_cd		Layer name
+sp_rank_order_act	Species rank
+species_cd		Species code
+species_age		Species age
+part_cd_act		Share
+site_class_cd		Site class
+height			height
+bhd			Diameter at breast height
+volume			volume
+
+F_INSPECTORATE		Table containing data for forest districts
+FIELD NAME		DESCRIPTION
+arodes_int_num		Surface number
+a_year			Year
+inspectorate_name	Forest districts name 
+
+F_AROD_CATEGORY		Table containing protection categories
+FIELD NAME		DESCRIPTION
+arodes_int_num		Subarea number
+prot_category_cd	Protection category
+prot_rank_order		Protection category rank
+a_year			Year
+
+F_AROD_PROT_SITE       Table containing natural habitat description
+FIELD NAME		DESCRIPTION
+site_int_num		Surface number
+arodes_int_num		Subarea number
+prot_site_cd  		natural habitat code
+prot_site_state		Habitat conservation status code
+
+G_SUBAREA		Table containing subareas geometry
+FIELD NAME		DESCRIPTION
+a_i_num			Subarea number
+adr_for			Forest address
+area_type		Surface type
+site_type		Forest site type
+silvicult		Holding
+forest_fun		Forest function
+stand_stru		Vertical structure stand
+rotat_age		Felling age
+sub_area		Area
+prot_categ		Dominant protective type
+species_cd		dominant species code
+part_cd			dominant species share
+spec_age		dominant species age
+a_year			Year
+
+G_COMPARTMENT		Table containing divisions geometry
+FIELD NAME		DESCRIPTION
+a_i_num			Surface number
+adr_for			Forest address
+a_year			Year
+
+G_FOREST_RANGE		Table containing forest range geometry
+FIELD NAME		DESCRIPTION
+a_i_num			Surface number
+adr_for			Forest address
+f_r_name		Forest range name
+a_year			Year
+
+G_INSPECTORATE		Table containing inspectorate geometry
+FIELD NAME		DESCRIPTION
+a_i_num			Surface number
+adr_for			Forest address
+i_name			Inspectorate name
+a_year			Year
+
+Dictionary tables:
+f_forest_func_dic - forest functions dictionary
+f_prot_categ_dic - protective forest categories dictionary
+f_area_type_dic - surface types dictionary
+f_density_dic – Density types dictionary
+f_mixture_dic - species mixture types dictionary
+f_part_dic – species share dictionary
+f_plant_comm_dic – Plant communities dictionary
+f_site_type_dic - Forest site type dictionary 
+f_storey_dic - stand layers dictionary
+f_tree_species_dic - tree species dictionary
+f_prot_site_dic - Natural habitats dictionary
+f_silviculture_dic – Holding dictionary
+f_soil_subtype_dic - soil subtype dictionary
