@@ -69,4 +69,4 @@ Renaming columns using Polish names (because the project was originally written 
 
 ### 1.7 Merge data
 
-“Merge all received data into a single dataset.
+Merge all received data into a single dataset.
