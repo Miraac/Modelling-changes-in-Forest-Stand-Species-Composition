@@ -84,6 +84,7 @@ Aggregates categorical variables (soil types, habitat types) into meaningful gro
 
 ### **Step 4: Principal Component Analysis** ([📄 Docs](docs/4_pca.md))
 
+It is not used in downstream, so there is no need to perform this step.
 Exploratory dimensionality reduction applied to selected continuous variables. Produces 5 principal components for initial pattern recognition and exploratory interpretation.
 
 ### **Step 5: Latent Class Analysis** ([📄 Docs](docs/5_lca.md))
