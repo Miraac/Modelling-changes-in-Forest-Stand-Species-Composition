@@ -1,0 +1,7 @@
+Kod rdlp: 02
+Nazwa rdlp: Katowice                      
+Kod nadleśnictwa:  11
+Nazwa nadleśnictwa:  Kluczbork                     
+Rok stanu danych: 2025
+Pochodzenie danych: BDL
+Data wytworzenia danych: 2025-05-27

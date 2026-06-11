@@ -1,0 +1,6 @@
+forest_func_cd	forest_func_name	forest_func_nr	date_from	date_to
+GOSP  	lasy gospodarcze              	101		
+OCHR  	lasy ochronne                 	102		
+REZ CZ	rezerwat częściowy            	104		
+REZ Ś 	rezerwat ścisły               	103		
+REZ   	rezerwat                      	105		

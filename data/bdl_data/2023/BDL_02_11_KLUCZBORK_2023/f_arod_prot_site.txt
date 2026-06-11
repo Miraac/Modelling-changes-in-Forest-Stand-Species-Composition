@@ -1,0 +1,1 @@
+site_int_num	arodes_int_num	prot_site_cd	prot_site_state	a_year

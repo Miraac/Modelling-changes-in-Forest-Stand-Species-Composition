@@ -1,0 +1,7 @@
+RDSF Code: 02
+RDSF Name: Katowice                      
+Forest District Code:  11
+Forest District Name:  Kluczbork                     
+Year: 2025
+Source of data: Forest Data Bank
+Preparation date: 2025-05-27

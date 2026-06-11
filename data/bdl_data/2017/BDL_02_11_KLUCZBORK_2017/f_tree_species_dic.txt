@@ -1,0 +1,967 @@
+date_from	date_to	species_cd	species_num	species_name	latin_name	shrubtree_fl	bot_species	bot_genus	bot_name	fomatree_grp	act_tree_grp	wood_kind_fl	height_grp	volume_grp	worth_grp	c_species_cd	wage_grp_fl	plants_fsawing_qty	plants_psawing_qty	plants_foil_qty	gat_grp	ibl_grp	lmr_reg_fl
+01-01-1970		AKT.O    	1160100	aktinidia ostrolistna         	Actinidia arguta              	K	aktinidia                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970	01-01-2014	ŻYW.SPE  		żywotnik - rodzaj             		K						l									OS       	ŚW       	
+01-01-1970		ABI.AL.AU	40101	jodła pospolita               	Abies alba "Aurea"            	D	jodła                         	odm."Aurea"                   		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ABI.AL.FA	40102	jodła pospolita               	Abies alba "Fastigiata"       	D	jodła                         	odm."Fastigiata"              		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ABI.AL.PE	40103	jodła pospolita               	Abies alba "Pendula"          	D	jodła                         	odm."Pendula"                 		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ABI.AL.PY	40104	jodła pospolita               	Abies alba "Pyramidalis"      	D	jodła                         	odm."Pyramidalis"             		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ABI.FA   	43400	jodła sp.                     	Abies fargessi                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	ŚW       	
+01-01-1970		ABI.PI   	43500	jodła sp.                     	Abies pindrow                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	ŚW       	
+01-01-1970		ABI.SA.MA	42901	jodła sachalińska             	Abies sachalinensis mayriana  	D	jodła                         	odm.Mayra                     		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ABI.SA.NE	42902	jodła sachalińska             	Abies sachalinensis nemorensis	D	jodła                         	odm.leśna                     		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		ACE.NE.AU	320902	klon jesionolistny            	Acer negundo Auratum          	D	klon                          	odm.'Auratum"                 		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.NE.AV	320904	klon jesionolistny            	Acer negundo Aureovariegatum  	D	klon                          	odm.'Aureovariegatum'         		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.NE.OD	320901	klon jesionolistny            	Acer negundo Odessanum        	D	klon                          	odm.'Odessanum'               		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.NE.VA	320903	klon jesionolistny            	Acer negundo Variegatum       	D	klon                          	odm.'Variegatum'              		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PA.AT	321001	klon palmowy                  	Acer palmatum atropurpureum   	D	klon                          	odm.'Atropurpureum'           		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.CK	320107	klon pospolity                	Acer platanoides              	D	klon                          	odm. Crimson King             		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	BRZ      	
+01-01-1970		ACE.PL.DR	320104	klon pospolity                	Acer platanoides Drummondii   	D	klon                          	odm.Drummonda                 		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.FB	320103	klon pospolity                	Acer platanoides Faassen's Bl.	D	klon                          	odm.'Faassens Black'          		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.GL	320105	klon pospolity                	Acer platanoides Globosum     	D	klon                          	odm.'Globosum'                		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.LO	320106	klon pospolity                	Acer platanoides Palmatifidum 	D	klon                          	odm.Lorberga                  		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.RE	320102	klon pospolity                	Acer platanoides Reitenbacha  	D	klon                          	odm.Reitenbacha               		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PL.SC	320101	klon pospolity                	Acer platanoides Schwedleri   	D	klon                          	odm.Schwedlera                		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PS.LE	320204	klon jawor                    	Acer pseudoplatanus Leopoldii 	D	klon                          	odm.'Leopoldii'               		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PS.PH	320203	klon jawor                    	Acer pseudoplatanus Pr.Handjer	D	klon                          	odm.'Prinz Handjery'          		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PS.PU	320201	klon jawor                    	Acer pseudoplatanus Purpureum 	D	klon                          	odm.'Purpureum'               		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PS.SL	320205	klon jawor                    	Acer pseudoplatanus Sim.Lo.Fr.	D	klon                          	odm.'Simon Luis Freres'       		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.PS.WO	320202	klon jawor                    	Acer pseudoplatanus Worleei   	D	klon                          	odm.Worleei'                  		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.SA.LU	320703	klon srebrzysty               	Acer saccharinum Lutescens    	D	klon                          	odm.'Lutescens'               		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.SA.PY	320702	klon srebrzysty               	Acer saccharinum Pyramidale   	D	klon                          	odm.'Pyramidale'              		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ACE.SA.WI	320701	klon srebrzysty               	Acer saccharinum Lacin.Wieri  	D	klon                          	odm.'Wieri'                   		DB 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		AES.HI.BA	1100101	kasztanowiec biały            	Aesculus hippocastanum Bauman.	D	kasztanowiec                  	odm.'Baumanni'                		OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		AES.HI.PA	1100103	kasztanowiec biały            	Aesculus hippocastanum Partyz.	D	kasztanowiec                  	odm.'Partyzant'               		OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		AES.HI.PY	1100102	kasztanowiec biały            	Aesculus hippocastanum Pyram. 	D	kasztanowiec                  	odm.'Pyramidalis'             		OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		AES.HI.UM	1100104	kasztanowiec biały            	Aesculus hippocastanum Umbrac.	D	kasztanowiec                  	odm.'Umbraculifera'           		OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		AGR      	590100	agrest pospolity              	Ribes grossularia             	K	agrest                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		AK       	410100	robinia akacjowa              	Robinia pseudoacacia          	D	robinia                       			BRZ	BRZ	L			OL       		3	28000	7000	0	BRZ      	BRZ      	
+01-01-1970		AKT.P    	1160200	aktinidia pstrolistna         	Actinidia kolomikta           	K	aktinidia                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ALN.IN.LA	370201	olsza szara                   	Alnus incana "Laciniata"      	D	olsza                         	odm.'Laciniata'               		OL 	OL 	L			OS       		3	0	0	0	OL       	OL       	
+01-01-1970		ALN.IN.PE	370202	olsza szara                   	Alnus incana "Pendula"        	D	olsza                         	odm.'Pendula'                 		OL 	OL 	L			OS       		3	0	0	0	OL       	OL       	
+01-01-1970		AMB.A    	620100	ambrowiec amerykański         	Liquidambar styraciflua       	D	ambrowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		AMF.K    	920100	amorfa krzewiasta             	Amorpha fruticosa             	K	amorfa                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ARA.C    	70100	araukaria chilijska           	Araucaria araucana            	D	araukaria                     					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ARA.W    	70200	araukaria wyniosła            	Araucaria heterophylla        	D	araukaria                     					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ARO.C    	510099	aronia czarna                 	Aronia melanocarpa            	K	aronia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		AZA.G    	1240300	azalia gandawska              	Rhododendron gandavense       	K	azalia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		AZA.J    	1240200	azalia japońska               	Rhododendron japonicum        	K	azalia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		AZA.P    	1240100	azalia pontyjska              	Rhododendron flavum           	K	azalia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER      	510100	berberys pospolity            	Berberis vulgaris             	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.AG.PR	510401	berberys wiązkowy             	Berberis aggregata prattii    	K	berberys                      	odm.Pratta                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.AT.NA	510202	berberys Thunberga            	Berberis thunbergii Atrop.Nana	K	berberys                      	odm.'Atropurpurea Nana'       				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.B    	510900	berberys brodawkowaty         	Berberis verruculosa          	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.C    	510600	berberys Chopina              	Berberis chopinii             	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.C.PUR	510601	berberys Chopina              	Berberis chopinii purpurowy   	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.G    	510800	berberys Gagnepaina           	Berberis gagnepainii          	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.GA.LA	510801	berberys Gagnepaina           	Berberis gagnepainii lanceifo.	K	berberys                      	odm.lancetowata               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.HYB.C	511001	berberys mieszańcowy          	Berberis hyb.-gagnepa.Chenault	K	berberys                      	odm.'Chenault'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.J    	510700	berberys Juliany              	Berberis julianae             	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.K    	510500	berberys koreański            	Berberis koreana              	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.T    	510200	berberys Thunberga            	Berberis thunbergii           	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.TH.AT	510201	berberys Thunberga            	Berberis thunbergii Atropurpu.	K	berberys                      	odm.'Atropurpurea'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.VU.AT	510101	berberys pospolity            	Berberis vulgaris Atropurpurea	K	berberys                      	odm.'Atropurpurea'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.W    	510400	berberys wiązkowy             	Berberis aggregata            	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BER.WI   	510300	berberys Wilsona              	Berberis wilsoniae            	K	berberys                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BET.PE.DA	360103	brzoza brodawkowata           	Betula pendula "Dalecarlica"  	D	brzoza                        	odm."Dalecarlica"             		BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BET.PE.FA	360102	brzoza brodawkowata           	Betula pendula "Fastigiata"   	D	brzoza                        	odm."Fastigiata"              		BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BET.PE.OY	360104	brzoza brodawkowata           	Betula pendula oycoviensis    	D	brzoza                        	odm.oycoviensis               		BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BET.PE.PU	360105	brzoza brodawkowata           	Betula pendula                	D	brzoza                        	odm. Purpurea                 		BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BET.PE.YO	360101	brzoza brodawkowata           	Betula pendula "Youngii"      	D	brzoza                        	odm."Youngii"                 		BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BET.PU.CA	360201	brzoza omszona                	Betula pubescens carpatica    	K	brzoza                        	odm.carpatica                 		BRZ	BRZ	L					3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BEZ.C    	1350100	bez czarny                    	Sambucus nigra                	K	bez                           					L					1	15000	6000	0	OS       	BRZ      	
+01-01-1970		BEZ.K    	1350200	bez koralowy                  	Sambucus racemosa             	K	bez                           					L					1	15000	6000	0	OS       	BRZ      	
+01-01-1970		BK       	300100	buk pospolity                 	Fagus silvatica               	D	buk                           			BK 	BK 	L			BK       		3	32000	8000	20000	BK       	BK       	
+01-01-1970		BKP      	1020100	bukszpan wieczniezielony      	Buxus sempervirens            	K	bukszpan                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BKW      	850700	brzoskwinia pospolita         	Prunus persica                	D	śliwa                         					L					3	0	0	0	OS       	BRZ      	
+01-01-1970		BOŻ.G    	1010100	bożodrzew gruczołkowaty       	Ailanthus altissima           	D	bożodrzew                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BRZ      	360100	brzoza brodawkowata           	Betula pendula                	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	30000	10000	25000	BRZ      	BRZ      	
+01-01-1970		BRZ.C    	360300	brzoza ciemna                 	Betula obscura                	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BRZ.H    	360700	brzoza Hosera                 	Betula Hoseri                 	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BRZ.KA   	360500	brzoza karłowata              	Betula nana                   	K	brzoza                        			BRZ	BRZ	L					3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BRZ.M    	360800	brzoza Maksymowicza           	Betula maximowicziana         	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BRZ.N    	360400	brzoza niska                  	Betula humilis                	K	brzoza                        			BRZ	BRZ	L					3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BRZ.O    	360200	brzoza omszona                	Betula pubescens              	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	25000	8000	0	BRZ      	BRZ      	
+01-01-1970		BRZ.P    	360600	brzoza papierowa              	Betula papyrifera             	D	brzoza                        			BRZ	BRZ	L			BRZ      		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		BST      	330300	wiąz górski                   	Ulmus glabra                  	D	wiąz                          			DB 	DB 	L			BK       		3	15000	6000	0	DB       	DB       	
+01-01-1970		BUD.D    	1310100	budleja Davida                	Buddleja davidii              	K	budleja                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BUD.S    	1310200	budleja skrętolistna          	Buddleja alternifolia         	K	budleja                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		BUX.SE.SU	1020101	bukszpan wieczniezielony      	Buxus sempervirens Suffrutic. 	K	bukszpan                      	odm.'Suffruticosa'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CAR.BE.CO	350102	grab pospolity                	Carpinus betulus Columnaris   	D	grab                          	odm.kolumnowa                 		GB 	DB 	L			GB       		3	0	0	0	GB       	BRZ      	
+01-01-1970		CAR.BE.FA	350103	grab pospolity                	Carpinus betulus Fastigiata   	D	grab                          	odm.stożkowa                  		GB 	DB 	L			GB       		3	0	0	0	GB       	BRZ      	
+01-01-1970		CAR.BE.QU	350101	grab pospolity                	Carpinus betulus Quercifolia  	D	grab                          	odm.dębolistna                		GB 	DB 	L			GB       		3	0	0	0	GB       	BRZ      	
+01-01-1970		CDR.A    	90100	cedr atlaski                  	Cedrus atlantica              	D	cedr                          					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CDR.C    	90200	cedr cypryjski                	Cedrus brevifolia             	D	cedr                          					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CDR.H    	90300	cedr himalajski               	Cedrus deodara                	D	cedr                          					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CDR.L    	90400	cedr libański                 	Cedrus libani                 	D	cedr                          					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CEC.DE.CO	80101	cedrzyniec kalifornijski      	Calocedrus decurrens Columna. 	D	cedrzyniec                    	odm."Columnaris"              				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CEC.K    	80100	cedrzyniec kalifornijski      	Calocedrus decurrens          	D	cedrzyniec                    					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CED.AT.AR	90101	cedr atlaski                  	cedrus atlantica "Glauca"     	D	cedr                          	odm."Glauca"                  				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CHA.JA.AL	720101	pigwowiec japoński            	Chaenomeles japonica alpina   	K	pigwowiec                     	odm.alpejska                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CIS      	190100	cis pospolity                 	Taxus baccata                 	D	cis                           			JD 	JD 	I	JD       	JD       	JD       		1	25000	7000	0	OS       	JD       	
+01-01-1970		CIS.AD   	190101	cis pospolity                 	Taxus baccata                 	D	cis                           	odm. Aurea Decora             				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CIS.AE   	190102	cis pospolity                 	Taxus baccata                 	D	cis                           	odm. Adpressa Erecta          				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CIS.FA   	190103	cis pospolity                 	Taxus baccata                 	D	cis                           	odm. Fastigiata Aureomarginata				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CIS.J    	190300	cis japoński                  	Taxus cuspidata               	D	cis                           					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CIS.K    	190200	cis kanadyjski                	Taxus canadensis              	D	cis                           					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CIS.P    	190400	cis pośredni                  	Taxus media                   	D	cis                           					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		COR.AL.AR	1220104	dereń biały                   	Cornus alba Argenteomarginata 	K	dereń                         	odm.białobrzega               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.GO	1220105	dereń biały                   	Cornus alba Gouchaultii       	K	dereń                         	odm.Gouchaulta                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.KE	1220102	dereń biały                   	Cornus alba Kesselringii      	K	dereń                         	odm.Kesselringa               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.SI	1220101	dereń biały                   	Cornus alba sibirica          	K	dereń                         	odm.syberyjska                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.SP	1220106	dereń biały                   	Cornus alba Spaethii          	K	dereń                         	odm.Spatha                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.SV	1220103	dereń biały                   	Cornus alba Sibirica Variegata	K	dereń                         	odm.syberyjska pstrolistna    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AL.V 	1220107	dereń biały                   	Cornus alba                   	K	dereń                         	odm. Variegata                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AV.AU	760102	leszczyna pospolita           	Corylus avellana Aurea        	K	leszczyna                     	odm.złocista                  				L					1	20000	6000	0	OS       	BRZ      	
+01-01-1970		COR.AV.C 	760105	leszczyna pospolita           	Corylus avellana              	K	leszczyna                     	odm. Contorta                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AV.FU	760101	leszczyna pospolita           	Corylus avellana Fuscorubra   	K	leszczyna                     	odm.purpurowa                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AV.HE	760103	leszczyna pospolita           	Corylus avellana Heterophylla 	K	leszczyna                     	odm.strzępolistna             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.AV.P 	760104	leszczyna pospolita           	Corylus avellana              	K	leszczyna                     	odm. Pendula                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COR.ST.FL	1220201	dereń rozłogowy               	Cornus stolonifera Flaviramea 	K	dereń                         	odm.złotokora                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COT.BU.FL	770801	irga pomarszczona             	Cotoneaster bullata floribunda	K	irga                          	odm.kwiecista                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COT.CO.PU	1050101	perukowiec podolski           	Cotinus coggygria Purpureus   	K	perukowiec                    	odm.'Purpureus'               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COT.CO.RU	1050102	perukowiec podolski           	Cotinus coggygria Rubrifolius 	K	perukowiec                    	odm.'Rubrifolius'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		COT.DA.RA	771201	irga Dammera                  	Cotoneaster dammeri radicans  	K	irga                          	odm.pełzajaca                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CPK.B    	180100	cypryśnik błotny              	Taxodium distichum            	D	cypryśnik                     					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CPR.W    	150100	cyprys wieczniezielony        	Cupressus sempervirens        	D	cyprys                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CPS.L    	140100	cyprysowiec Leylanda          	Cupressocyparis leylandii     	D	cyprysowiec                   					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CRA.MO.BI	750101	głóg jednoszyjkowy            	Crataegus monogyna Bicolor    	K	głóg                          	odm.'Bicolor'                 				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		CRA.MO.ST	750102	głóg jednoszyjkowy            	Crataegus monogyna Stricta    	K	głóg                          	odm.'Stricta'                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CRA.OX.CA	750203	głóg dwuszyjkowy              	Crataegus oxyacantha Candidop.	K	głóg                          	odm.'Candidoplena'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CRA.OX.PL	750204	głóg dwuszyjkowy              	Crataegus oxyacantha Plena    	K	głóg                          	odm.'Plena'                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CRA.OX.PS	750201	głóg dwuszyjkowy              	Crataegus oxyacantha Paul Sc. 	K	głóg                          	odm.'Paul's Scarlet's'        				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CRA.OX.RP	750202	głóg dwuszyjkowy              	Crataegus oxyacantha Rubra Pl.	K	głóg                          	odm.'Rubra Plena'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		CYP.G    	110400	cyprysik groszkowy            	Chamaecyparis pisifera        	D	cyprysik                      			JD 	JD 	I	JD       	JD       	JD       		1	0	0	0	OS       	JD       	
+01-01-1970		CYP.G.FN 	110401	cyprysik groszkowy            	Chamaecyparis pisifera        	D	cyprysik                      	odm. Filifera Nana            				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.G.N  	110402	cyprysik groszkowy            	Chamaecyparis pisifera        	D	cyprysik                      	odm. Nana                     				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.G.PA 	110403	cyprysik groszkowy            	Chamaecyparis pisifera        	D	cyprysik                      	odm. Plumosa Aurea            				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.L    	110100	cyprysik Lawsona              	Chamaecyparis lawsoniana      	D	cyprysik                      			JD 	JD 	I	JD       	JD       	JD       		1	0	0	0	OS       	JD       	
+01-01-1970		CYP.L.AL 	110101	cyprysik Lawsona              	Chamaecyparis lawsoniana      	D	cyprysik                      	odm. Alumnii                  				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.L.AU 	110102	cyprysik Lawsona              	Chamaecyparis lawsoniana      	D	cyprysik                      	odm. Aurea                    				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.L.EG 	110103	cyprysik Lawsona              	Chamaecyparis lawsoniana      	D	cyprysik                      	odm. Ellwood s Gold           				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.L.LA 	110104	cyprysik Lawsona              	Chamaecyparis lawsoniana      	D	cyprysik                      	odm. Lane                     				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.N    	110200	cyprysik nutkajski            	Chamaecyparis nootkanensis    	D	cyprysik                      					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.N.P  	110201	cyprysik nutkajski            	Chamaecyparis nootkatensis    	D	cyprysik                      	odm. Pendula                  				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.T    	110300	cyprysik tepoluski            	Chamaecyparis obtusa          	D	cyprysik                      					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.T.NG 	110301	cyprysik tępołuski            	Chamaecyparis obtusa          	D	cyprysik                      	odm. Nana Gracilis            				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CYP.Z    	110500	cyprysik żywotnikowy          	Chamaecyparis thyoides        	D	cyprysik                      					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		CZM      	851800	czeremcha pospolita           	Prunus padus                  	D	śliwa                         			BRZ	BRZ	L			OS       		3	15000	5000	0	OS       	BRZ      	
+01-01-1970		CZM.P    	851900	czeremcha późna               	Prunus serotina               	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		CZR      	851300	czereśnia pospolita           		D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		CZR.P    	851400	czereśnia ptasia              	Prunus avium                  	D	śliwa                         			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		DB       	310100	dąb nieokreślony              	Quercus species               	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.B     	310300	dąb bezszypułkowy             	Quercus petraea               	D	dąb                           			DB 	DB 	L			DB       		3	35000	7000	0	DB       	DB       	
+01-01-1970		DB.BI    	310600	dąb biały                     	Quercus alba                  	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.BU    	310900	dąb burgundzki                	Quercus cerris                	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.BŁ    	311000	dąb błotny                    	Quercus palustris             	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.C     	310400	dąb czerwony                  	Quercus rubra                 	D	dąb                           			DB 	DB 	L			DB       		3	35000	7000	20000	DB       	DB       	
+01-01-1970		DB.D     	311200	dąb dachówkowy                	Quercus imbricaria            	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.K     	310800	dąb kaukaski                  	Quercus macranthera           	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.O     	310500	dąb omszony                   	Quercus pubescens             	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.S     	310200	dąb szypułkowy                	Quercus robur                 	D	dąb                           			DB 	DB 	L			DB       		3	45000	8000	20000	DB       	DB       	
+01-01-1970		DB.SZ    	311100	dąb szkarłatny                	Quercus coccinea              	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DB.W     	310700	dąb wielkoowocowy             	Quercus macrocarpa            	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		DBK.O    	830100	dębik ośmiopłatkowy           	Dryas octopetala              	K	dębik                         					L					1	0	0	0	DB       	DB       	
+01-01-1970		DER.B    	1220100	dereń biały                   	Cornus alba                   	K	dereń                         					L					1	15000	5000	0	OS       	BRZ      	
+01-01-1970		DER.J    	1220400	dereń jadalny                 	Cornus mas                    	K	dereń                         					L					1	25000	10000	0	OS       	BRZ      	
+01-01-1970		DER.K    	1220500	dereń kousa                   	Cornus kousa                  	K	dereń                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DER.R    	1220200	dereń rozłogowy               	Cornus stolonifera            	K	dereń                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DER.Ś    	1220300	dereń świdwa                  	Cornus sanguinea              	K	dereń                         					L					1	15000	5000	0	OS       	BRZ      	
+01-01-1970		DEU.GR.CA	560202	żylistek różowy               	Deutzia rosea Campanulata     	K	żylistek                      	odm.'Campanulata'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DEU.GR.GR	560201	żylistek różowy               	Deutzia rosea Grandiflora     	K	żylistek                      	odm.'Grandiflora'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DEU.SC.CA	560304	żylistek szorstki             	Deutzia scabra Candidissima   	K	żylistek                      	odm.'Candidissima'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DEU.SC.PL	560302	żylistek szorstki             	Deutzia scabra Plena          	K	żylistek                      	odm.'Plena'                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DEU.SC.PR	560303	żylistek szorstki             	Deutzia scabra Pr. of Rochest.	K	żylistek                      	odm.'Pride of Rochester'      				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DEU.SC.VA	560301	żylistek szorstki             	Deutzia scabra Watereri       	K	żylistek                      	odm.'Watereri'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DG       	50100	daglezja zielona              	Pseudotsuga menziesii         	D	daglezja                      			JD 	JD 	I			JD       		2	35000	10000	60000	JD       	ŚW       	
+01-01-1970		DG.S     	50200	daglezja szara                	Pseudotsuga caesia            	D	daglezja                      			JD 	JD 	I	DG       	DG       	JD       		2	0	0	0	JD       	ŚW       	
+01-01-1970		DŁW.A    	1080200	dławisz amerykański           	Celastrus scandens            	K	dławisz                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		DŁW.O    	1080100	dławisz okrągłolistny         	Celastrus orbiculata          	K	dławisz                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		EGZ.W    	680100	egzochorda wielkokwiatowa     	Exochorda racemosa            	K	egzochorda                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		EUO.FO.GR	1070402	trzmielina Fortune'a          	Euonymus fortunei Gracilis    	K	trzmielina                    	odm.pstrolistna               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		EUO.FO.RA	1070401	trzmielina Fortune'a          	Euonymus fortunei radicans    	K	trzmielina                    	odm.położona                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		EUO.NA.TU	1070501	trzmielina niska              	Euonymus nana turkestanica    	K	trzmielina                    	odm.turkiestanska             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FAG.SI.AS	300107	buk pospolity                 	Fagus silvatica Asplenifolia  	D	buk                           	odm.'Asplenifolia'            		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.AT	300101	buk pospolity                 	Fagus silvatica Atropunicea   	D	buk                           	odm.'Atropunicea'             		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.CU	300102	buk pospolity                 	Fagus silvatica Cuprea        	D	buk                           	odm.'Cuprea'                  		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.FA	300108	buk pospolity                 	Fagus silvatica Fastigiata    	D	buk                           	odm.'Fastigiata'              		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.PE	300103	buk pospolity                 	Fagus silvatica Pendula       	D	buk                           	odm.'Pendula'                 		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.RO	300105	buk pospolity                 	Fagus silvatica Roseomarginata	D	buk                           	odm.'Roseomarginata'          		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FAG.SI.ZL	300106	buk pospolity                 	Fagus silvatica Zlatia        	D	buk                           	odm.'Zlatia'                  		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		FOR.IN.DE	1270204	forsycja pośrednia            	Forsythia intermedia Densifl. 	K	forsycja                      	odm.gęstokwiatowa             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.IN.NA	1270205	forsycja pośrednia            	Forsythia intermedia Nana     	K	forsycja                      	odm.karłowa                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.IN.PR	1270203	forsycja pośrednia            	Forsythia intermedia Primulina	K	forsycja                      	odm.pierwiosnkowa             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.IN.SP	1270201	forsycja pośrednia            	Forsythia intermedia Spectab. 	K	forsycja                      	odm.okazala                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.IN.SS	1270206	forsycja pośrednia            	Forsythia intermedia          	K	forsycja                      	odm. Spectabilis              				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.IN.VI	1270202	forsycja pośrednia            	Forsythia intermedia Vitellina	K	forsycja                      	odm.ciemnożółta               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.SU.FO	1270102	forsycja zwisająca            	Forsythia suspensa fortune'a  	K	forsycja                      	odm.Fortune'a                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOR.SU.SI	1270101	forsycja zwisająca            	Forsythia suspensa sieboldii  	K	forsycja                      	odm.Siebolda                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FOT.A    	610100	fotergilia amerykańska        	Fothergilla major             	K	fotergilia                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRA.EX.AP	340105	jesion wyniosły               	Fraxinus excelsior Aurea Pend.	D	jesion                        	odm.złotokora zwisająca       		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.AU	340104	jesion wyniosły               	Fraxinus excelsior Aurea      	D	jesion                        	odm.złotokora                 		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.DI	340102	jesion wyniosły               	Fraxinus excelsior Diversifoli	D	jesion                        	odm.jednolistna               		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.EL	340107	jesion wyniosły               	Fraxinus excelsior Elegantiss.	D	jesion                        	odm.drobnolistna              		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.HP	340103	jesion wyniosły               	Fraxinus excel. Heteroph.Pend.	D	jesion                        	odm.jednolistna zwisająca     		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.NA	340106	jesion wyniosły               	Fraxinus excelsior Nana       	D	jesion                        	odm.kulista                   		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.EX.PE	340101	jesion wyniosły               	Fraxinus excelsior Pendula    	D	jesion                        	odm.zwisająca                 		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.PE.AU	340202	jesion pensylwanski           	Fraxinus pennsylva. Aucubae.  	D	jesion                        	odm.pstrolistna               		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.PE.CR	340203	jesion pensylwanski           	Fraxinus pennsylvanica Crispa 	D	jesion                        	odm.kulista                   		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRA.PE.LA	340201	jesion pensylwanski           	Fraxinus pennsylvanica lanceo.	D	jesion                        	odm.wąskolistna               		DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		FRS.E    	1270500	forsycja europejska           	Forsythia europaea            	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRS.K    	1270400	forsycja koreańska            	Forsythia ovata               	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRS.KO   	1270600	forsycja Kobendzy             	Forsythia kobendzae           	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRS.M    	1270300	forsycja 'Maluch'             	Forsythia 'Maluch'            	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRS.P    	1270200	forsycja pośrednia            	Forsythia intermedia          	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FRS.Z    	1270100	forsycja zwisająca            	Forsythia suspensa            	K	forsycja                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		FSI.PU.PE	300104	buk pospolity                 	Fagus silvatica Purpurea Pend.	D	buk                           	odm.'Purpurea Pendula'        		BK 	BK 	L			BK       		3	0	0	0	BK       	BK       	
+01-01-1970		GB       	350100	grab pospolity                	Carpinus betulus              	D	grab                          			GB 	DB 	L			GB       		3	40000	10000	0	GB       	BRZ      	
+01-01-1970		GLC.C    	930200	glicynia chińska              	Wisteria sinesis              	K	glicynia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GLC.K    	930100	glicynia kwiecista            	Wisteria floribunda           	K	glicynia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GLE.TR.IN	860101	iglicznia trójcierniowa       	Gleditsia triacanthos Inermis 	D	iglicznia                     	odm.bezbronna                 				L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		GR       	700100	grusza pospolita              	Pyrus communis                	D	grusza                        			BRZ	BRZ	L			OS       		3	15000	6000	0	OS       	BRZ      	
+01-01-1970		GR.O     	700300	grusza oliwnikowa             	Pyrus elaeagrifolia           	D	grusza                        			BRZ	BRZ	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		GR.W     	700200	grusza wierzbolistna          	Pyrus salicifolia             	D	grusza                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		GRJ.J    	520100	grujecznik japoński           	Cercidiphyllum japonicum      	D	grujecznik                    					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁG      	750100	głóg jednoszyjkowy            	Crataegus monogyna            	K	głóg                          					L					1	20000	7000	0	OS       	BRZ      	
+01-01-1970		GŁG.D    	750200	głóg dwuszyjkowy              	Crataegus oxyacantha          	K	głóg                          					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		GŁG.DL   	750500	głóg długocierniowy           	Crataegus macracantha         	K	głóg                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁG.K    	750700	głóg kropkowany               	Crataegus punctata            	K	głóg                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁG.O    	750400	głóg ostrogowy                	Crataegus crus-galli          	K	głóg                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁG.S    	750300	głóg szkarłatny               	Crataegus coccinea            	K	głóg                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁG.l    	750600	głóg Lavallego                	Crataegus lavallei            	K	głóg                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁK.K    	740100	głogownik kosmaty             	Photinia villosa              	K	głogownik                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		GŁW.C    	100100	głowocis chiński              	Cephalotaxus fortunei         	D	głowocis                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		GŁW.J    	100200	głowocis japoński             	Cephalotaxus harringtonia     	D	głowocis                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		HAM.JA.FP	600301	oczar japonski                	Hamamelis japonica flavo-purp.	K	oczar                         	odm.złtopurpurowa             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HOR.B    	570300	hortensja bukietowa           	Hydrangea paniculata          	K	hortensja                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HOR.K    	570200	hortensja krzewiasta          	Hydrangea arborescens         	K	hortensja                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HOR.O    	570100	hortensja ogrodowa            	Hydrangea macrophylla         	K	hortensja                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HOR.P    	570400	hortensja pnąca               	Hydrangea petiolaris          	K	hortensja                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HYD.AR.GR	570201	hortensja krzewiasta          	Hydrangea arborescens Grandif.	K	hortensja                     	odm.'Grandiflora'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		HYD.PA.GR	570301	hortensja bukietowa           	Hydrangea paniculata Grandifl.	K	hortensja                     	odm.'Grandiflora'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IGL.T    	860100	iglicznia trójcierniowa       	Gleditsia triacanthos         	D	iglicznia                     					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG      	770400	irga pospolita                	Cotoneaster integerrima       	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.B    	771000	irga błyszcząca               	Cotoneaster lucida            	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.C    	770600	irga czarna                   	Cotoneaster melanocarpa       	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.D    	770700	irga Dielsa                   	Cotoneaster dielsiana         	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.DA   	771200	irga Dammera                  	Cotoneaster dammeri           	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.DA.CB	771202	irga Dammera                  	Cotoneaster dammeri           	K	irga                          	odm. Coral Beauty             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.K    	770500	irga kutnerowata              	Cotoneaster tomentosa         	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.P    	770100	irga pozioma                  	Cotoneaster horizontalis      	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.PO   	770800	irga pomarszczona             	Cotoneaster bullata           	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.R    	770300	irga rozkrzewiona             	Cotoneaster divaricata        	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.W    	770200	irga wczesna                  	Cotoneaster praecox           	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.WK   	771100	irga wielokwiatowa            	Cotoneaster multiflora        	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IRG.WL   	770900	irga wielkolistna             	Cotoneaster foveolata         	K	irga                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		IWA      	390800	wierzba iwa                   	Salix caprea                  	D	wierzba                       			OS 	OS 	L	BRZ      	BRZ      	OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		IWA.P    	390801	wierzba iwa                   	Salix caprea                  	D	wierzba                       	odm. Pendula                  		OS 	OS 	L	BRZ      	BRZ      	OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		JAN.B    	970200	janowiec barwierski           	Genista tinctoria             	K	janowiec                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAN.C    	970100	janowiec ciernisty            	Genista germanica             	K	janowiec                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAN.W    	970300	janowiec włosisty             	Genista pilosa                	K	janowiec                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŁ      	60100	jałowiec pospolity            	Juniperus communis            	K	jałowiec                      					I					1	15000	6000	0	OS       	ŚW       	
+01-01-1970		JAŁ.C    	60200	jałowiec chiński              	Juniperus chinensis           	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.C.CG 	60201	jał88owiec chiński            	Juniperus chinensis           	K	jał88owiec                    	odm. Columnaris Glauca        				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.C.P  	60202	jał88owiec chiński            	Juniperus chinensis           	K	jał88owiec                    	odm. Pfizeriana               				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.C.PA 	60203	jałowiec chiński              	Juniperus chinensis           	K	jałowiec                      	odm. Pfizeriana Aurea         				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.C.S  	60204	jałowiec chiński              	Juniperus chinensis           	K	jałowiec                      	odm. Stricta                  				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.C.V  	60205	ja88łowiec chiński            	Juniperus chinensis           	K	jał88owiec                    	odm. Variegata                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.DA   	60101	ja88łowiec pospolity          	Juniperus communis            	K	jał88owiec                    	odm. Depressa Aurea           				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.G    	60500	jałowiec grecki               	Juniperus excelsa             	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.GK   	60900	jałowiec grubokory            	Juniperus pachyphloea         	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.HI   	60102	jał88owiec pospolity          	Juniperus communis            	K	jałowiec                      	odm. Hibernica                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.K    	60800	jałowiec kolczasty            	Juniperus oxycedrus           	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.N    	60300	jałowiec nadbrzeżny           	Juniperus conferta            	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.P    	60400	jałowiec pestkowaty           	Juniperus drupacea            	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL   	60600	jałowiec płożący              	Juniperus horizontalis        	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL.BC	60601	jał88owiec płożący            	Juniperus horizontalis        	K	jał88owiec                    	odm. Blue Chip                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL.DG	60603	jał88owiec pł88ożący          	Juniperus horizontalis        	K	jał88owiec                    	odm. Douglasii                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL.MO	60604	jałowiec płożący              	Juniperus horizontalis        	K	jałowiec                      	odm. Montana                  				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL.RP	60602	jał88owiec pł88ożący          	Juniperus horizontalis        	K	jał88owiec                    	odm. Reptans                  				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.PL.WT	60605	jałowiec płożący              	Juniperus horizontalis        	K	jałowiec                      	odm. Wiltonii                 				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.R    	61000	jałowiec rozesłany            	Juniperus procumbens          	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.S    	61100	jałowiec sztywny              	Juniperus rigida              	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.SA   	61200	jałowiec sawina               	Juniperus sabina              	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.SA.BD	61201	jałowiec sabiński  (sawina)   	Juniperus sabina              	K	jałowiec                      	odm. Blue Danube              				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.SA.T 	61202	jałowiec sabiński  (sawina)   	Juniperus sabina              	K	jał88owiec                    	odm. Tamariscifolia           				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.SK   	61300	jałowiec skalny               	Juniperus scopulorum          	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.TM   	60103	jałowiec pospolity            	Juniperus communis            	K	jał88owiec                    	odm. Tempelhof                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.W    	61500	jałowiec wirginijski          	Juniperus virginiana          	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.W.GO 	61501	jałowiec wirginijski          	Juniperus virginiana          	K	jałowiec                      	odm. Grey Owl                 				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.W.S  	61502	jałowiec wirginijski          	Juniperus virginiana          	K	jałowiec                      	odm. Skyrocket                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.Z    	60700	jałowiec zachodni             	Juniperus occidentalis        	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.Ł    	61400	jałowiec łuskowaty            	Juniperus squamata            	K	jałowiec                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŁ.Ł.BC 	61401	jałowiec łuskowaty            	Juniperus squamata            	K	jał88owiec                    	odm. Blue Carpet              				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		JAŚ.F    	550300	jaśminowiec Falconera         	Philadelphus falconeri        	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.K    	550200	jaśminowiec kaukaski          	Philadelphus caucasicus       	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.L    	550400	jaśminowiec Lemoine'a         	Philadelphus lemoinei         	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.P    	550700	jaśminowiec panieński         	Philadelphus virginalis       	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.P.BS 	550703	jaśminowiec panieński         	Philadelphus virginalis       	K	jaśminowiec                   	odm. Biały Sopel              				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.P.G  	550702	jaśminowiec panieński         	Philadelphus virginalis       	K	jaśminowiec                   	odm. Girandale                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.W    	550100	jaśminowiec wonny             	Philadelphus coronarius       	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.WI   	550500	jaśminowiec wierzchotkowy     	Philadelphus cymosus          	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JAŚ.WL   	550600	jaśminowiec wielkokwiatowy    	Philadelphus polyanthus       	K	jaśminowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JB       	690100	jabłoń dzika                  	Malus silvestris              	D	jabłoń                        			BRZ	BRZ	L			OS       		3	18000	6000	0	OS       	BRZ      	
+01-01-1970		JB.J     	690400	jabłoń jagodowa               	Malus baccata                 	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JB.K     	690500	jabłoń kwiecista              	Malus floribunda              	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JB.N     	690200	jabłoń niska                  	Malus pumila                  	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JB.P     	690300	jabłoń purpurowa              	Malus purpurea                	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JB.S     	690600	jabłoń Scheideckera           	Malus scheideckeri            	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JD       	40100	jodła pospolita               	Abies alba                    	D	jodła                         			JD 	JD 	I			JD       		2	35000	10000	50000	JD       	JD       	
+01-01-1970		JD.A     	40300	jodła Arnolda                 	Abies arnoldiana              	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.AL    	42500	jodła algierska               	Abies numidica                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.B     	40500	jodła Borysa                  	Abies borisii-regis           	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.BA    	40400	jodła balsamiczna             	Abies balsamea                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.BK    	42300	jodła białokora               	Abies nephrolepis             	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.BO    	40600	jodła Bornmullera             	Abies bornmuelleriana         	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.D     	41100	jodła Delavaya                	Abies delavayi                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.F     	41400	jodła Frasera                 	Abies fraseri                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.G     	41900	jodła górska                  	Abies lasiocarpa              	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.GK    	41901	jodła górska                  	Abies lasiocarpa ssp.arizonica	D	jodła                         	odm.korkowa                   		JD 	JD 	I			JD       		2	0	0	0	JD       	ŚW       	
+01-01-1970		JD.GR    	40800	jodła grecka                  	Abies cephalonica             	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.H     	42700	jodła hiszpańska              	Abies pinsapo                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.J     	41000	jodła jednobarwna             	Abies concolor                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.JP    	41300	jodła japońska                	Abies firma                   	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.K     	41800	jodła koreańska               	Abies koreana                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.KS    	42400	jodła kaukaska                	Abies nordmanniana            	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.M     	41600	jodła mandżurska              	Abies holophylla              	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.MS    	42100	jodła marokańska              	Abies marocana                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.N     	40700	jodła nadobna                 	Abies bracteata               	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.NI    	41700	jodła nikko                   	Abies homolepis               	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.NO    	43300	jodła nieokreślona            	Abies species                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.O     	41500	jodła olbrzymia               	Abies grandis                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.P     	42600	jodła Pardego                 	Abies pardei                  	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.S     	40900	jodła syryjska                	Abies cylicica                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.SC    	42900	jodła sachalińska             	Abies sachalinensis           	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.SL    	42800	jodła szlachetna              	Abies procera                 	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.SY    	42200	jodła sycylijska              	Abies nebrodensis             	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.SYB   	43000	jodła syberyjska              	Abies sibirica                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.T     	41200	jodła trojanska               	Abies equi-trojani            	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.V     	43100	jodła Veitha                  	Abies veitchii                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.VI    	43200	jodła Vilmorina               	Abies vilmorinii              	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.W     	40200	jodła wonna                   	Abies amabilis                	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.WS    	42000	jodła wspaniała               	Abies magnifica               	D	jodła                         			JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		JD.WS.S  	42001	jodła wspaniała               	Abies magnifica var.shastensis	D	jodła                         	szasteńska                    		JD 	JD 	I			JD       		2	0	0	0	JD       	ŚW       	
+01-01-1970		JEM      	480100	jemioła pospolita             	Viscum album                  	K	jemioła                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JEM.J    	480200	jemioła jodłowa               	Viscum abietis                	K	jemioła                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JEM.R    	480300	jemioła rozpierzchła          	Viscum laxum                  	K	jemioła                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JKL      	320900	klon jesionolistny            	Acer negundo                  	D	klon                          			OS 	BK 	L	DB       	DB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		JRZ      	730100	jarząb pospolity              	Sorbus aucuparia              	D	jarząb                        			BRZ	BRZ	L			OS       		3	25000	6000	0	OS       	BRZ      	
+01-01-1970		JRZ.B    	730500	jarzab brekinia               	Sorbus torminalis             	D	jarząb                        			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JRZ.M    	730400	jarzab mączny                 	Sorbus aria                   	D	jarząb                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JRZ.P    	730300	jarzab pośredni               	Sorbus hybrida                	D	jarząb                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JRZ.S    	730200	jarzab szwedzki               	Sorbus intermedia             	D	jarząb                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		JS       	340100	jesion wyniosły               	Fraxinus excelsior            	D	jesion                        			DB 	JS 	L			DB       		3	30000	8000	40000	DB       	DB       	
+01-01-1970		JS.A     	340300	jesion amerykanski            	Fraxinus americana            	D	jesion                        			DB 	JS 	L	BK       	BK       	DB       		3	0	0	0	DB       	DB       	
+01-01-1970		JS.M     	340400	jesion mannowy                	Fraxinus ornus                	D	jesion                        			DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		JS.P     	340200	jesion pensylwanski           	Fraxinus pennsylvanica        	D	jesion                        			DB 	JS 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		JUD.K    	880200	judaszowiec kanadyjski        	Circis canadensis             	K	judaszowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JUD.P    	880100	judaszowiec południowy        	Cercis siliquastrum           	K	judaszowiec                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		JW       	320200	klon jawor                    	Acer pseudoplatanus           	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	30000	10000	15000	DB       	DB       	
+01-01-1970		JŚM.N    	1300100	jaśmin nagokwiatowy           	Jasminum nudiflorum           	K	jaśmin                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.B    	1360500	kalina Burkwooda              	Viburnum burkwoodii           	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.H    	1360200	kalina hordowina              	Viburnum lantana              	K	kalina                        					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		KAL.J    	1360400	kalina Judda                  	Viburnum juddii               	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.K    	1360100	kalina koralowa               	Viburnum opulus               	K	kalina                        					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		KAL.KA   	1360800	kalina kanadyjska             	Viburnum lentago              	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.KR   	1360300	kalina koreanska              	Viburnum carlesii             	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.S    	1360600	kalina sztywnolistna          	Viburnum rhytidophyllum       	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAL.W    	1360700	kalina wonna                  	Viburnum fragrans             	K	kalina                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAR.C    	940300	karagana ciernista            	Caragana spinosa              	K	karagana                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAR.K    	940400	karagana karłowata            	Caragana pygmaea              	K	karagana                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAR.P    	940200	karagana podolska             	Caragana frutex               	K	karagana                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAR.PO   	940500	karagana pomarańczowa         	Caragana aurantiaca           	K	karagana                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KAR.S    	940100	karagana syberyjska           	Caragana arborescens          	K	karagana                      					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		KER.JA.PL	800101	złotlin japoński              	Kerria japonica Pleniflora    	K	złotlin                       	odm.'Pleniflora'              				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KET.S    	1150100	ketmia syryjska               	Hibiscus syriacus             	K	ketmia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KL       	320100	klon pospolity                	Acer platanoides              	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	30000	10000	15000	DB       	DB       	
+01-01-1970		KL.C     	320600	klon cukrowy                  	Acer saccharum                	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.CZ    	320800	klon czerwony                 	Acer rubrum                   	D	klon                          			DB 	BK 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.CZ.CO 	320801	klon czerwony                 	Acer rubrum                   	D	klon                          	odm. Columnare                		DB 	BK 	L			BK       		3	0	0	0	DB       	BRZ      	
+01-01-1970		KL.G     	320400	klon ginnala                  	Acer ginnala                  	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.N     	321300	klon nikkonski                	Acer nikoense                 	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.O     	321100	klon okrągłolistny            	Acer circinatum               	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.P     	320500	klon polny                    	Acer campestre                	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	30000	10000	0	DB       	DB       	
+01-01-1970		KL.PA    	321000	klon palmowy                  	Acer palmatum                 	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.PE    	321200	klon pensylwanski             	Acer pensylvanicum            	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.SR    	320700	klon srebrzysty               	Acer saccharinum              	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KL.T     	320300	klon tatarski                 	Acer tataricum                	D	klon                          			DB 	BK 	L	BK       	BK       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		KLC.P    	1330100	kolcowój pospolity            	Lycium halimifolium           	K	kolcowój                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KLM.S    	1250100	kalmia szrokolistna           	Kalmia latifolia              	K	kalmia                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KOK.W    	490100	kokornak wielkokwiatowy       	Aristolochia durior           	K	kokornak                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KRK.A    	1000100	korkowiec amurski             	Phellodendron amurense        	D	korkowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KRU      	1120100	kruszyna pospolita            	Rhamnus frangula              	K	kruszyna                      					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		KSZ      	1100100	kasztanowiec biały            	Aesculus hippocastanum        	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	30000	6000	0	OS       	BRZ      	
+01-01-1970		KSZ.C    	1100200	kasztanowiec czerwony         	Aesculus carnea               	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		KSZ.D    	1100600	kasztanowiec drobnokwiatowy   	Aesculus parviflora           	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		KSZ.G    	1100400	kasztanowiec gładki           	Aesculus glabra               	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		KSZ.K    	1100500	kasztanowiec krwisty          	Aesculus pavia                	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		KSZ.Z    	1100300	kasztanowiec zółty            	Aesculus octandra             	D	kasztanowiec                  			OS 	BRZ	L	BRZ      	OS       	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		KT       	840100	kasztan jadalny               	Castanea sativa               	D	kasztan                       			DB 	DB 	L	DB       	DB       	OS       		3	0	0	0	OS       	DB       	
+01-01-1970		KTP.B    	1340200	katalpa bignoniowa            	Catalpa bignonioides          	D	katalpa                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KTP.O    	1340400	katalpa okazała               	Catalpa speciosa              	D	katalpa                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KTP.P    	1340300	katalpa pośrednia             	Catalpa erubescens            	D	katalpa                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KTP.Z    	1340100	katalpa żołtokwiatowa         	Catalpa ovata                 	D	katalpa                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KUN.C    	130100	kuningamia chińska            	Cunninghamia lanceolata       	D	kuningamia                    					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		KŁO.P    	1090100	kłokoczka południowa          	Staphylea pinnata             	K	kłokoczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		KŁk.K    	870100	kłęk kanadyjski               	Gymnocladus dioicus           	D	kłęk                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LAR.EU.FA	20101	modrzew europejski            	Larix decidua "Fastigiata"    	D	modrzew                       	odm."Fastigiata"              		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.EU.GL	20102	modrzew europejski            	Larix decidua "Glauca"        	D	modrzew                       	odm."Glauca"                  		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.EU.PE	20103	modrzew europejski            	Larix decidua "Pendula"       	D	modrzew                       	odm."Pendula"                 		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.GM.JA	20401	modrzew daurski               	Larix gmelinii japonica       	D	modrzew                       	odm.japońska                  		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.GM.OL	20402	modrzew daurski               	Larix gmelinii olgensis       	D	modrzew                       	odm.ussuryjska                		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.GM.PR	20403	modrzew daurski               	Larix gmelinii pr.-rupprechtii	D	modrzew                       	odm.Ruprechta                 		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.LA.PE	20601	modrzew japoński              	Larix kaempferi "Pendula"     	D	modrzew                       	odm."Pendula"                 		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.LA.PY	20701	modrzew amerykański           	Larix laricina Pyr.Argentea   	D	modrzew                       	odm."Pyramidalis-Argentea"    		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAR.PE.CO	21001	modrzew zwisły                	Larix pendula "Contorta"      	D	modrzew                       	odm."Contorta"                		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LAW.W    	1320100	lawenda wąskolistna           	Lavandula angustifolia        	K	lawenda                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LEU.EU.SU	20105	modrzew europejski            	Larix decidua sudetica        	D	modrzew                       	odm.sudecka                   		SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		LIG      	1290100	ligustr pospolity             	Ligustrum vulgare             	K	ligustr                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.A    	1290400	ligustr amurski               	Ligustrum amurense            	K	ligustr                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.J    	1290200	ligustr jajolistny            	Ligustrum ovalifolium         	K	ligustr                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.OB.RE	1290301	ligustr tępolistny            	Ligustrum obtusifol.regelianum	K	ligustr                       	odm.Regela                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.T    	1290300	ligustr tępolistny            	Ligustrum obtusifolium        	K	ligustr                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.AT	1290102	ligustr pospolity             	Ligustrum vulgare Atrovirens  	K	ligustr                       	odm.ciemnozielona             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.AU	1290104	ligustr pospolity             	Ligustrum vulgare Aureum      	K	ligustr                       	odm.złocista                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.CH	1290105	ligustr pospolity             	Ligustrum vulgare Chlorocarpum	K	ligustr                       	odm.zielonoowocowa            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.DE	1290106	ligustr pospolity             	Ligustrum vulgare Densiflorum 	K	ligustr                       	odm.gęstokwiatowa             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.LO	1290101	ligustr pospolity             	Ligustrum vulgare Lodense     	K	ligustr                       	odm.karłowa                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIG.VU.PY	1290103	ligustr pospolity             	Ligustrum vulgare Pyramidale  	K	ligustr                       	odm.stożkowa                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL      	1280100	lilak pospolity               	Syringa vulgaris              	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.A    	1280800	lilak amurski                 	Syringa amurensis             	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.C    	1280400	lilak chiński                 	Syringa chinensis             	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.H    	1280200	lilak hiacyntowy              	Syringa hiacithiflora         	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.J    	1280500	lilak Josiki                  	Syringa josikaea              	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.M    	1280900	lilak Meyera                  	Syringa meyeri                	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.P    	1280300	lilak perski                  	Syringa persica               	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.PR   	1280700	lilak Prestony                	Syringa prestoniae            	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.W    	1281000	lilak Wolfa                   	Syringa wolfii                	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LIL.Z    	1280600	lilak zwisły                  	Syringa reflexa               	K	lilak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LON.IN.SE	1391101	suchodrzew skrytoowocowy      	Lonicera involucrata serotina 	K	suchodrzew                    	odm.późna                     				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LON.SP.AL	1391201	suchodrzew ciernisty          	Lonicera spinosa albertii     	K	suchodrzew                    	odm.Alberta                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LP       	400100	lipa drobnolistna             	Tilia cordata                 	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	40000	8000	20000	OS       	DB       	
+01-01-1970		LP.A     	400600	lipa amerykańska              	Tilia americana               	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.D     	400900	lipa dlugoogonkowa            	Tilia petiolaris              	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.G     	401000	lipa gwiaździsta              	Tilia stellata                	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.H     	400300	lipa holenderska              	Tilia europaea                	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.J     	400400	lipa japońska                 	Tilia japonica                	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.K     	400500	lipa krymska                  	Tilia euchlora                	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.M     	401100	lipa Moltkego                 	Tilia moltkei                 	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.NO    	401200	lipa nieokreślona             	Tilia species                 	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.S     	400200	lipa szerokolistna            	Tilia platyphyllos            	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	50000	8000	0	OS       	DB       	
+01-01-1970		LP.SR    	400700	lipa srebrzysta               	Tilia tomentosa               	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LP.W     	400800	lipa warszawska               	Tilia Varsaviensis            	D	lipa                          			OS 	BK 	L	LP       	OS       	OL       		1	0	0	0	OS       	DB       	
+01-01-1970		LSZ      	760100	leszczyna pospolita           	Corylus avellana              	K	leszczyna                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LSZ.P    	760200	leszczyna południowa          	Corylus maxima                	K	leszczyna                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LSZ.T    	760300	leszczyna turecka             	Corylus colurna               	K	leszczyna                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		LWŚ.W    	852000	laurowiśnia wschodnia         	Prunus laurocerasus           	K	śliwa                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.D    	530600	magnolia drzewiasta           	Magnolia acuminata            	D	magnolia                      					L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.G    	530500	magnolia gwiaździsta          	Magnolia stellata             	K	magnolia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.J    	530400	magnolia japońska             	Magnolia kobus                	K	magnolia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.K    	530800	magnolia kobus                	Magnolia kobus                	K	magnolia                      	odm. Susan                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.N    	530200	magnolia naga                 	Magnolia denudata             	D	magnolia                      					L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.P    	530300	magnolia purpurowa            	Magnolia liliflora            	K	magnolia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.PA   	530700	magnolia parasolowata         	Magnolia tripetala            	D	magnolia                      					L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.S    	530100	magnolia Soulange'a           	Magnolia soulangiana          	K	magnolia                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.SO.AL	530103	magnolia Soulange'a           	Magnolia soulangiana Alexandr.	K	magnolia                      	odm.'Alexandrina'             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.SO.AM	530101	magnolia Soulange'a           	Magnolia soulangiana Amabilis 	K	magnolia                      	odm.'Amabilis'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.SO.LE	530104	magnolia Soulange'a           	Magnolia soulangiana Lennei   	K	magnolia                      	odm.'Lennei'                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.SO.NI	530301	magnolia purpurowa            	Magnolia liliflora Nigra      	K	magnolia                      	odm.'Nigra'                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAG.SO.SP	530102	magnolia Soulange'a           	Magnolia soulangiana Speciosa 	K	magnolia                      	odm.'Speciosa'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAH      	500100	mahonia pospolita             	Mahonia aquifolium            	K	mahonia                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAK.P    	470100	żołtnica pomarańczowa         	Maclura pomifera              	D	maklura                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MAL.PU.PA	690201	jabłoń niska odm.rajska       	Malus pumila paradisiaca      	D	jabłoń                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		MD       	20100	modrzew europejski            	Larix decidua                 	D	modrzew                       			SO 	MD 	I			SO       		1	50000	10000	25000	SO       	SO       	
+01-01-1970		MD.A     	20700	modrzew amerykański           	Larix laricina                	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.C     	21100	modrzew chiński               	Larix potaninii               	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.CZ    	20200	modrzew Czekanowskiego        	Larix czekanowskii            	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.D     	20400	modrzew daurski               	Larix gmelinii                	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.E     	20300	modrzew eurojapoński          	Larix eurolepis               	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.H     	20500	modrzew himalajski            	Larix griffithiana            	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.J     	20600	modrzew japoński              	Larix kaempferi               	D	modrzew                       			SO 	MD 	I			SO       		1	32000	8000	0	SO       	SO       	
+01-01-1970		MD.K     	20106	modrzew europejski            	Larix decidua                 	D	modrzew                       	odm.Kórnik                    		SO 	MD 	I			SO       		1	0	0	0	SO       	ŚW       	
+01-01-1970		MD.M     	20800	modrzew Marschlinsa           	Larix marschlinsii            	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.NO    	21300	modrzew  nieokreślony         	Larix species                 	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.P     	20104	modrzew europejski            	Larix decidua polonica        	D	modrzew                       	odm.polska                    		SO 	MD 	I			SO       		1	32000	8000	0	SO       	SO       	
+01-01-1970		MD.S     	21200	modrzew syberyjski            	Larix sibirica                	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.Z     	21000	modrzew zwisły                	Larix pendula                 	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MD.ZD    	20900	modrzew zachodni              	Larix occidentalis            	D	modrzew                       			SO 	MD 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		MDK.C    	170100	modrzewnik chiński            	Pseudolarix kaempferi         	D	modrzewnik                    					I					1	0	0	0	SO       	ŚW       	
+01-01-1970		MIG      	850800	migdałowiec pospolity         	Prunus amygdalus              	D	śliwa                         					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		MIG.K    	851000	migdałowiec karłowy           	Prunus tenella                	D	śliwa                         					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		MIG.T    	850900	migdałowiec trojklapowy       	Prunus triloba                	D	śliwa                         					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		MIŁ.D    	160100	miłorząb dwuklapowy           	Ginkgo biloba                 	D	miłorząb                      					I			OS       		1	0	0	0	OS       	ŚW       	
+01-01-1970		MIŁ.D.F  	160101	miłorząb dwuklapowy           	Ginkgo biloba                 	D	miłorząb                      	odm. Fastigiata               				I			OS       		1	0	0	0	OS       	ŚW       	
+01-01-1970		MIŁ.D.P  	160102	miłorząb dwuklapowy           	Ginkgo biloba                 	D	miłorząb                      	odm. Pendula                  				I			OS       		1	0	0	0	OS       	ŚW       	
+01-01-1970		MOR.AL.PE	460101	morwa biała                   	Morus alba Pendula            	D	morwa                         	odm.'Pendula'                 		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		MRL      	850600	morela pospolita              	Prunus armeniaca              	D	śliwa                         					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		MS.C     	62000	metasekwoja chińska           	Metasequoia glyptostroboides  	D	metasekwoja                   					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		MSZ.P    	910100	moszeniec południowy          	Colutea arborescens           	K	moszeniec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		MW       	460100	morwa biała                   	Morus alba                    	D	morwa                         			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	15000	8000	0	OS       	BRZ      	
+01-01-1970		OCZ.J    	600300	oczar japonski                	Hamamelis japonica            	K	oczar                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OCZ.O    	600200	oczar omszony                 	Hamamelis mollis              	K	oczar                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OCZ.W    	600100	oczar wirginijski             	Hamamelis virginiana          	K	oczar                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OGN.S    	1410100	ognik szkarłatny              	Pyracantha coccinea           	K	ognik                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OKŁ.B    	810100	okółkowiec biały              	Rhodotypos scandens           	K	okółkowiec                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OL       	370100	olsza czarna                  	Alnus glutinosa               	D	olsza                         			OL 	OL 	L			OL       		3	35000	12000	0	OL       	OL       	
+01-01-1970		OL.S     	370200	olsza szara                   	Alnus incana                  	D	olsza                         			OL 	OL 	L			OS       		3	35000	14000	0	OL       	OL       	
+01-01-1970		OL.Z     	370300	olsza zielona                 	Alnus viridis                 	D	olsza                         			OL 	OL 	L	OL       	OL       	OS       		3	0	0	0	OL       	OL       	
+01-01-1970		OLW.B    	1190300	oliwnik baldaszkowy           	Elaeagnus umbellata           	K	oliwnik                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OLW.S    	1190200	oliwnik srebrzysty            	Elaeagnus commutata           	K	oliwnik                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OLW.W    	1190100	oliwnik wąskolistny           	Elaeagnus angustifolia        	K	oliwnik                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ORZ.C    	430200	orzech czarny                 	Juglans nigra                 	D	orzech                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ORZ.S    	430300	orzech szary                  	Juglans cinerea               	D	orzech                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ORZ.SE   	430400	orzech sercowaty              	Juglans cordiformis           	D	orzech                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ORZ.W    	430100	orzech włoski                 	Juglans regia                 	D	orzech                        			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		OS       	380200	topola osika                  	Populus tremula               	D	topola                        			OS 	OS 	L			OS       		1	25000	6000	0	OS       	BRZ      	
+01-01-1970		OST.K    	1060100	ostrokrzew kolczasty          	Ilex aquifolium               	K	ostrokrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		OSZ.G    	440100	orzesznik gorzki              	Carya cordiformis             	D	orzesznik                     			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		OSZ.O    	440400	orzesznik owłosiony           	Carya tomentosa               	D	orzesznik                     					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		OSZ.P    	440200	orzesznik pięciolistkowy      	Carya ovata                   	D	orzesznik                     			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		OSZ.S    	440300	orzesznik siedmiolistkowy     	Carya laciniosa               	D	orzesznik                     					L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		PAR.T    	990100	parczelina trójlistkowa       	Ptelea trifoliata             	K	parczelina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PCK.K    	820100	pięciornik krzewiasty         	Potentilla fruticosa          	K	pięciornik                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PCY.BO.BL	550501	jaśminowiec wierzchotkowy     	Philadelphus cymosus Bouq.Bl. 	K	jaśminowiec                   	odm.'Bouquet Blanc'           				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PER.P    	1050100	perukowiec podolski           	Cotinus coggygria             	K	perukowiec                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PGC.J    	720100	pigwowiec japoński            	Chaenomeles japonica          	K	pigwowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PGC.O    	720200	pigwowiec okazały             	Chaenomeles speciosa          	K	pigwowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PGC.P    	720300	pigwowiec pośredni            	Chaenomeles superba           	K	pigwowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PGW      	710100	pigwa pospolita               	Cydonia oblonga               	K	pigwa                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PHI.CA.AU	550201	jaśminowiec kaukaski          	Philadelphus caucasicus Aureus	K	jaśminowiec                   	odm.'Aureus'                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PHI.LE.ER	550401	jaśminowiec Lemoine'a         	Philadelphus lemoinei Erectus 	K	jaśminowiec                   	odm.'Erectus'                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PHI.PO.NO	550601	jaśminowiec wielkokwiatowy    	Philadelphus polyanthus Norma 	K	jaśminowiec                   	odm.'Norma'                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PHI.VI.VI	550701	jaśminowiec panieński         	Philadelphus virginalis Virgi.	K	jaśminowiec                   	odm.'Virginal'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PHY.OP.LU	650101	tawułowiec kalinolistny       	Physocarpus opulifolius Lateus	K	tawułowiec                    	odm.zółta                     				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PIC.AB.AG	30103	świerk pospolity              	Picea abies "Argenteospica"   	D	świerk                        	odm."Argenteospica"           		ŚW 	ŚW 	I			ŚW       		2	75000	15000	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.AR	30102	świerk pospolity              	Picea abies "Archangelica"    	D	świerk                        	odm."Archangelica"            		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.AU	30104	świerk pospolity              	Picea abies "Aurea"           	D	świerk                        	odm."Aurea"                   		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.BA	30105	świerk pospolity              	Picea abies "Barryi"          	D	świerk                        	odm."Barryi"                  		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.BI	30106	świerk pospolity              	Picea abies "Biformis"        	D	świerk                        	odm."Biformis"                		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CA	30107	świerk pospolity              	Picea abies carpathica        	D	świerk                        	odm.karpacka                  		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CI	30109	świerk pospolity              	Picea abies "Cincinnata"      	D	świerk                        	odm."Cincinnata"              		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CL	30110	świerk pospolity              	Picea abies "Clanbrassiliana" 	D	świerk                        	odm."Clanbrassiliana"         		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CM	30112	świerk pospolity              	Picea abies "Compacta"        	D	świerk                        	odm."Compacta"                		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CO	30111	świerk pospolity              	Picea abies "Columnaris"      	D	świerk                        	odm."Columnaris"              		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.CU	30113	świerk pospolity              	Picea abies                   	D	świerk                        	odm.Cupressina                		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.NI	30114	świerk pospolity              	Picea abies "Nidiformis"      	D	świerk                        	odm."Nidiformis"              		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.PA	30115	świerk pospolity              	Picea abies "Parvifolia"      	D	świerk                        	odm."Parvifolia"              		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.PE	30116	świerk pospolity              	Picea abies "Pendula"         	D	świerk                        	odm."Pendula"                 		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.PR	30117	świerk pospolity              	Picea abies "Procumbens"      	D	świerk                        	odm."Procumbens"              		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.TU	30118	świerk pospolity              	Picea abies "Tuberculata"     	D	świerk                        	odm."Tuberculata"             		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIC.AB.VI	30119	świerk pospolity              	Picea abies "Viminalis"       	D	świerk                        	odm."Viminalis"               		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		PIN.RH.R 	11101	Pinus rhaetica                	Pinus rhaetica                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		PK       	1311100	pęcherznica kalinolistna      	Physocarpus opulifolius       	K	pęcherznica                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PK.L     	1311101	pęcherznica kalinolistna      	Physocarpus opulifolius       	K	pęcherznica                   	odm. Luteus                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PLA.K    	630100	platan klonolistny            	Platanus acerifolia           	D	platan                        			DB 	BRZ	L	BK       	BK       	BK       		1	0	0	0	OS       	DB       	
+01-01-1970		PLE.MA.HE	550402	jaśminowiec Lemoine'a         	Philadelphus lemoinei Man.d'H.	K	jaśminowiec                   	odm.'Manteau d'Hermine'       				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		POP.AL.BO	380101	topola biała                  	Populus alba Bolleana         	D	topola                        	odm."Bolleana"                		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		POP.CA.MA	380503	topola kanadyjska             	Populus canadensis Marilandica	D	topola                        	odm."Marilandica"             		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		POP.CA.RO	380502	topola kanadyjska             	Populus canadensis Robusta    	D	topola                        	odm."Robusta"                 		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		POP.CA.SE	380501	topola kanadyjska             	Populus canadensis Serotina   	D	topola                        	odm."Serotina"                		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		POP.NI.IT	380401	topola czarna                 	Populus nigra Italica         	D	topola                        	odm.'Italica'                 		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		POP.SI.FA	380601	topola chińska                	Populus simonii Fastigiata    	D	topola                        	odm.'Fastigiata'              		OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		PRS.J    	1260100	pieris japoński               	Pieris japonica               	K	pieris                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.DI	850201	śliwa wiśniowa                	Prunus cerasifera divaricata  	K	śliwa                         	odm.kaukaska                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.N 	850204	śliwa wiś98niowa              	Prunus cerasifera             	K	śliwa                         	odm. Nigra                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.PI	850202	śliwa wiśniowa                	Prunus cerasifera Atropurpurea	K	śliwa                         	odm.purpurowa                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.RH	851101	wiśnia pospolita              	Prunus cerasus Rhexii         	D	śliwa                         	odm.'Rhexii'                  		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.SP	850203	śliwa wiśniowa                	Prunus cerasifera Woodii      	K	śliwa                         	odm.Wooda                     				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.CE.UM	851102	wiśnia pospolita              	Prunus cerasus Umbraculifera  	D	śliwa                         	odm.kulista                   		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.GL.AL	851601	wiśnia gruczołkowata          	Prunus glandulosa Alboplena   	D	śliwa                         	odm.biała                     		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.IN.IT	850501	śliwa lubaszka                	Prunus insititia italica      	D	śliwa                         	odm.renklody                  		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.IN.SY	850502	śliwa lubaszka                	Prunus insititia syriaca      	D	śliwa                         	odm.mirabelki                 		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.LA.SC	852001	laurowiśnia wschodnia         	Prunus laurocerasus Schipkaen.	K	śliwa                         	odm.szypkajska                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.LA.ZA	852002	laurowiśnia wschodnia         	Prunus laurocerasus Zabeliana 	K	śliwa                         	odm.Zabela                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.SE.A 	851503	wiśnia piłkowana              	Cerasus serrulata             	D	śliwa                         	odm. Amanogawa                		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.SE.KA	851501	wisnia piłkowana              	Prunus serrulata Kanzan       	D	śliwa                         	odm.'Kanzan'                  		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.SE.KR	851504	wiśnia piłkowana              	Cerasus serrulata             	D	śliwa                         	odm. Kórnicensis              		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.SE.KS	851502	wiśnia piłkowana              	Prunus serrulata Kiku-shi.-sa.	D	śliwa                         	odm.'Kiku-shidare-sakura'     		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRU.SE.S 	851505	wiśnia piłkowana              	Cerasus serrulata             	D	śliwa                         	odm. Shirofungen              		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.A    	580100	porzeczka alpejska            	Ribes alpinum                 	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.AM   	580400	porzeczka amerykańska         	Ribes americanum              	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.C    	580500	porzeczka czarna              	Ribes nigrum                  	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.CW   	580600	porzeczka czerwona            	Ribes rubrum                  	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.K    	580300	porzeczka krwista             	Ribes sanguineum              	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.K.KE 	580301	porzeczka krwista             	Ribes sanguineum              	K	porzeczka                     	odm. King Edward VII          				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.S    	580700	porzeczka skalna              	Ribes petraeum                	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PRZ.Z    	580200	porzeczka złota               	Ribes aureum                  	K	porzeczka                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		PSE.DO.AR	50101	daglezja zielona              	Pseudotsuga menziesii Argentea	D	daglezja                      	odm."Argentea"                		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		PSE.DO.FA	50102	daglezja zielona              	Pseudotsuga menziesii Fastig. 	D	daglezja                      	odm."Fastigiata"              		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		PSE.DO.GL	50103	daglezja zielona              	Pseudotsuga menziesii glauca  	D	daglezja                      	odm.sina                      		JD 	JD 	I			JD       		2	0	0	0	JD       	JD       	
+01-01-1970		PYR.CO.LA	1410101	ognik szkarłatny              	Pyracantha coccinea Lalandei  	K	ognik                         	odm.'Lalandei'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		QUE.PE.ME	310301	dąb bezszypułkowy             	Quercus petraea Mespilifolia  	D	dąb                           	odm.'Mespifolia'              		DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		QUE.RO.CO	310201	dąb szypułkowy                	Quercus robur Concordia       	D	dąb                           	odm.'Concordia'               		DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		QUE.RO.FA	310202	dąb szypułkowy                	Quercus robur Fastigiata      	D	dąb                           	odm.'Fastigiata'              		DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		QUE.RO.PC	310204	dąb szypułkowy                	Quercus robur Pectinata       	D	dąb                           	odm.'Pectinata'               		DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		QUE.RO.PE	310203	dąb szypułkowy                	Quercus robur Pendula         	D	dąb                           	odm.'Pendula'                 		DB 	DB 	L			DB       		3	0	0	0	DB       	DB       	
+01-01-1970		RHO.CA.AL	1230101	różanecznik katawbijski       	Rhododendron catawbiense Albus	K	różanecznik                   	odm.biała                     				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RHO.CA.CA	1230102	różanecznik katawbijski       	Rhododendron catawb.Caractacus	K	różanecznik                   	odm.'Caractacus'              				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RHO.CA.GR	1230103	różanecznik katawbijski       	Rhododendron catawb.Grandiflo.	K	różanecznik                   	odm.wielkokwiatowa            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RHO.CA.N 	1230104	różanecznik katawbijski       	Rhododendron catawbiense      	K	różanecznik                   	odm. Nowa Zembla              				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RHU.TY.DI	1040101	sumak octowiec                	Rhus typhina Dissecta         	K	sumak                         	odm.'Dissecta'                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RIB.PE.CA	580701	porzeczka skalna              	Ribes petraeum carpathicum    	K	porzeczka                     	odm.karpacka                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RIB.RU.PU	580601	porzeczka czerwona            	Ribes rubrum pubescens        	K	porzeczka                     	odm.omszona                   				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RNK.B    	1230200	różanecznik Biały Cunninghama 	Rhododendron Cunnigham's White	K	różanecznik                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RNK.K    	1230100	różanecznik katawbijski       	Rhododendron catawbiense      	K	różanecznik                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RNK.S    	1230300	różanecznik Smirnowa          	Rhododendron smirnowii        	K	różanecznik                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ROB.AM.DE	410301	robinia pośrednia             	Robinia ambigua Decaisneana   	D	robinia                       	odm.'Decaisneana'             		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.HI.MA	410501	robinia szczeciniasta         	Robinia hispida Macrophylla   	D	robinia                       	odm.wielkolistna              		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.L    	410200	robinia lepka                 	Robinia viscosa               	D	robinia                       			BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.N    	410400	robinia nowomeksykańska       	Robinia neomexicana           	D	robinia                       			BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.NE.LU	410401	robinia nowomeksykańska       	Robinia neomexicana luxurians 	D	robinia                       	odm.bujna                     		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.P    	410300	robinia pośrednia             	Robinia ambigua               	D	robinia                       			BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.PS.BE	410102	robinia akacjowa              	Robinia pseudoacacia Bessonia.	D	robinia                       	odm.'Bessoniana'              		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.PS.RO	410103	robinia akacjowa              	Robinia pseudoacacia Rozynsk. 	D	robinia                       	odm.'Rozynskiana'             		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.PS.UM	410101	robinia akacjowa              	Robinia pseudoacacia Umbracu. 	D	robinia                       	odm.kulista                   		BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROB.S    	410500	robinia szczeciniasta         	Robinia hispida               	D	robinia                       			BRZ	BRZ	L			OL       		3	0	0	0	BRZ      	BRZ      	
+01-01-1970		ROK      	1200100	rokitnik pospolity            	Hippophae rhamnoides          	K	rokitnik                      					L					1	25000	8000	0	OS       	BRZ      	
+01-01-1970		ROS.OM.PT	790301	róża czteropłatkowa           	Rosa omeiensis pteracantha    	K	róża                          	odm.oskrzydlona               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RUN.J    	1030100	runianka japońska             	Pachysandra terminalis        	K	runianka                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.AL   	791400	róża alpejska                 	Rosa pendulina                	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.C    	790300	róża czteropłatkowa           	Rosa omeiensis                	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.CZ   	790700	róża czerwonawa               	Rosa glauca                   	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.D    	790600	róża dzika                    	Rosa canina                   	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.EL   	791300	róża eliptyczna               	Rosa inodora                  	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.F    	790400	róża francuska                	Rosa gallica                  	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.FL   	790900	róża fałdzistolistna          	Rosa rugosa                   	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.FM   	791700	róża                          	Rosa ssp. Flamentanz          	K	róża                          	odm.Flamentanz                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.G    	790100	róża gestokolczasta           	Rosa pimpinellifolia          	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.J    	791600	róża jabłkowa                 	Rosa villosa                  	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.K    	791500	róża kutnerowata              	Rosa tomentosa                	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.R    	790800	róża rdzawa                   	Rosa rubiginosa               	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.RO   	791100	róża rolna                    	Rosa egrestis                 	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.S    	790500	róża stulistna                	Rosa centifolia               	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.SI   	791200	róża sina                     	Rosa dumalis                  	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.W    	791000	róża wielokwiatowa            	Rosa multiflora               	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		RÓŻ.Z    	790200	róża zółta                    	Rosa foetida                  	K	róża                          					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.AL.CH	390103	wierzba biała                 	Salix alba Chermesina         	D	wierzba                       	odm.czerwonopędowa            		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.AL.SE	390104	wierzba biała                 	Salix alba Sericea            	D	wierzba                       	odm.srebrzysta                		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.AL.TR	390101	wierzba biała                 	Salix alba Tristis            	D	wierzba                       	odm.płacząca                  		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.AL.VI	390102	wierzba biała                 	Salix alba Vittelina          	D	wierzba                       	odm.złocista                  		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.EL.AN	391001	wierzba siwa                  	Salix elaeagnos Angustifolia  	D	wierzba                       	odm.'Angustifolia'            		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.FR.BU	390201	wierzba krucha                	Salix fragilis Bullata        	D	wierzba                       	odm.'Bullata'                 		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.LA   	392100	wierzba lapońska              	Salix lapponum                	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.MA.TO	390301	wierzba mandżurska            	Salix matsudana Tortuosa      	D	wierzba                       	odm.'Tortuosa'                		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		SAL.PU.GR	390501	wiklina                       	Salix purpurea Gracilis       	K	wierzba                       	odm.'Gracilis'                		OS 	OS 	L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SAM.NI.AU	1350101	bez czarny                    	Sambucus nigra Aurea          	K	bez                           	odm.złocista                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SAM.NI.LA	1350102	bez czarny                    	Sambucus nigra Laciniata      	K	bez                           	odm.strzępolistna             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SAM.RA.PA	1350202	bez koralowy                  	Sambucus racemosa Plumosa Aur.	K	bez                           	odm.pierzasta złocista        				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SAM.RA.PL	1350201	bez koralowy                  	Sambucus racemosa Plumosa     	K	bez                           	odm.pierzasta                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH      	1390100	suchodrzew pospolity          	Lonicera xylosteum            	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.A    	1390500	suchodrzew alpejski           	Lonicera alpigena             	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.C    	1390700	suchodrzew czarny             	Lonicera nigra                	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.CH   	1390900	suchodrzew chiński            	Lonicera pileata              	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.CR   	1391200	suchodrzew ciernisty          	Lonicera spinosa              	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.K    	1390300	suchodrzew Korolkowa          	Lonicera korolkowii           	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.L    	1391000	suchodrzew Ledeboura          	Lonicera ladebourii           	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.M    	1390400	suchodrzew Maacka             	Lonicera maackii              	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.S    	1390800	suchodrzew siny               	Lonicera coeruela             	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.SK   	1391100	suchodrzew skrytoowocowy      	Lonicera involucrata          	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.T    	1390200	suchodrzew tatarski           	Lonicera tatarica             	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SCH.W    	1390600	suchodrzew wschodni           	Lonicera orientalis           	K	suchodrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SK.K     	450100	skrzydłorzech kaukaski        	Pterocarya fraxinifolia       	D	skrzydłorzech                 					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SO       	10100	sosna zwyczajna               	pinus silvestris              	D	sosna                         			SO 	SO 	I			SO       		1	45000	18000	80000	SO       	SO       	
+01-01-1970		SO.B     	10200	sosna Banksa                  	Pinus banksiana               	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.BL    	11300	sosna błotna                  	Pinus uliginosa               	D	sosna                         			SO 	SO 	I	SO       	SO       	SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.C     	10300	sosna czarna                  	Pinus nigra                   	D	sosna                         			SO 	SO 	I			SO       		1	60000	10000	50000	SO       	SO       	
+01-01-1970		SO.H     	11200	sosna hakowata                	Pinus uncinata                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.J     	11000	sosna Jeffreya                	Pinus jeffreyi                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.K     	10600	kosodrzewina                  	Pinus mugo                    	D	sosna                         			SO 	SO 	I			SO       		1	25000	10000	0	SO       	SO       	
+01-01-1970		SO.L     	10700	sosna limba                   	Pinus cembra                  	D	sosna                         			SO 	SO 	I			SO       		1	25000	12000	0	SO       	SO       	
+01-01-1970		SO.O     	10800	sosna oścista                 	Pinus aristata                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.S     	10400	sosna smołowa                 	Pinus rigida                  	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.W     	10900	sosna wydmowa                 	Pinus contorta                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.WE    	10500	sosna wejmutka                	Pinus strobus                 	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SO.Ż     	11100	sosna zółta                   	Pinus ponderosa               	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       	SO       	
+01-01-1970		SOF.J    	890100	sofora japońska               	Sophora japonica              	D	sofora                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SOR.AU.ED	730101	jarzab pospolity              	Sorbus aucuparia Edulis       	D	jarząb                        	odm.'Edulis'                  		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		SOR.AU.JA	730103	jarzab pospolity              	Sorbus aucuparia              	D	jarząb                        	odm.japonska                  		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		SOR.AU.PE	730102	jarzab pospolity              	Sorbus aucuparia Pendula      	D	jarząb                        	odm.'Pendula'                 		BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		SOR.J    	660100	sorbaria jarzębolistna        	Sorbaria sorbifolia           	K	sorbaria                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SPI.BU.AW	640701	tawuła drobna                 	Spiraea bumalda Anthony Water.	K	tawuła                        	odm.'Anthony Waterer'         				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SPI.BU.CR	640704	tawuła drobna                 	Spiraea bumalda Crispa        	K	tawuła                        	odm.'Crispa'                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SPI.BU.FR	640703	tawuła drobna                 	Spiraea bumalda Froebelli     	K	tawuła                        	odm.'Froebelii'               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SPI.BU.PR	640702	tawuła drobna                 	Spiraea bumalda Pruhoniciana  	K	tawuła                        	odm.'Pruhoniciana'            				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SPI.CH.UL	640501	tawuła ożankolistna           	Spiraea chamaedryfolia ulmifol	K	tawuła                        	odm.wiązolistna               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		STE.P    	670200	stefanandra pogięta           	Stephanandra incisa           	K	stefanandra                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		STE.T    	670100	stefanandra tanaki            	Stephanandra tanakae          	K	stefanandra                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		STR.Z    	900100	strączyn żołty                	Cladrastis lutea              	D	strączyn                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SUM.O    	1040100	sumak octowiec                	Rhus typhina                  	K	sumak                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SYR.AM.JA	1280801	lilak amurski                 	Syringa amurensis japonica    	K	lilak                         	odm.japońska                  				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZD.B    	960500	szczodrzeniec biały           	Cytisus albus                 	K	szczodrzeni                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZD.C    	960200	szczodrzeniec czerniejący     	Cytisus nigricans             	K	szczodrzeni                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZD.G    	960400	szczodrzeniec główkowaty      	Cytisus supinus               	K	szczodrzeni                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZD.J    	120100	szydlica japońska             	Cryptomeria japonica          	D	szydlica                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		SZD.P    	960600	szczodrzeniec purpurowy       	Cytisus purpureus             	K	szczodrzeni                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZD.R    	960300	szczodrzeniec rozesłany       	Cytisus ratisbonesis          	K	szczodrzeni                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZF.S    	1210100	szeferdia srebrzysta          	Shepherdia argentea           	K	szeferdia                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZK      	1110100	szakłak pospolity             	Rhamnus cathartica            	K	szakłak                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SZK.W    	1110200	szakłak wielkolistny          	Rhamnus imeretina             	K	szakłak                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		SŁN.S    	950100	słonisz srebrzysty            	Halimodendron holodendron     	K	słonisz                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAM.C    	1170400	tamaryszek czteropręcikowy    	Tamarix tetrandra             	K	tamaryszek                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAM.D    	1170300	tamaryszek drobnokwiatowy     	Tamarix parviflora            	K	tamaryszek                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAM.F    	1170700	tamaryszek francuski          	Tamarix gallica               	K	tamaryszek                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAM.O    	1170600	tamaryszek odeski             	Tamarix odessana              	K	tamaryszek                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAM.P    	1170500	tamaryszek pieciopręcikowy    	Tamarix pentandra             	K	tamaryszek                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.B    	640800	tawuła białokwiatowa          	Spiraea albiflora             	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.BI   	641100	tawuła Billarda               	Spiraea billardii             	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.CI.G 	641300	tawuła                        	Spiraea cinerea               	K	tawuła                        	odm. Grefsheim                				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.D    	640700	tawuła drobna                 	Spiraea bumalda               	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.DE   	641400	tawuła                        	Spiraea densiflora            	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.DG   	641000	tawuła Douglasa               	Spiraea douglasii             	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.H    	640400	tawuła van Houtte'a           	Spiraea vanhouttei            	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.J    	640600	tawuła japońska               	Spiraea japonica              	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.J.G  	640601	tawuła japońska               	Spiraea japonica              	K	tawuła                        	oodm. Golden Princess         				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.J.L  	640602	tawuła japońska               	Spiraea japonica              	K	tawuła                        	odm. Little Princess          				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.M    	640900	tawuła Menziesa               	Spiraea menziesii             	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.O    	640500	tawuła ożankolistna           	Spiraea chamaedryfolia        	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.T    	640200	tawuła Thunberga              	Spiraea thunbergii            	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.W    	640300	tawuła wczesna                	Spiraea arguta                	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.WB   	641200	tawuła wierzbolistna          	Spiraea salicifolia           	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TAW.Ś    	640100	tawuła śliwolistna            	Spiraea prunifolia            	K	tawuła                        					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.AM.AM	400602	lipa amerykańska              	Tilia americana Ampelophylla  	D	lipa                          	odm.'Ampelophylla'            		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.AM.FA	400603	lipa amerykańska              	Tilia americana Fastigiata    	D	lipa                          	odm.'Fastigiata'              		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.AM.MA	400601	lipa amerykańska              	Tilia americana Macrophylla   	D	lipa                          	odm.'Macrophylla'             		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.PL.LA	400204	lipa szerokolistna            	Tilia platyphyllos Laciniata  	D	lipa                          	odm.'Laciniata'               		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.PL.PA	400201	lipa szerokolistna            	Tilia platyphyllos Pyram.Aurea	D	lipa                          	odm.'Pyramidalis Aurea'       		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.PL.RU	400202	lipa szerokolistna            	Tilia platyphyllos Rubra      	D	lipa                          	odm.'Rubra'                   		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TIL.PL.VI	400203	lipa szerokolistna            	Tilia platyphyllos Vitifolia  	D	lipa                          	odm.'Vitifolia'               		OS 	BK 	L	BRZ      	OS       	OL       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TOR.K    	220100	torreja kalifornijska         	Torreya californica           	D	torreja                       					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		TOR.O    	220200	torreja orzechowa             	Torreya nucifera              	D	torreja                       					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		TP       	380100	topola biała                  	Populus alba                  	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.B     	381000	topola berlińska              	Populus berolinensis          	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.C     	380400	topola czarna                 	Populus nigra                 	D	topola                        			OS 	OS 	L	BRZ      	OS       	OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.CH    	380600	topola chińska                	Populus simonii               	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.K     	380500	topola kanadyjska             	Populus canadensis            	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.KO    	380900	topola koreańska              	Populus koreana               	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.M     	380800	topola Maksymowicza           	Populus maximowiczii          	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.NO    	381200	topola nieokreślona           	Populus species               	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.P     	381100	topola petrowska              	Populus petrowskyana          	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TP.S     	380300	topola szara                  	Populus canescens             	D	topola                        			OS 	OS 	L			OL       		1	0	0	0	TP       	BRZ      	
+01-01-1970		TRZ      	1070100	trzmielina pospolita          	Euonymus europaea             	K	trzmielina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TRZ.B    	1070200	trzmielina brodawkowata       	Euonymus verrucosa            	K	trzmielina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TRZ.F    	1070400	trzmielina Fortune'a          	Euonymus fortunei             	K	trzmielina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TRZ.N    	1070500	trzmielina niska              	Euonymus nana                 	K	trzmielina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TRZ.S    	1070300	trzmielina szerokolistna      	Euonymus latifolia            	K	trzmielina                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TS.C     	230300	choina chińska                	Tsuga chinensis               	D	choina                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TS.K     	230100	choina kanadyjska             	Tsuga canadensis              	D	choina                        			JD 	JD 	I	JD       	JD       	JD       		1	0	0	0	OS       	BRZ      	
+01-01-1970		TS.K.N   	230101	choina kanadyjska             	Tsuga canadensis              	D	choina                        	odm. Nana                     				I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TS.KA    	230200	choina karolińska             	Tsuga caroliniana             	D	choina                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TS.R     	230400	choina różnolistna            	Tsuga diversifolia            	D	choina                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TS.S     	230600	choina Siebolda               	Tsuga sieboldii               	D	choina                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TS.Z     	230500	choina zachodnia              	Tsuga heterophylla            	D	choina                        					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		TUL.A    	540100	tulipanowiec amerykański      	Liriodendron tulipifera       	D	tulipanowiec                  					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		TWŁ.K    	650100	tawułowiec kalinolistny       	Physocarpus opulifolius       	K	tawułowiec                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ULM.CA.DA	330403	wiąz polny                    	Ulmus carpinifolia Dampieri   	D	wiąz                          	odm.'Dampieri'                		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.CA.SU	330401	wiąz polny                    	Ulmus carpinifolia suberosa   	D	wiąz                          	odm.korkowa                   		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.CA.UM	330402	wiąz polny                    	Ulmus carpinifolia Umbraculif.	D	wiąz                          	odm.'Umbraculifera'           		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.CA.VR	330404	wiąz polny                    	Ulmus carpinifolia Wredei     	D	wiąz                          	odm.'Wrede'a'                 		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.GL.CA	330301	wiąz górski                   	Ulmus glabra Camperdownii     	D	wiąz                          	odm.'Camperdownii'            		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.GL.EX	330303	wiąz górski                   	Ulmus glabra Exoniensis       	D	wiąz                          	odm.'Exoniensis'              		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.GL.PE	330302	wiąz górski                   	Ulmus glabra Pendula          	D	wiąz                          	odm.'Pendula'                 		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		ULM.PU.AR	330501	wiąz syberyjski               	Ulmus pumila arborea          	D	wiąz                          	odm.turkiestanska             		DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		VIB.OP.RO	1360101	kalina koralowa               	Viburnum opulus Roseum        	K	kalina                        	odm.płonna                    				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WAJ.C    	1380100	wajgela cudowna               	Weigela florida               	K	wajgela                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WB       	390100	wierzba biała                 	Salix alba                    	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.K     	390200	wierzba krucha                	Salix fragilis                	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.L     	390400	wierzba laurowa               	Salix pentandra               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.M     	390300	wierzba mandżurska            	Salix matsudana               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.NO    	391100	wierzba nieokreślona          	Salix species                 	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.O     	390700	wierzba ostrolistna           	Salix acutifolia              	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.P     	392200	wierzba pięciopręcikowa       	Salix pentandra               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.PZ    	392300	wierzba płożąca               	Salix repens                  	K	wierzba                       			OS 	OS 	L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.RO    	392400	wierzba rokita                	Salix rosmarinifolia          	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.S     	391000	wierzba siwa                  	Salix elaeagnos               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.SL    	392500	wierzba śląska                	Salix silesiaca               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.SZ.H  	392700	wierzba szczepiona            	Salix integra                 	D	wierzba                       	odm. Hacuro Nishiki           		OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.TR    	392600	wierzba trójpręcikowa         	Salix triandra                	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.W     	390600	wierzba wawrzynkowa           	Salix daphnoides              	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.WI    	390900	wierzba wiciowa               	Salix viminalis               	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WB.Z     	392000	wierzba zielna                	Salix herbacea                	D	wierzba                       			OS 	OS 	L			OS       		1	0	0	0	OS       	BRZ      	
+01-01-1970		WCK.H    	1400400	wiciokrzew Heckrotta          	Lonicera hecrottii            	K	wiciokrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WCK.P    	1400100	wiciokrzew pomorski           	Lonicera periclymenum         	K	wiciokrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WCK.PR   	1400200	wiciokrzew przewiercien       	Lonicera caprifolium          	K	wiciokrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WCK.T    	1400300	wiciokrzew Tellmanna          	Lonicera tellmanniana         	K	wiciokrzew                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WEI.FL.AL	1380102	wajgela cudowna               	Weigela florida Alba          	K	wajgela                       	odm.białokwiatowa             				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WEI.FL.PU	1380103	wajgela cudowna               	Weigela florida Purpurea      	K	wajgela                       	odm.purpurowa                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WEI.FL.VA	1380104	wajgela cudowna               	Weigela florida Variegata     	K	wajgela                       	odm.pstrolistna               				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WEI.FL.VE	1380101	wajgela cudowna               	Weigela florida Venusta       	K	wajgela                       	odm.koreanska                 				L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIK      	390500	wiklina (wba purpurowa)       	Salix purpurea                	K	wierzba                       			OS 	OS 	L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIK.N    	390502	wierzba purpurowa             	Salix purpurea                	K	wierzba                       	odm. Nana                     		OS 	OS 	L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIN.P    	1140100	winobluszcz pięciolistkowy    	Parthenocissus quinquefolia   	K	winobluszcz                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIN.T    	1140300	winobluszcz trójklapowy       	Parthenocissus tricuspidata   	K	winobluszcz                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIN.Z    	1140200	winobluszcz zaroślowy         	Parthenocissus vitacea        	K	winobluszcz                   					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WIS.G    	851600	wisnia gruczołkowata          	Prunus glandulosa             	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		WIS.P    	851500	wisnia piłkowana              	Prunus serrulata              	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		WIS.W    	851700	wiśnia wonna                  	Prunus mahaleb                	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		WIŚ      	851100	wiśnia pospolita              	Prunus cerasus                	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		WIŚ.K    	851200	wiśnia karłowa                	Prunus fruticosa              	K	śliwa                         			BRZ	BRZ	L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WSN.P    	1180100	września pobrzeżna            	Myricaria germanica           	K	września                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WZ       	330100	wiąz pospolity                	Ulmus                         	D	wiąz                          			DB 	DB 	L			BK       		3	15000	6000	0	DB       	DB       	
+01-01-1970		WZ.NO    	330600	wiąz nieokreslony             	Ulmus species                 	D	wiąz                          			DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		WZ.P     	330400	wiąz polny                    	Ulmus carpinifolia            	D	wiąz                          			DB 	DB 	L	GB       	GB       	BK       		3	0	0	0	DB       	DB       	
+01-01-1970		WZ.S     	330200	wiąz szypułkowy               	Ulmus laevis                  	D	wiąz                          			DB 	DB 	L	GB       	GB       	BK       		3	15000	6000	0	DB       	DB       	
+01-01-1970		WZ.SY    	330500	wiąz syberyjski               	Ulmus pumila                  	D	wiąz                          			DB 	DB 	L			BK       		3	0	0	0	DB       	DB       	
+01-01-1970		WZW.P    	420200	wiazowiec południowy          	Celtis australis              	D	wiazowiec                     					L					1	0	0	0	DB       	BRZ      	
+01-01-1970		WZW.Z    	420100	wiazowiec zachodni            	Celtis occidentalis           	D	wiazowiec                     			DB 	DB 	L					1	0	0	0	DB       	DB       	
+01-01-1970		WŚL.A    	1130200	winorośl amurska              	Vitis amurensis               	K	winorośl                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WŚL.J    	1130300	winorośl japońska             	Vitis coignetiae              	K	winorośl                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		WŚL.P    	1130100	winorośl pachnąca             	Vitis riparia                 	K	winorośl                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ZŁK      	980100	złotokap pospolity            	Laburnum anagyroides          	K	złotokap                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ZŁK.A    	980200	złotokap  alpejski            	Laburnum alpinum              	K	złotokap                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ZŁK.W    	980300	złotokap  Waterera            	Laburnum watereri             	K	złotokap                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ZŁT.J    	800100	złotlin japoński              	Kerria japonica               	K	złotlin                       					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚL       	850300	śliwa domowa                  	Prunus domestica              	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ŚL.A     	850400	śliwa ałycza                  		D	śliwa                         			BRZ	BRZ	L	BRZ      	BRZ      	OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ŚL.L     	850500	śliwa lubaszka                	Prunus insititia              	D	śliwa                         			BRZ	BRZ	L			OS       		3	0	0	0	OS       	BRZ      	
+01-01-1970		ŚL.T     	850100	śliwa tarnina                 	Prunus spinosa                	K	śliwa                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚL.W     	850200	śliwa wiśniowa                	Prunus cerasifera             	K	śliwa                         					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚNG.B    	1370100	śnieguliczka biała            	Symphoricarpos albus          	K	śnieguliczka                  					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚNG.C    	1370300	śnieguliczka Chenaulta        	Symphoricarpos chenaultii     	K	śnieguliczka                  					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚNG.K    	1370200	śnieguliczka koralowa         	Symphoricarpos orbiculatus    	K	śnieguliczka                  					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚW       	30100	świerk pospolity              	Picea abies                   	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	75	15	0	ŚW       	ŚW       	
+01-01-1970		ŚW.A     	30900	świerk ajański                	Picea jezoensis               	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.B     	30700	świerk biały                  	Picea glauca                  	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.B.AG  	30701	świerk biały                  	Picea glauca                  	D	świerk                        	odm.Alberta Globe             		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.B.C   	30702	świerk biały                  	Picea glauca                  	D	świerk                        	odm.Conica                    		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.BR    	30500	świerk Brewera                	Picea breweriana              	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.C     	30200	świerk chiński                	Picea asperata                	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.CZ    	31200	świerk czarny                 	Picea mariana                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.D     	30300	świerk dwubarwny              	Picea bicolor                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.E     	30600	świerk Engelmanna             	Picea engelmannii             	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.H     	31800	świerk himalajski             	Picea smithiana               	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.J     	31000	świerk japoński               	Picea koyamai                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.K     	31500	świerk kaukaski               	Picea orientalis              	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.KB    	31900	świerk kłujący                	Picea pungens                 	D	świerk                        	odm.Białobok                  		ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.L     	31100	świerk likiangeński           	Picea likiangensis            	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.S     	30400	świerk Sargenta               	Picea brachytyla              	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.SA    	30800	świerk sachalinski            	Picea glehnii                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.SE    	31400	świerk serbski                	Picea omorika                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.SI    	31700	świerk sitkajski              	Picea sitchensis              	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.SR    	31600	świerk srebrny                	Picea pungens                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚW.SY    	31300	świerk syberyjski             	Picea obovata                 	D	świerk                        			ŚW 	ŚW 	I			ŚW       		2	0	0	0	ŚW       	ŚW       	
+01-01-1970		ŚWŚ.J    	780100	świdośliwa jajowata           	Amelanchier ovalis            	K	świdośliwa                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŚWŚ.K    	780200	świdośliwa kanadyjska         	Amelanchier canadensis        	K	świdośliwa                    					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻAR.M    	960100	żarnowiec miotlasty           	Cytisus scoparius             	K	żarnowiec                     					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻWC.J    	210100	żywotnikowiec japoński        	Thujopsis dolabrata           	D	żywotnikowiec                 					I			JD       		1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYL.L    	560400	żylistek Lemoine'a            	Deutzia lemoinei              	K	żylistek                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻYL.R    	560200	żylistek różowy               	Deutzia rosea                 	K	żylistek                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻYL.S    	560300	żylistek szorstki             	Deutzia scabra                	K	żylistek                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻYL.W    	560100	żylistek wysmukły             	Deutzia gracilis              	K	żylistek                      					L					1	0	0	0	OS       	BRZ      	
+01-01-1970		ŻYW.J    	200500	żywotnik japoński             	Thuja standishii              	K	żywotnik                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.K    	200100	żywotnik koreański            	Thuja koraiensis              	K	żywotnik                      					I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.O    	200400	żywotnik olbrzymi             	Thuja plicata                 	K	żywotnik                      			JD 	JD 	I	JD       	JD       	JD       		1	20000	12000	0	OS       	JD       	
+01-01-1970		ŻYW.W    	200300	żywotnik wschodni             	Thuja orintalis               	K	żywotnik                      			JD 	JD 	I	JD       	JD       	JD       		1	0	0	0	OS       	JD       	
+01-01-1970		ŻYW.W.AN 	200301	żywotnik wschodni             	Thuja orientalis              	K	żywotnik                      	odm. Aurea Nana               				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.Z    	200200	żywotnik zachodni             	Thuja occidentalis            	D	żywotnik                      			JD 	JD 	I	JD       	JD       	JD       		1	20000	12000	0	OS       	JD       	
+01-01-1970		ŻYW.Z.D  	200201	żywotnik zachodni             	Thuja occidentalis            	K	żywotnik                      	odm. Danica                   				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.Z.RH 	200202	żywotnik zachodni             	Thuja occidentalis            	K	żywotnik                      	odm. Rheingold                				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.Z.SM 	200203	żywotnik zachodni             	Thuja occidentalis            	K	żywotnik                      	odm. Smaragd                  				I					1	0	0	0	OS       	ŚW       	
+01-01-1970		ŻYW.Z.SU 	200204	żywotnik zachodni             	Thuja occidentalis            	K	żywotnik                      	odm. Sunkist                  				I					1	0	0	0	OS       	ŚW       	
+01-01-1970	01-01-2014	KŁK.K    	870100	kłęk kanadyjski               	Gymnocladus dioicus           	D	kłęk                          					L									OS       	BRZ      	
+01-01-1970	01-01-2014	ŚW.S.A.  	30800	świerk sachalinski            	Picea glehnii                 	D	świerk                        			ŚW 	ŚW 	I	ŚW       	ŚW       							ŚW       	ŚW       	
+01-01-1970	01-01-2014	BEZ_GAT  																					
+01-01-1970	01-01-2014	RDE.JAP  		rdestownik japoński           		K						L									OS       	ŚW       	
+01-01-1970	01-01-2014	JAŚ.SPE  		jaśminowiec - rodzaj          		K						L									OS       	ŚW       	
+01-01-1970	01-01-2014	WB SZ    	390105	wierzba szara                 	Salix cinrea                  	D	wierzba                       			OS 	OS 	L	BRZ      	OS       	OS       						BRZ      		
+01-01-1970		BEZ.L    		                              	                              	 	                              	                              	                              	   	   	 	         	         	         	   	 				BRZ      	         	
+01-01-1970		CZM.A    		                              	                              	 	                              	                              	                              	   	   	 	         	         	         	   	 				BRZ      	         	
+01-01-1970		SO.P     		                              	                              	 	                              	                              	                              	   	   	 	         	         	         	   	 				SO       	         	
+01-01-1970		TAWL.JRZ 		                              	                              	 	                              	                              	                              	   	   	 	         	         	         	   	 				BRZ      	         	
+01-01-1970		WB.KAS   		                              	                              	 	                              	                              	                              	   	   	 	         	         	         	   	 				BRZ      	         	
+01-01-1970		DB.KR    	311300	dąb korkowy                   	Quercus suber                 	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       		T
+01-01-1970		DB.OS    	311400	dąb ostrolistny               	Quercus ilex                  	D	dąb                           			DB 	DB 	L			DB       		3	0	0	0	DB       		T
+01-01-1970		JS.WS    	340500	jesion wąskolistny            	Fraxinus angustifolia         	D	jesion                        	odm. wąskolistna              		DB 	JS 	L			DB       		3	30000	8000	40000	DB       		T
+01-01-1970		PIN.CAN  	11400	sosna kanaryjska              	Pinus canariensis             	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.HAL  	11500	sosna alepska                 	Pinus halepensis              	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.HAL.K	11501	sosna alepska odm. kalabryjska	Pinus halepensis var. brutia  	D	sosna                         	odm. kalabryjska              		SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.LEU  	11600	sosna bośniacka               	Pinus leucodermis             	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.RAD  	11700	sosna kalifornijska           	Pinus radiata                 	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.PIN  	11800	sosna nadmorska               	Pinus pinaster                	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		PIN.PI   	11900	sosna pinia                   	Pinus pinea                   	D	sosna                         			SO 	SO 	I			SO       		1	0	0	0	SO       		T
+01-01-1970		BAB.PIE  	2006700	babka pierzasta               	Plantago coronopus L.         	K	babka                         					L					1	0	0	0	BRZ      		N
+01-01-1970		BDR.SKA  	2006400	biedrzeniec mniejszy skalny   	Pimpinella saxifraga ssp. Rup.	K	biedrzeniec                   					L					1	0	0	0	BRZ      		N
+01-01-1970		BEZ.OKR  	2003600	bezlist okrywowy              	Buxbaumia viridis             	K	bezlist                       					L					1	0	0	0	BRZ      		N
+01-01-1970		CZS.SIT  	2003000	czosnek siatkowaty            	Allium victorialis            	K	czosnek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		CZS.SYB  	2002900	czosnek syberyjski            	Allium sibiricum              	K	czosnek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		DSŁ.POP  	2000100	dziewięćsił popłocholistny    	Carlina onopordifolia         	K	dziewięćsił                   					L					1	0	0	0	BRZ      		N
+01-01-1970		DZW.BRO  	2008800	dzwonek brodaty               	Campanula barbata L.          	K	dzwonek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		DZW.KRK  	2000300	dzwonek karkonoski            	Campanula bohemica            	K	dzwonek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		DZW.PIŁ  	2000400	dzwonek piłkowany             	Campanula serrata             	K	dzwonek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		DZW.WON  	2000200	dzwonecznik wonny             	Adenophora lilifolia          	K	dzwonecznik                   					L					1	0	0	0	BRZ      		N
+01-01-1970		IRG.KUT  	2004400	irga kutnerowata              	Cotoneaster tomentosus (A.) L.	K	irga                          					L					1	0	0	0	BRZ      		N
+01-01-1970		JSK.POL  	2007200	jaskier polny                 	Ranunculus arvensis L.        	K	jaskier                       					L					1	0	0	0	BRZ      		N
+01-01-1970		JSK.SKA  	2007400	jaskier skalny                	Ranunculus oreophilus M. Bieb.	K	jaskier                       					L					1	0	0	0	BRZ      		N
+01-01-1970		JSK.WKW  	2007300	jaskier wielki                	Ranunculus lingua L.          	K	jaskier                       					L					1	0	0	0	BRZ      		N
+01-01-1970		JĘZ.SYB  	2000700	języczka syberyjska           	Liguralia sibirica            	K	języczka                      					L					1	0	0	0	BRZ      		N
+01-01-1970		KAL.DSK  	2003700	kaldezja dziewięciornikowata  	Caldesia parnassifolia        	K	kaldezja                      					L					1	0	0	0	BRZ      		N
+01-01-1970		KIK.ZOS  	2005600	kiksja zgiętoostrogowa        	Kickxia spuria (L.) Dumort.   	K	kiksja                        					L					1	0	0	0	BRZ      		N
+01-01-1970		LEN.BEZ  	2000800	leniec bezpodkwiatkowy        	Thesium ebracteatum           	K	leniec                        					L					1	0	0	0	BRZ      		N
+01-01-1970		LIP.LOE  	2005800	lipiennik Loesela             	Liparis loeselii              	K	lipiennik                     					L					1	0	0	0	BRZ      		N
+01-01-1970		LNI.WON  	2000900	lnica wonna                   	Linaria odora                 	K	lnica                         					L					1	0	0	0	BRZ      		N
+01-01-1970		MAL.MOR  	2007600	malina moroszka               	Rubus chamaemorus             	K	malina                        					L					1	0	0	0	BRZ      		N
+01-01-1970		MAN.NAD  	2006900	mannica nadmorska             	Puccinellia maritima (H.) Par.	K	mannica                       					L					1	0	0	0	BRZ      		N
+01-01-1970		MIE.BŁO  	2001000	mieczyk błotny                	Gladiolus paluster            	K	mieczyk                       					L					1	0	0	0	BRZ      		N
+01-01-1970		MOC.WŁO  	2004500	żaglik (moczara) włoskowaty   	Dichelyma capillaceum         	K	moczara                       					L					1	0	0	0	BRZ      		N
+01-01-1970		NAB.NAD  	2004300	nabrzeżyca nadrzeczna         	Corrigiola litoralis L.       	K	nabrzeżyca                    					L					1	0	0	0	BRZ      		N
+01-01-1970		OKR.JEL  	2005700	okrzyn jeleni                 	Laserpitium archangelica Wolf.	K	okrzyn                        					L					1	0	0	0	BRZ      		N
+01-01-1970		OSN.JAN  	2008300	ostnica Jana                  	Stipa joannis Celak.          	K	ostnica                       					L					1	0	0	0	BRZ      		N
+01-01-1970		OSN.PIA  	2008200	ostnica piaskowa              	Stipa borysthenica Klokov     	K	ostnica                       					L					1	0	0	0	BRZ      		N
+01-01-1970		PAR.DŁU  	2005900	parzęchlin długoszczecinowy   	Meesia longiseta              	K	parzęchlin                    					L					1	0	0	0	BRZ      		N
+01-01-1970		PJŹ.POJ  	2003500	podejźrzon pojedynczy         	Botrychium simplex            	K	podejźrzon                    					L					1	0	0	0	BRZ      		N
+01-01-1970		PMT.ALP  	2005000	przymiotno alpejskie          	Erigeron alpinus L.           	K	przymiotno                    					L					1	0	0	0	BRZ      		N
+01-01-1970		PON.KRA  	2001100	ponikło kraińskie             	Eleocharis carniolica         	K	ponikło                       					L					1	0	0	0	BRZ      		N
+01-01-1970		PON.WIE  	2004800	ponikło wielołodygowe         	Eleocharis multicaulis Sm.    	K	ponikło                       					L					1	0	0	0	BRZ      		N
+01-01-1970		PRZ.ALP  	2008500	przetacznik alpejski          	Veronica alpina               	K	przetacznik                   					L					1	0	0	0	BRZ      		N
+01-01-1970		PRZ.SIT  	2004900	perz sitowy                   	Elymus farctus (Viv.)R. ex M. 	K	perz                          					L					1	0	0	0	BRZ      		N
+01-01-1970		PRZ.WCZ  	2008600	przetacznik wczesny           	Veronica praecox All.         	K	przetacznik                   					L					1	0	0	0	BRZ      		N
+01-01-1970		PRŁ.ORZ  	2006000	perłówka orzęsiona            	Melica ciliata L.             	K	perłówka                      					L					1	0	0	0	BRZ      		N
+01-01-1970		PSZ.PIE  	2001400	pszonak pieniński             	Erysimum pieninicum           	K	pszonak                       					L					1	0	0	0	BRZ      		N
+01-01-1970		PTU.MAŁ  	2001200	przytulia krakowska           	Galium cracoviense            	K	przytulia                     					L					1	0	0	0	BRZ      		N
+01-01-1970		PTU.STP  	2005200	przytulia stepowa             	Galium valdepilosum Heinr. Br.	K	przytulia                     					L					1	0	0	0	BRZ      		N
+01-01-1970		PTU.SUD  	2001300	przytulia sudecka             	Galium sudeticum              	K	przytulia                     					L					1	0	0	0	BRZ      		N
+01-01-1970		PŁA.ORZ  	2006600	płaskomerzyk orzęsiony        	Plagiomnium drummondii        	K	płaskomerzyk                  					L					1	0	0	0	BRZ      		N
+01-01-1970		PĘC.BŁO  	2001900	selery (pęczyna) błotne       	Apium repens                  	K	selery                        					L					1	0	0	0	BRZ      		N
+01-01-1970		RDS.PDŁ  	2006800	rdestnica podługowata         	Potamogeton polygonifolius P. 	K	rdestnica                     					L					1	0	0	0	BRZ      		N
+01-01-1970		ROG.ALP  	2004200	rogownica alpejska            	Cerastium alpinum L.s.s.      	K	rogownica                     					L					1	0	0	0	BRZ      		N
+01-01-1970		RZE.SZC  	2001600	rzepik szczeciniasty          	Agrimonia pilosa              	K	rzepik                        					L					1	0	0	0	BRZ      		N
+01-01-1970		RZŻ.GOR  	2003800	rzeżucha gorzka Opiza         	Cardamine amara L.subsp.opizii	K	rzeżucha                      					L					1	0	0	0	BRZ      		N
+01-01-1970		RZŻ.REZ  	2003900	rzeżucha rezedolistna         	Cardamine resedifolia L.      	K	rzeżucha                      					L					1	0	0	0	BRZ      		N
+01-01-1970		RŻE.GÓR  	2007500	różeniec górski               	Rhodiola rosea                	K	różeniec                      					L					1	0	0	0	BRZ      		N
+01-01-1970		RŻN.ŻÓŁ  	2001500	różanecznik żółty             	Rhododendron luteum           	K	różanecznik                   					L					1	0	0	0	BRZ      		N
+01-01-1970		GNI.HAC  	2006300	gnidosz Hacqueta              	Pedicularis hacquetii Graf    	K	gnidosz                       					L					1	0	0	0	BRZ      		N
+01-01-1970		GNI.SUD  	2000500	gnidosz sudecki               	Pedicularis sudetica          	K	gnidosz                       					L					1	0	0	0	BRZ      		N
+01-01-1970		GOR.CZS  	2005300	goryczuszka czeska            	Gentianella bohemica Skalicky 	K	goryczuszka                   					L					1	0	0	0	BRZ      		N
+01-01-1970		GOR.POL  	2005400	goryczuszka polna             	Gentianella campestris        	K	goryczuszka                   					L					1	0	0	0	BRZ      		N
+01-01-1970		GŹK.LŚN  	2000600	goździk lśniący               	Dianthus nitidus              	K	goździk                       					L					1	0	0	0	BRZ      		N
+01-01-1970		GĘS.ALP  	2003200	gęsiówka alpejska             	Arabis alpina                 	K	gęsiówka                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SAS.OTW  	2001700	sasanka otwarta               	Pulsatilla patens             	K	sasanka                       					L					1	0	0	0	BRZ      		N
+01-01-1970		SAS.SŁO  	2001800	sasanka słowacka              	Pulsatilla slavica            	K	sasanka                       					L					1	0	0	0	BRZ      		N
+01-01-1970		SAS.WIO  	2007100	sasanka wiosenna              	Pulsatilla vernalis (L.) Mill.	K	sasanka                       					L					1	0	0	0	BRZ      		N
+01-01-1970		SAS.ŁĄK  	2007000	sasanka łąkowa                	Pulsatilla pratensis (L.)     	K	sasanka                       					L					1	0	0	0	BRZ      		N
+01-01-1970		SAU.WIE  	2007800	saussurea wielkogłowa         	Saussurea pygmaea (Jacq.) Spr.	K	saussurea                     					L					1	0	0	0	BRZ      		N
+01-01-1970		TRG.ZWI  	2003400	traganek zwisłokwiatowy       	Astragalus penduliflorus Lam. 	K	traganek                      					L					1	0	0	0	BRZ      		N
+01-01-1970		TRZ.CRN  	2004100	turzyca czarna                	Carex parviflora Host         	K	turzyca                       					L					1	0	0	0	BRZ      		N
+01-01-1970		TRZ.PAT  	2004000	turzyca patagońska            	Carex magellanica Lam.        	K	turzyca                       					L					1	0	0	0	BRZ      		N
+01-01-1970		WB.LAP   	2007700	wierzba lapońska              	Salix lapponum                	K	wierzba                       					L					1	0	0	0	BRZ      		N
+01-01-1970		WDZ.ZIE  	2004600	widłoząb zielony              	Dicranum viride               	K	widłoząb                      					L					1	0	0	0	BRZ      		N
+01-01-1970		WRZ.POL  	2002600	warzucha polska               	Cochlearia polonica           	K	warzucha                      					L					1	0	0	0	BRZ      		N
+01-01-1970		WRZ.TAT  	2002700	warzucha tatrzańska           	Cochlearia tatrae             	K	warzucha                      					L					1	0	0	0	BRZ      		N
+01-01-1970		WŁO.CIE  	2008400	włosocień cienisty            	Trichomanes speciosum         	K	włosocień                     					L					1	0	0	0	BRZ      		N
+01-01-1970		ZAN.SER  	2003300	zanokcica serpentynowa        	Asplenium adulterinum         	K	zanokcica                     					L					1	0	0	0	BRZ      		N
+01-01-1970		ŚWT.MAL  	2005100	świetlik maleńki              	Euphrasia minima              	K	świetlik                      					L					1	0	0	0	BRZ      		N
+01-01-1970		ŻMI.CZW  	2002800	żmijowiec czerwony            	Echium russicum               	K	żmijowiec                     					L					1	0	0	0	BRZ      		N
+01-01-1970		SEL.WĘZ  	2003100	selery węzłobaldachowe        	Apium nodiflorum (L.) Lag.    	K	selery                        					L					1	0	0	0	BRZ      		N
+01-01-1970		SIE.BŁY  	2004700	sierpowiec błyszczący         	Drepanocladus vernicosus      	K	sierpowiec                    					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.BAZ  	2008000	skalnica darniowa bazaltowa   	Saxifraga moschata ssp. basal.	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.MCH  	2007900	skalnica mchowata             	Saxifraga bryoides            	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.NAP  	2008100	skalnica naprzeciwlistna      	Saxifraga oppositifolia       	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.TRF  	2002100	skalnica torfowiskowa         	Saxifraga hirculus            	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.ZWO  	2008700	skalnica zwodnicza            	Saxifraga sponhemica          	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SKA.ŚNŻ  	2002200	skalnica śnieżna              	Saxifraga nivalis             	K	skalnica                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SO.DRZ   	2006500	sosna drzewokosa              	Pinus x rhaetica Brügger      	K	sosna                         					L					1	0	0	0	SO       		N
+01-01-1970		SRP.RÓŻ  	2002000	sierpik różnolistny           	Serratula lycopifolia         	K	serpik                        					L					1	0	0	0	BRZ      		N
+01-01-1970		STB.ŁĄK  	2002300	starodub łąkowy               	Angelica palustris            	K	starodub                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SZF.MIĘ  	2006100	szafirek miękkolistny         	Muscari comosum (L.) Mill.    	K	szafirek                      					L					1	0	0	0	BRZ      		N
+01-01-1970		SZT.DRO  	2005500	szarota drobna                	Gnaphalium supinum            	K	szarota                       					L					1	0	0	0	BRZ      		N
+01-01-1970		SZU.ROG  	2006200	szurpek Rogera                	Orthotrichum rogeri           	K	szurpek                       					L					1	0	0	0	BRZ      		N
+01-01-1970		TOC.KAR  	2002400	tocja karpacka                	Tozzia carpatica              	K	tocja                         					L					1	0	0	0	BRZ      		N
+01-01-1970		TOJ.MOR  	2002500	tojad morawski                	Aconitum firmum ssp.moravicum 	K	tojad                         					L					1	0	0	0	BRZ      		N

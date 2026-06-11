@@ -1,0 +1,2 @@
+inspectorate_name	arodes_int_num	a_year
+KLUCZBORK                     	211	2015
